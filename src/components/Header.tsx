@@ -89,7 +89,7 @@ export const Header: React.FC<HeaderProps> = ({
                   50 STATES
                 </span>
                 <span className="px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-slate-100 text-slate-700 border border-slate-300">
-                  v1.0.1
+                  v1.0.2
                 </span>
               </div>
               <p className="text-xs text-slate-500 font-semibold tracking-wide uppercase">
