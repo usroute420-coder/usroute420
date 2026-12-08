@@ -434,13 +434,20 @@ export const StatePersonalSite: React.FC<StatePersonalSiteProps> = ({
                   <CheckCircle2 className="w-4 h-4 text-amber-600" /> Start with 2.5mg - 5mg THC
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-amber-600" /> Wait 2 full hours before re-dosing edibles
+                  <CheckCircle2 className="w-4 h-4 text-amber-600" />
+                  {state.id === 'PA' ? 'Swallowed products can take up to four hours to reach full effect' : 'Wait 2 full hours before re-dosing edibles'}
                 </span>
                 <span className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-amber-600" /> Keep CBD or chewing black pepper handy for mild anxiety
                 </span>
               </div>
             </div>
+
+            {state.id === 'PA' && (
+              <a href="/pa/product-forms.html" className="inline-block rounded-lg bg-blue-950 px-4 py-3 font-semibold text-white hover:bg-blue-800">
+                Pennsylvania product forms &amp; timing guide
+              </a>
+            )}
 
             {/* Quick Guide Infographics Callout */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -894,6 +901,12 @@ export const StatePersonalSite: React.FC<StatePersonalSiteProps> = ({
                 Understanding the chemistry on {state.name} dispensary product labels empowers you to make confident, repeatable choices.
               </p>
             </div>
+
+            {state.id === 'PA' && (
+              <a href="/pa/product-forms.html" className="inline-block rounded-lg bg-blue-950 px-4 py-3 font-semibold text-white hover:bg-blue-800">
+                Pennsylvania product forms &amp; timing guide
+              </a>
+            )}
 
             {/* Cannabinoids Row */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
