@@ -159,6 +159,10 @@ export const USRoute420Section: React.FC<USRoute420SectionProps> = ({
               <span>USROUTE420.COM • OFFICIAL 50-STATE DIRECTORY</span>
             </div>
             
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-xs font-mono text-yellow-300">
+              v1.0.2 · Dec 11, 2026
+            </div>
+
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif font-black tracking-tight text-white">
               Welcome to <span className="text-red-400">US Route 420</span>
             </h1>
@@ -176,13 +180,24 @@ export const USRoute420Section: React.FC<USRoute420SectionProps> = ({
 
           {/* Action CTAs */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
-            <a 
-              href="#us-cannabis-map" 
-              className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm transition-all shadow-lg hover:shadow-red-600/30 flex items-center justify-center gap-2 cursor-pointer"
+            <select
+              aria-label="Choose Your State"
+              defaultValue=""
+              onChange={(e) => {
+                if (e.target.value) {
+                  handleMapStateSelect(e.target.value);
+                  e.target.value = "";
+                }
+              }}
+              className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm transition-all shadow-lg hover:shadow-red-600/30 cursor-pointer"
             >
-              <MapIcon className="w-4 h-4 text-white" />
-              <span>Interactive US Map</span>
-              <ArrowRight className="w-4 h-4" />
+              <option value="" disabled>Choose Your State...</option>
+              {US_STATES_DATA.map((st) => (
+                <option key={st.id} value={st.id} className="bg-slate-900 text-white">
+                  {st.name} ({st.id})
+                </option>
+              ))}
+            </select>
             </a>
 
             <a 
