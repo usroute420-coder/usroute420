@@ -1,0 +1,243 @@
+{
+  "asOf": "2026-12-11",
+  "rows": [
+    {
+      "name": "JARS Cannabis – Battle Creek",
+      "source": "https://jarscannabis.com/mi/battle-creek",
+      "zip": "49014",
+      "city": "Battle Creek",
+      "address": "709 East Columbia Avenue"
+    },
+    {
+      "name": "JARS Cannabis - Iron River",
+      "source": "https://jarscannabis.com/mi/iron-river",
+      "zip": "49915",
+      "city": "Caspian",
+      "address": "420 West Railroad Street"
+    },
+    {
+      "name": "JARS Cannabis – Center Line",
+      "source": "https://jarscannabis.com/mi/center-line",
+      "zip": "48015",
+      "city": "Center Line",
+      "address": "26700 Liberal Street"
+    },
+    {
+      "name": "JARS Cannabis – East Detroit",
+      "source": "https://jarscannabis.com/mi/east-detroit",
+      "zip": "48205",
+      "city": "Detroit",
+      "address": "11400 E 8 Mile Rd"
+    },
+    {
+      "name": "JARS Cannabis – West Detroit",
+      "source": "https://jarscannabis.com/mi/west-detroit",
+      "zip": "48221",
+      "city": "Detroit",
+      "address": "7461 West 8 Mile Road"
+    },
+    {
+      "name": "JARS Cannabis – Saugatuck",
+      "source": "https://jarscannabis.com/mi/saugatuck",
+      "zip": "49408",
+      "city": "Fennville",
+      "address": "6790 Just Barns Drive"
+    },
+    {
+      "name": "JARS Cannabis – Mt Morris",
+      "source": "https://jarscannabis.com/mi/mt-morris",
+      "zip": "48504",
+      "city": "Flint",
+      "address": "4326 W Pierson Rd"
+    },
+    {
+      "name": "JARS Cannabis - Flint",
+      "source": "https://jarscannabis.com/mi/flint",
+      "zip": "48506",
+      "city": "Flint",
+      "address": "808 South Center Road"
+    },
+    {
+      "name": "JARS Cannabis – Grand Rapids Alpine",
+      "source": "https://jarscannabis.com/mi/grand-rapids-alpine",
+      "zip": "49504",
+      "city": "Grand Rapids",
+      "address": "1815 Alpine Avenue Northwest"
+    },
+    {
+      "name": "JARS Cannabis - Grand Rapids 40th St",
+      "source": "https://jarscannabis.com/mi/grand-rapids-40th-st",
+      "zip": "49508",
+      "city": "Grand Rapids",
+      "address": "925 40th Street Southeast"
+    },
+    {
+      "name": "JARS Cannabis - Hazel Park",
+      "source": "https://jarscannabis.com/mi/hazel-park",
+      "zip": "48030",
+      "city": "Hazel Park",
+      "address": "20731 Dequindre Road"
+    },
+    {
+      "name": "JARS Cannabis - Jackson",
+      "source": "https://jarscannabis.com/mi/jackson",
+      "zip": "49202",
+      "city": "Jackson",
+      "address": "810 West Argyle Street"
+    },
+    {
+      "name": "JARS Cannabis – Lansing",
+      "source": "https://jarscannabis.com/mi/lansing",
+      "zip": "48911",
+      "city": "Lansing",
+      "address": "6450 South Cedar Street"
+    },
+    {
+      "name": "JARS Cannabis - Madison Heights",
+      "source": "https://jarscannabis.com/mi/madison-heights",
+      "zip": "48071",
+      "city": "Madison Heights",
+      "address": "1035 12 Mile Road"
+    },
+    {
+      "name": "JARS Cannabis - Milan",
+      "source": "https://jarscannabis.com/mi/milan",
+      "zip": "48160",
+      "city": "Milan",
+      "address": "1132 Dexter Street"
+    },
+    {
+      "name": "JARS Cannabis – Monroe",
+      "source": "https://jarscannabis.com/mi/monroe",
+      "zip": "48161",
+      "city": "Monroe",
+      "address": "15519 South Telegraph Road"
+    },
+    {
+      "name": "JARS Cannabis – Mt Clemens",
+      "source": "https://jarscannabis.com/mi/mt-clemens",
+      "zip": "48043",
+      "city": "Mt Clemens",
+      "address": "101 North Groesbeck Highway"
+    },
+    {
+      "name": "JARS Cannabis – Mt Pleasant",
+      "source": "https://jarscannabis.com/mi/mt-pleasant",
+      "zip": "48858",
+      "city": "Mt Pleasant",
+      "address": "1207 East Pickard Street"
+    },
+    {
+      "name": "JARS Cannabis – Muskegon",
+      "source": "https://jarscannabis.com/mi/muskegon",
+      "zip": "49441",
+      "city": "Muskegon",
+      "address": "1801 Peck Street"
+    },
+    {
+      "name": "JARS Cannabis - Chesterfield/New Baltimore",
+      "source": "https://jarscannabis.com/mi/chesterfield-new-baltimore",
+      "zip": "48051",
+      "city": "New Baltimore",
+      "address": "51679 Gratiot Avenue"
+    },
+    {
+      "name": "JARS Cannabis - New Buffalo Exit 1",
+      "source": "https://jarscannabis.com/mi/new-buffalo-exit-1",
+      "zip": "49117",
+      "city": "New Buffalo",
+      "address": "11451 O'Brien Court"
+    },
+    {
+      "name": "JARS Cannabis - New Buffalo US-12",
+      "source": "https://jarscannabis.com/mi/new-buffalo-us-12",
+      "zip": "49117",
+      "city": "New Buffalo",
+      "address": "19799 U.S. 12"
+    },
+    {
+      "name": "JARS Cannabis - Norway",
+      "source": "https://jarscannabis.com/mi/norway",
+      "zip": "49870",
+      "city": "Norway",
+      "address": "1825 U.S. 2"
+    },
+    {
+      "name": "JARS Cannabis - Okemos",
+      "source": "https://jarscannabis.com/mi/okemos",
+      "zip": "48864",
+      "city": "Okemos",
+      "address": "3520 Okemos Road"
+    },
+    {
+      "name": "JARS Cannabis – Owosso",
+      "source": "https://jarscannabis.com/mi/owosso",
+      "zip": "48867",
+      "city": "Owosso",
+      "address": "200 East Main Street"
+    },
+    {
+      "name": "JARS Cannabis – Oxford",
+      "source": "https://jarscannabis.com/mi/oxford",
+      "zip": "48371",
+      "city": "Oxford",
+      "address": "1225 South Lapeer Road"
+    },
+    {
+      "name": "JARS Cannabis - Port Huron",
+      "source": "https://jarscannabis.com/mi/port-huron",
+      "zip": "48060",
+      "city": "Port Huron",
+      "address": "404 Quay Street"
+    },
+    {
+      "name": "STIIIZY Kalamazoo",
+      "source": "https://jarscannabis.com/mi/stiiizy-kalamazoo",
+      "zip": "49002",
+      "city": "Portage",
+      "address": "5303 Portage Road"
+    },
+    {
+      "name": "JARS Cannabis – River Rouge",
+      "source": "https://jarscannabis.com/mi/river-rouge",
+      "zip": "48218",
+      "city": "River Rouge",
+      "address": "11347 West Jefferson Avenue"
+    },
+    {
+      "name": "JARS Cannabis - Riverview",
+      "source": "https://jarscannabis.com/mi/riverview",
+      "zip": "48193",
+      "city": "Riverview",
+      "address": "18580 Fort Street"
+    },
+    {
+      "name": "JARS Cannabis - Saginaw",
+      "source": "https://jarscannabis.com/mi/saginaw",
+      "zip": "48602",
+      "city": "Saginaw",
+      "address": "2301 North Michigan Avenue"
+    },
+    {
+      "name": "JARS Cannabis - Utica",
+      "source": "https://jarscannabis.com/mi/utica",
+      "zip": "48315",
+      "city": "Utica",
+      "address": "45221 Utica Park Boulevard"
+    },
+    {
+      "name": "JARS Cannabis - Wayland",
+      "source": "https://jarscannabis.com/mi/wayland",
+      "zip": "49348",
+      "city": "Wayland",
+      "address": "142 South Main Street"
+    },
+    {
+      "name": "JARS Cannabis – Ann Arbor",
+      "source": "https://jarscannabis.com/mi/ann-arbor",
+      "zip": "48197",
+      "city": "Ypsilanti",
+      "address": "3005 Packard Street"
+    }
+  ]
+}

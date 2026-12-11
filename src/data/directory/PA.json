@@ -1,0 +1,1426 @@
+{
+  "asOf": "2026-12-04",
+  "rows": [
+    {
+      "name": "Zen Leaf - Abington",
+      "address": "1752 Old York Rd",
+      "city": "Abington",
+      "zip": "19001",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Liberty - Aliquippa",
+      "address": "2320 Sheffield Rd",
+      "city": "Aliquippa",
+      "zip": "15001",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Allentown",
+      "address": "1801 Airport Road",
+      "city": "Allentown",
+      "zip": "18109",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ethos - Allentown",
+      "address": "2733 W. Emmaus Avenue",
+      "city": "Allentown",
+      "zip": "18103",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Rise Dispensary",
+      "address": "2805 Lehigh St.",
+      "city": "Allentown",
+      "zip": "18103",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Columbia Care - Allentown",
+      "address": "3025 W Tilghman Street",
+      "city": "Allentown",
+      "zip": "18104",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Apothecarium Dispensary - Allentown",
+      "address": "3340 Hamilton Blvd",
+      "city": "Allentown",
+      "zip": "18103",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Altoona",
+      "address": "514 E Pleasant Valley Blvd",
+      "city": "Altoona",
+      "zip": "16602",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Altoona",
+      "address": "534 W Plank Rd",
+      "city": "Altoona",
+      "zip": "16602",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Altoona",
+      "address": "590 W. Plank Road",
+      "city": "Altoona",
+      "zip": "16602",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Ambler",
+      "address": "28 West Skippack Pike",
+      "city": "Ambler",
+      "zip": "19002",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Fluent Care - Annville",
+      "address": "1015 East Main Street",
+      "city": "Annville",
+      "zip": "17003",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Ardmore",
+      "address": "39 Cricket Ave",
+      "city": "Ardmore",
+      "zip": "19003",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Keystone Integrated Care",
+      "address": "2634 Darlington Road",
+      "city": "Beaver Falls",
+      "zip": "15010",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Belle Vernon",
+      "address": "1533 Broad Ave, Suite 100",
+      "city": "Belle Vernon",
+      "zip": "15012",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Terrapin Care Station - Bellefonte",
+      "address": "205 Park Place",
+      "city": "Bellefonte",
+      "zip": "16823",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Liberty - Bensalem",
+      "address": "4201 Neshaminy Blvd Unit 101",
+      "city": "Bensalem",
+      "zip": "19020",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Organic Remedies - Bethel Park",
+      "address": "5002 Library Road",
+      "city": "Bethel Park",
+      "zip": "15102",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Apothecarium Dispensary - Bethlehem",
+      "address": "1309 Stefko Boulevard",
+      "city": "Bethlehem",
+      "zip": "18017",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Bloc Dispensary - Bethlehem",
+      "address": "3650 Nazareth Pike",
+      "city": "Bethlehem",
+      "zip": "18020",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Bethlehem",
+      "address": "3679 Route 378, Unit 10",
+      "city": "Bethlehem",
+      "zip": "18015",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "MariMart - Hanging Gardens",
+      "address": "865 US-22 West",
+      "city": "Blairsville",
+      "zip": "15717",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Bristol",
+      "address": "2412-2414 Durham Road",
+      "city": "Bristol",
+      "zip": "19007",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Brookville",
+      "address": "240 W Main Street",
+      "city": "Brookville",
+      "zip": "15825",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ayr Wellness - Bryn Mawr",
+      "address": "712 Lancaster Ave",
+      "city": "Bryn Mawr",
+      "zip": "19010",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Butler County",
+      "address": "201 Pillow Street",
+      "city": "Bulter",
+      "zip": "16001",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Camp Hill",
+      "address": "3401 Hartzdale Drive",
+      "city": "Camp Hill",
+      "zip": "17011",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Carlisle",
+      "address": "1186 Harrisburg Pike",
+      "city": "Carlisle",
+      "zip": "17103",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Chambersburg",
+      "address": "1640 Orchard Drive",
+      "city": "Chambersburg",
+      "zip": "17201",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Organic Remedies - Chambersburg",
+      "address": "900 Wayne Avenue",
+      "city": "Chambersburg",
+      "zip": "17201",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Verilife - Chester",
+      "address": "875 Upland Avenue, Unit 55",
+      "city": "Chester",
+      "zip": "19013",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Clifton Heights",
+      "address": "5321 West Baltimore pike",
+      "city": "Clifton Heights",
+      "zip": "19018",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Coatesville",
+      "address": "1951 Lincoln Hwy E",
+      "city": "Coatesville",
+      "zip": "19320",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ascend Dispensary - Cranberry Township",
+      "address": "20013 US-19",
+      "city": "Cranberry Township",
+      "zip": "16066",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Cranberry Township",
+      "address": "20269 Route 19N",
+      "city": "Cranberry Township",
+      "zip": "16066",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Cranberry Township",
+      "address": "20808 Route 19",
+      "city": "Cranberry Township",
+      "zip": "16066",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Cranberry Township",
+      "address": "270 executive drive",
+      "city": "Cranberry Township",
+      "zip": "16066",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Liberty - Cranberry",
+      "address": "900 Commonwealth Drive, Suite 500",
+      "city": "Cranberry Township",
+      "zip": "16066",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Bloc dispensary - Dickson City",
+      "address": "272 Main Street",
+      "city": "Dickson City",
+      "zip": "18519",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Dickson City",
+      "address": "832 Scranton Carbondale Highway",
+      "city": "Dickson City",
+      "zip": "18519",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Restore Integrative Wellness Center - Doylestown",
+      "address": "812 N Easton Road, Unit 6",
+      "city": "Doylestown",
+      "zip": "18902",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - DuBois",
+      "address": "1222 South Brady Street",
+      "city": "DuBois",
+      "zip": "15801",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Duncansville",
+      "address": "370 Pound Lane",
+      "city": "Duncansville",
+      "zip": "16635",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Restore Integrative Wellness Center - East Petersburg",
+      "address": "5471 Main Street",
+      "city": "East Petersburg",
+      "zip": "17520",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond/Hello - Easton",
+      "address": "3812 Easton Nazareth Highway",
+      "city": "Easton",
+      "zip": "18045",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Bloc Dispensary - Edwardsville",
+      "address": "7B Gateway Shopping Center",
+      "city": "Edwardsville",
+      "zip": "18704",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Restore Integrative Wellness Center - Elkins Park",
+      "address": "8003 Old York Road",
+      "city": "Elkins Park",
+      "zip": "19027",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Organic Remedies - Enola",
+      "address": "4425 Valley Road",
+      "city": "Enola",
+      "zip": "17025",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "ZenLeaf-Ephrata",
+      "address": "848 East Main Street, Ste F",
+      "city": "Ephrata",
+      "zip": "17522",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Erie Peach",
+      "address": "1950 Rotunda Drive",
+      "city": "Erie",
+      "zip": "16509",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Erie",
+      "address": "2108 W. 8th Street",
+      "city": "Erie",
+      "zip": "16505",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Millcreek",
+      "address": "4934 W. Ridge Road",
+      "city": "Erie",
+      "zip": "16506",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Erie",
+      "address": "7851 Peach Street",
+      "city": "Erie",
+      "zip": "16509",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf",
+      "address": "7891 Peach St.",
+      "city": "Erie",
+      "zip": "16509",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Exton",
+      "address": "801-807 N. Pottstown Pike",
+      "city": "Exton",
+      "zip": "19341",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Fairless Hills",
+      "address": "203 Lincoln Highway",
+      "city": "Fairless Hills",
+      "zip": "19030",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Vytal Options - Fogelsville",
+      "address": "7720 Main St.",
+      "city": "Fogelsville",
+      "zip": "18051",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Gettysburg",
+      "address": "1380 York Rd.",
+      "city": "Gettysburg",
+      "zip": "17325",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ayr Wellness - Gibsonia",
+      "address": "112 Northtowne Sq",
+      "city": "Gibsonia",
+      "zip": "15044",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Greensburg",
+      "address": "305 East Pittsburgh Street",
+      "city": "Greensburg",
+      "zip": "15601",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Greenburg",
+      "address": "5133 US 30",
+      "city": "Greensburg",
+      "zip": "15601",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Hamburg",
+      "address": "140 Wilderness Trail",
+      "city": "Hamburg",
+      "zip": "19526",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE Hanover",
+      "address": "361 Eisenhower Drive",
+      "city": "Hanover",
+      "zip": "17331",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Fluent Care - Hanover",
+      "address": "648 Frederick Street",
+      "city": "Hanover",
+      "zip": "17331",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Harrisburg",
+      "address": "137 S. 17th Street",
+      "city": "Harrisburg",
+      "zip": "17104",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Harrisburg",
+      "address": "2500-2504 N 6th St",
+      "city": "Harrisburg",
+      "zip": "17110",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Vytal Options - Harrisburg",
+      "address": "4711 Queen Avenue Suite 101",
+      "city": "Harrisburg",
+      "zip": "17109",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Harrisburg",
+      "address": "7040 Jonestown Road",
+      "city": "Harrisburg",
+      "zip": "17112",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ethos - Hazleton",
+      "address": "113 Woodbine Street #2",
+      "city": "Hazleton",
+      "zip": "18202",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Hermitage",
+      "address": "2880 E. State Street",
+      "city": "Hermitage",
+      "zip": "16148",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Horsham",
+      "address": "255 Horsham Road",
+      "city": "Horsham",
+      "zip": "19044",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ayr Wellness - Indiana",
+      "address": "2244 Oakland Ave",
+      "city": "Indiana",
+      "zip": "15701",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Irwin",
+      "address": "9337 Lincoln Highway",
+      "city": "Irwin",
+      "zip": "15642",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Johnstown",
+      "address": "339 Main Street",
+      "city": "Johnstown",
+      "zip": "15901",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Vytal Options - Kennett Square",
+      "address": "716 W Baltimore Pike",
+      "city": "Kennett Square",
+      "zip": "19348",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - King of Prussia",
+      "address": "100 N Warner Rd",
+      "city": "King of Prussia",
+      "zip": "19406",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - King of Prussia",
+      "address": "445 West DeKalb Pike",
+      "city": "King of Prussia",
+      "zip": "19706",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Lancaster",
+      "address": "1440 Manheim Pike",
+      "city": "Lancaster",
+      "zip": "17601",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Terra Pharm - Lancaster",
+      "address": "1521 Oregon Pike",
+      "city": "Lancaster",
+      "zip": "17601",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Lancaster",
+      "address": "1603 Manheim Pike #1651",
+      "city": "Lancaster",
+      "zip": "17601",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Lancaster",
+      "address": "1866 Fruitville Pike",
+      "city": "Lancaster",
+      "zip": "17601",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Verilife - Lancaster",
+      "address": "2359 Lincoln Highway East",
+      "city": "Lancaster",
+      "zip": "17602",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Apothecarium Dispensary - Lancaster",
+      "address": "2405 Covered Bridge Dr, Suite 125",
+      "city": "Lancaster",
+      "zip": "17602",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Vytal Options - Lancaster",
+      "address": "39 E Chestnut Street",
+      "city": "Lancaster",
+      "zip": "17602",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Vytal Options - Lansdale",
+      "address": "850 S. Valley Forge Road, Suite P",
+      "city": "Lansdale",
+      "zip": "19446",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Latrobe",
+      "address": "117 Beatty County Rd",
+      "city": "Latrobe",
+      "zip": "15650",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Keystone ReLeaf",
+      "address": "1600 Cumberland Street",
+      "city": "Lebanon",
+      "zip": "17042",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Lebanon",
+      "address": "815 Cumberland Street",
+      "city": "Lebanon",
+      "zip": "17042",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Terrapin Care Station - Lewisburg",
+      "address": "400 International Dr.",
+      "city": "Lewisburg",
+      "zip": "17837",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Limerick",
+      "address": "451 W Ridge Pike Suite 461",
+      "city": "Limerick",
+      "zip": "19468",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Linwood",
+      "address": "2400 Market St.",
+      "city": "Linwood",
+      "zip": "19014",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Terrapin Care Station - Lock Haven",
+      "address": "209 Woodward Ave.",
+      "city": "Lock Haven",
+      "zip": "17745",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Malvern",
+      "address": "249 Planebrook Road",
+      "city": "Malvern",
+      "zip": "19355",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Meadville",
+      "address": "18914 Park Avenue Plaza",
+      "city": "Meadville",
+      "zip": "16335",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Mechanicsburg",
+      "address": "5202 Simpson Ferry Rd. Ste. 108",
+      "city": "Mechanicsburg",
+      "zip": "17050",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Fluent Care - Mechanicburg",
+      "address": "6200 Carlise Pike",
+      "city": "Mechanicsburg",
+      "zip": "17050",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Mercer",
+      "address": "225 Westside Square Drive",
+      "city": "Mercer",
+      "zip": "16137",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ascend Dispensary - Monaca",
+      "address": "1451 Old BrodHead Rd",
+      "city": "Monaca",
+      "zip": "15061",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Monroeville",
+      "address": "130 Mall Circle Drive",
+      "city": "Monroeville",
+      "zip": "15146",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Monroeville",
+      "address": "3838 William Penn Highway",
+      "city": "Monroeville",
+      "zip": "15146",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Monroeville",
+      "address": "3841 William Penn Highway",
+      "city": "Monroeville",
+      "zip": "15146",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Montgomery",
+      "address": "721 Bethlehem Pike",
+      "city": "Montgomeryville",
+      "zip": "18936",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ayr Wellness - Montgomeryville",
+      "address": "801 Horsham Rd.",
+      "city": "Montgomeryville",
+      "zip": "18936",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ethos - Montgomeryville",
+      "address": "921 Bethlehem Pike",
+      "city": "Montgomeryville",
+      "zip": "18936",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Morton",
+      "address": "409 Baltimore Pike",
+      "city": "Morton",
+      "zip": "19070",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Mt Pocono",
+      "address": "3192 SR940 Suite 101",
+      "city": "Mt Pocono",
+      "zip": "18344",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - New Castle",
+      "address": "2622 W. State Street",
+      "city": "New Castle",
+      "zip": "16101",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ayr Wellness - New Castle",
+      "address": "809 Sampson Street",
+      "city": "New Castle",
+      "zip": "16101",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - New Kensington",
+      "address": "215 Tarentum Bridge Road",
+      "city": "New Kensington",
+      "zip": "15068",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - New Kensington",
+      "address": "307 Central City Plaza",
+      "city": "New Kensington",
+      "zip": "15068",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Maitri Medicinals - New Stanton",
+      "address": "100 Bair Blvd",
+      "city": "New Stanton",
+      "zip": "15672",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Insa - Flower for Real Life",
+      "address": "3511 West Chester Pike",
+      "city": "Newtown Square",
+      "zip": "19073",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Liberty - Norristown",
+      "address": "2030 West Main Street",
+      "city": "Norristown",
+      "zip": "19403",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Norristown",
+      "address": "436 Egypt Rd.",
+      "city": "Norristown",
+      "zip": "19403",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Organic Remedies - Paoli",
+      "address": "1538-40 E. Lancaster Ave",
+      "city": "Paoli",
+      "zip": "19301",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Philadelphia",
+      "address": "1221 Chestnut Street",
+      "city": "Philadelphia",
+      "zip": "19107",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Philadelphia",
+      "address": "1222-1226 Arch Street",
+      "city": "Philadelphia",
+      "zip": "19107",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Verilfe - Philadelphia",
+      "address": "1300 S Christopher Columbus Blvd Ste 11",
+      "city": "Philadelphia",
+      "zip": "19147",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf-Philadelphia",
+      "address": "1321 N.Front Street",
+      "city": "Philadelphia",
+      "zip": "19122",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ethos - Notheast Philadelphia",
+      "address": "2467 Grant Avenue",
+      "city": "Philadelphia",
+      "zip": "19114",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Philadelphia",
+      "address": "2504 Welsh Road",
+      "city": "Philadelphia",
+      "zip": "19152",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - South Philadelphia",
+      "address": "300 Packer Avenue",
+      "city": "Philadelphia",
+      "zip": "19148",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Philadelphia",
+      "address": "3519 Lancaster Ave.",
+      "city": "Philadelphia",
+      "zip": "19104",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Rise - Philadelphia",
+      "address": "3903 Aramingo Ave",
+      "city": "Philadelphia",
+      "zip": "19137",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Philadelphia",
+      "address": "4502 City Avenue",
+      "city": "Philadelphia",
+      "zip": "19131",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Northern Liberties Philadelphia",
+      "address": "475 N 5th Street",
+      "city": "Philadelphia",
+      "zip": "19123",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Philadelphia",
+      "address": "501-505 S. Broad St.",
+      "city": "Philadelphia",
+      "zip": "19147",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Philadelphia",
+      "address": "5058 City Avenue",
+      "city": "Philadelphia",
+      "zip": "19131",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Liberty - Philadelphia",
+      "address": "8900 Krewstown Road",
+      "city": "Philadelphia",
+      "zip": "19115",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Restore Integrative Wellness Center - Philadelphia",
+      "address": "957-963 Frankford Avenue",
+      "city": "Philadelphia",
+      "zip": "19125",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Phoenixville",
+      "address": "500 Kimberton Road",
+      "city": "Phoenixville",
+      "zip": "19460",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Emerald - North Hills",
+      "address": "7811 McKnight Road",
+      "city": "Pittburgh",
+      "zip": "15237",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Pittsburgh",
+      "address": "200 Federal St.",
+      "city": "Pittsburgh",
+      "zip": "15212",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Pittsburgh",
+      "address": "2009 East Carson St",
+      "city": "Pittsburgh",
+      "zip": "15203",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Delta 9 Pittsburgh",
+      "address": "211 52nd Street",
+      "city": "Pittsburgh",
+      "zip": "15201",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Allegheny County",
+      "address": "2116 Penn Avenue",
+      "city": "Pittsburgh",
+      "zip": "15222",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "DRK MTR – Strip District",
+      "address": "2400 Penn Ave",
+      "city": "Pittsburgh",
+      "zip": "15222",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Liberty - Pittsburgh",
+      "address": "3105 W Liberty Ave",
+      "city": "Pittsburgh",
+      "zip": "15216",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Terra Pharm - Penn Hills",
+      "address": "349 Rodi Road",
+      "city": "Pittsburgh",
+      "zip": "15235",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "DRK MTR - Brentwood",
+      "address": "4228 Brownsville Road",
+      "city": "Pittsburgh",
+      "zip": "15227",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ethos - Fayette (Pittsburg)",
+      "address": "470 Home Drive",
+      "city": "Pittsburgh",
+      "zip": "15275",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ethos - Pittsburgh North of Harmarville (Harmarville)",
+      "address": "5 Alpha Drive East",
+      "city": "Pittsburgh",
+      "zip": "15238",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ethos - Pittsburgh South (Pleasant Hills)",
+      "address": "560 Clairton Boulevard",
+      "city": "Pittsburgh",
+      "zip": "15236",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Pittsburgh Squirrel Hill",
+      "address": "5600 Forward Avenue",
+      "city": "Pittsburgh",
+      "zip": "15217",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Maitri Medicinals - Pittsburgh",
+      "address": "5845 Centre Ave",
+      "city": "Pittsburgh",
+      "zip": "15206",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Organic Remedies - North Pittsburgh",
+      "address": "7402 McKnight Road",
+      "city": "Pittsburgh",
+      "zip": "15237",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Apothecarium Dispensary - Plymouth Meeting",
+      "address": "420 Plymouth Road",
+      "city": "Plymouth Meeting",
+      "zip": "19462",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ayr Wellness - Plymouth Meeting",
+      "address": "505 W Germantown Pike",
+      "city": "Plymouth Meeting",
+      "zip": "19462",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Verilife - Plymouth Meeting",
+      "address": "601 W. Germantown Pike",
+      "city": "Plymouth Meeting",
+      "zip": "19462",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Restore Integrative Wellness Center - Pottstown",
+      "address": "1450 East High Street",
+      "city": "Pottstown",
+      "zip": "19464",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Verilife - Pottstown",
+      "address": "204 Shoemaker Rd., A",
+      "city": "Pottstown",
+      "zip": "19464",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Pottsville",
+      "address": "101 N. Centre St.",
+      "city": "Pottsville",
+      "zip": "17901",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Verilife - Quakertown",
+      "address": "895 S. West End Blvd.",
+      "city": "Quakertown",
+      "zip": "18951",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Lancaster",
+      "address": "201 Lancaster Ave",
+      "city": "Reading",
+      "zip": "19611",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Reading",
+      "address": "300 Cherry Street",
+      "city": "Reading",
+      "zip": "19602",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Reading",
+      "address": "3225 N. 5th Street Highway",
+      "city": "Reading",
+      "zip": "19605",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Robinson",
+      "address": "6300 Robinson Center Dr.",
+      "city": "Robinson",
+      "zip": "15205",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Local Leaf by Penn Health Group",
+      "address": "109 Crossroads Rd",
+      "city": "Scottsdale",
+      "zip": "15683",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Scranton",
+      "address": "1137 Moosic Street",
+      "city": "Scranton",
+      "zip": "18505",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Columbia Care - Keyser Dispensary",
+      "address": "1740 North Keyser Avenue",
+      "city": "Scranton",
+      "zip": "18508",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Scranton",
+      "address": "340 S Washington Ave",
+      "city": "Scranton",
+      "zip": "18505",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ascend Dispensary - Scranton",
+      "address": "605 Davis Street",
+      "city": "Scranton",
+      "zip": "18505",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Sellersville",
+      "address": "64 N. Main Street",
+      "city": "Sellersville",
+      "zip": "18960",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Verilife - Shamokin",
+      "address": "520 N. Shamokin Street",
+      "city": "Shamokin",
+      "zip": "17872",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Hive - Shamokin Dam",
+      "address": "2625 North Susquehanna Trail",
+      "city": "Shamokin Dam",
+      "zip": "17876",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Somerset",
+      "address": "250 Stoystown Rd",
+      "city": "Somerset",
+      "zip": "15501",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - State College",
+      "address": "1248 S. Atherton Street",
+      "city": "State College",
+      "zip": "16801",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Hive- State College",
+      "address": "1612 N. Atherton St",
+      "city": "State College",
+      "zip": "16802",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Vytal Options - State College",
+      "address": "1653 North Atherton Street",
+      "city": "State College",
+      "zip": "16803",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Verilife - State College",
+      "address": "1820 S. Atherton Street",
+      "city": "State College",
+      "zip": "16801",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Steelton",
+      "address": "801 South Front Street",
+      "city": "Steelton",
+      "zip": "17113",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Apothecarium Dispensary - Stroudsburg",
+      "address": "1523 N 9th Street",
+      "city": "Stroudsburg",
+      "zip": "18360",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - Stroudsburg",
+      "address": "852 N. 9th St.",
+      "city": "Stroudsburg",
+      "zip": "18360",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Apothecarium Dispensary - Thorndale",
+      "address": "2701 Lincoln Highway East",
+      "city": "Thorndale",
+      "zip": "19372",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Maitri Medicinals - Uniontown",
+      "address": "27-31 West Main Street",
+      "city": "Uniontown",
+      "zip": "15401",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Terra Pharm - Uniontown",
+      "address": "575 Morgantown Road",
+      "city": "Uniontown",
+      "zip": "15401",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - Warminster",
+      "address": "435 York Rd.",
+      "city": "Warminster",
+      "zip": "18974",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Washington",
+      "address": "200 Adios Drive, Suite 20",
+      "city": "Washington",
+      "zip": "15301",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Washington",
+      "address": "360 Washington Rd",
+      "city": "Washington",
+      "zip": "15301",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - Washington",
+      "address": "799 West Chestnut Street",
+      "city": "Washington",
+      "zip": "15301",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - Wayne",
+      "address": "707 West Lancaster Ave",
+      "city": "Wayne",
+      "zip": "19087",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ascend Dispensary - Wayne",
+      "address": "745 Lancaster Ave",
+      "city": "Wayne",
+      "zip": "19087",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Beyond Hello - West Chester",
+      "address": "1261 West Chester Pike",
+      "city": "West Chester",
+      "zip": "19382",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - West Chester (Chadd Ford)",
+      "address": "300 Oakland Rd.",
+      "city": "West Chester",
+      "zip": "19382",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Rise - West Mifflin",
+      "address": "6111 Mountain View Drive",
+      "city": "West Mifflin",
+      "zip": "15122",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Terra Pharm - White Oak",
+      "address": "1985 Lincoln Way",
+      "city": "White Oak",
+      "zip": "15131",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Harvest of Whitehall",
+      "address": "1809 MacArthur Rd",
+      "city": "Whitehall",
+      "zip": "18052",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ascend Dispensary - Whitehall",
+      "address": "2030 MacArthur Road",
+      "city": "Whitehall",
+      "zip": "18052",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Wilkes-Barre Township",
+      "address": "1000 Wilkes-Barre Township Blvd.",
+      "city": "Wilkes-Barre",
+      "zip": "18702",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Ethos - Wilkes Barre",
+      "address": "326 Bear Creek Commons",
+      "city": "Wilkes-Barre",
+      "zip": "18702",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Columbia Care - Wilkes-Barre",
+      "address": "765 Kidder Street",
+      "city": "Wilkes-Barre",
+      "zip": "18702",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Hive - Williamsport",
+      "address": "1490 High Street",
+      "city": "Williamsport",
+      "zip": "17701",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Verilife - Williamsport",
+      "address": "2300 E. 3rd Street",
+      "city": "Williamsport",
+      "zip": "17701",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Liberty Dispensary",
+      "address": "2510 W. Moreland Rd.",
+      "city": "Willow Grove",
+      "zip": "19090",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Sunnyside - Wyomissing",
+      "address": "208 N. Park Rd., Unit 1",
+      "city": "Wyomissing",
+      "zip": "19610",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Standard Farms - Wyomissing",
+      "address": "2800 State Hill Rd.",
+      "city": "Wyomissing",
+      "zip": "19610",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Restore Integrative Wellness Center - Yeadon",
+      "address": "735 Church Lane",
+      "city": "Yeadon",
+      "zip": "19050",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Organic Remedies - York",
+      "address": "1098 Haines Road",
+      "city": "York",
+      "zip": "17402",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Curaleaf - York",
+      "address": "1513 North George Street",
+      "city": "York",
+      "zip": "17402",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "RISE - York",
+      "address": "2139 White St.",
+      "city": "York",
+      "zip": "17404",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - York",
+      "address": "2300 E Market Street, Suite L",
+      "city": "York",
+      "zip": "17402",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Zen Leaf - York",
+      "address": "890 Loucks Road",
+      "city": "York",
+      "zip": "17404",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    },
+    {
+      "name": "Trulieve - Zelienople",
+      "address": "22095 Perry Highway Suite 301",
+      "city": "Zelienople",
+      "zip": "16063",
+      "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    }
+  ]
+}

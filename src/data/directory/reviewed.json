@@ -1,0 +1,83 @@
+[
+  {
+    "state": "MI",
+    "name": "Winewood Organics",
+    "address": "2394 Winewood Ave",
+    "city": "Ann Arbor",
+    "zip": "48103",
+    "source": "https://www.winewoodorganics.com/contact",
+    "asOf": "2026-12-11"
+  },
+  {
+    "state": "MI",
+    "name": "Information Entropy – Broadway",
+    "address": "1115 Broadway St",
+    "city": "Ann Arbor",
+    "zip": "48105",
+    "source": "https://www.informationentropy.com/aa",
+    "asOf": "2026-12-11"
+  },
+  {
+    "state": "CO",
+    "name": "Del Mundo Cannabis – East Colfax",
+    "address": "6302 E Colfax Ave",
+    "city": "Denver",
+    "zip": "80220",
+    "source": "https://www.delmundocannabis.com/locations/east-colfax/",
+    "asOf": "2026-12-11"
+  },
+  {
+    "state": "CO",
+    "name": "Del Mundo Cannabis – South Broadway",
+    "address": "2394 S Broadway",
+    "city": "Denver",
+    "zip": "80210",
+    "source": "https://www.delmundocannabis.com/",
+    "asOf": "2026-12-11"
+  },
+  {
+    "state": "CA",
+    "name": "Berkeley Patients Group",
+    "address": "2366 San Pablo Ave",
+    "city": "Berkeley",
+    "zip": "94702",
+    "source": "https://www.mybpg.com/",
+    "asOf": "2026-12-11"
+  },
+  {
+    "state": "CA",
+    "name": "The Apothecarium – Castro",
+    "address": "2029 Market St",
+    "city": "San Francisco",
+    "zip": "94114",
+    "source": "https://apothecarium.com/locations/",
+    "asOf": "2026-12-11"
+  },
+  {
+    "state": "CA",
+    "name": "The Apothecarium – Marina",
+    "address": "2414 Lombard St",
+    "city": "San Francisco",
+    "zip": "94123",
+    "source": "https://apothecarium.com/locations/",
+    "asOf": "2026-12-11"
+  },
+  {
+    "state": "CA",
+    "name": "The Apothecarium – SOMA",
+    "address": "527 Howard St",
+    "city": "San Francisco",
+    "zip": "94105",
+    "source": "https://apothecarium.com/locations/",
+    "asOf": "2026-12-11"
+  },
+  {
+    "state": "CA",
+    "name": "The Apothecarium – Berkeley",
+    "address": "2312 Telegraph Ave",
+    "city": "Berkeley",
+    "zip": "94704",
+    "source": "https://apothecarium.com/locations/",
+    "asOf": "2026-12-11"
+  }
+]
