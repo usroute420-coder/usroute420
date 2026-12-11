@@ -1,0 +1,642 @@
+{
+  "asOf": "2026-12-09",
+  "rows": [
+    {
+      "name": "Mass Wellspring",
+      "city": "Acton",
+      "address": "18 Powdermill Rd",
+      "zip": "01720",
+      "source": "http://masswellspring.org/wp/"
+    },
+    {
+      "name": "Alternative Therapies Group",
+      "city": "Amesbury",
+      "address": "49 Macy St",
+      "zip": "01913",
+      "source": "http://atgma.org/"
+    },
+    {
+      "name": "Apothca",
+      "city": "Arlington",
+      "address": "1386 Massachusetts Ave",
+      "zip": "02476",
+      "source": "https://apothca.com/"
+    },
+    {
+      "name": "Insa",
+      "city": "Avon",
+      "address": "20 Stockwell Dr",
+      "zip": "02322",
+      "source": "https://insa.com/locations/"
+    },
+    {
+      "name": "Central Ave Compassionate Care, Inc",
+      "city": "Ayer",
+      "address": "31 Central Avenue",
+      "zip": "01432",
+      "source": "https://centralavecare.org/"
+    },
+    {
+      "name": "Apothca",
+      "city": "Boston",
+      "address": "54 Hyde Park Ave",
+      "zip": "02130",
+      "source": "https://apothca.com/"
+    },
+    {
+      "name": "Berkshire Roots",
+      "city": "Boston",
+      "address": "253 Meridian Street",
+      "zip": "02128",
+      "source": "https://berkshireroots.com/"
+    },
+    {
+      "name": "Mayflower Medicinals",
+      "city": "Boston",
+      "address": "230 Harvard Ave",
+      "zip": "02134",
+      "source": "https://www.mayflowermedicinals.com/"
+    },
+    {
+      "name": "Patriot Care",
+      "city": "Boston",
+      "address": "21 Milk St",
+      "zip": "02109",
+      "source": "https://patriotcare.org/"
+    },
+    {
+      "name": "Alternative Compassion Services",
+      "city": "Bridgewater",
+      "address": "693 Elm St",
+      "zip": "02324",
+      "source": "http://acscompassion.com/"
+    },
+    {
+      "name": "Theory Wellness",
+      "city": "Bridgewater",
+      "address": "1050 Elm St",
+      "zip": "02324",
+      "source": "https://theorywellness.org/ma/ma-faq/"
+    },
+    {
+      "name": "In Good Health",
+      "city": "Brockton",
+      "address": "1200 W Chestnut St",
+      "zip": "02301",
+      "source": "https://ingoodhealthma.com/stores/in-good-health-medical"
+    },
+    {
+      "name": "NETA",
+      "city": "Brookline",
+      "address": "160 Washington St",
+      "zip": "02445",
+      "source": "https://www.netacare.org/dispensary-locations"
+    },
+    {
+      "name": "Commonwealth Alternative Care",
+      "city": "Cambridge",
+      "address": "1385 Cambridge Street",
+      "zip": "02139",
+      "source": "https://www.commonwealthaltcare.org/"
+    },
+    {
+      "name": "Green Gold Group",
+      "city": "Charlton",
+      "address": "46 Worcester Rd",
+      "zip": "01507",
+      "source": "http://www.greengold.group/"
+    },
+    {
+      "name": "Mass Alternative Care",
+      "city": "Chicopee",
+      "address": "1247 E Main St",
+      "zip": "01020",
+      "source": "https://www.massaltcare.com/"
+    },
+    {
+      "name": "Theory Wellness",
+      "city": "Chicopee",
+      "address": "672 Fuller Rd",
+      "zip": "01020",
+      "source": "https://theorywellness.org/ma/ma-faq/"
+    },
+    {
+      "name": "Sanctuary Medicinals",
+      "city": "Danvers",
+      "address": "2 Electronics Ave Ste 20",
+      "zip": "01923",
+      "source": "https://www.sanctuarymeddanvers.com/"
+    },
+    {
+      "name": "Ethos Cannabis",
+      "city": "Dorchester",
+      "address": "50 Clapp St",
+      "zip": "02125",
+      "source": "https://ethoscannabis.com/"
+    },
+    {
+      "name": "Insa",
+      "city": "Easthampton",
+      "address": "122 Pleasant St, Suite 144",
+      "zip": "01027",
+      "source": "https://insa.com/locations/"
+    },
+    {
+      "name": "Liberty Cannabis",
+      "city": "Easthampton",
+      "address": "155 Northampton St",
+      "zip": "01027",
+      "source": "https://libertycannabis.com/"
+    },
+    {
+      "name": "Bask",
+      "city": "Fairhaven",
+      "address": "2 Pequod Rd",
+      "zip": "02719",
+      "source": "https://www.cometobask.com/"
+    },
+    {
+      "name": "Nature's Medicines",
+      "city": "Fall River",
+      "address": "482 Globe St",
+      "zip": "02724",
+      "source": "http://naturesmedicines.com/"
+    },
+    {
+      "name": "Northeast Alternatives",
+      "city": "Fall River",
+      "address": "999 Williams S Canning Blvd",
+      "zip": "02721",
+      "source": "https://nealternatives.com/"
+    },
+    {
+      "name": "Ethos Cannabis",
+      "city": "Fitchburg",
+      "address": "20 Authority Drive",
+      "zip": "01420",
+      "source": "https://ethoscannabis.com"
+    },
+    {
+      "name": "Green Meadows Farm",
+      "city": "Fitchburg",
+      "address": "50 Whalon Street",
+      "zip": "01420",
+      "source": "https://greenmeadows.com"
+    },
+    {
+      "name": "Beacon Compassion Inc.",
+      "city": "Framingham",
+      "address": "315 Worcester Rd",
+      "zip": "01701",
+      "source": "https://uptopdispensary.com/"
+    },
+    {
+      "name": "Cultivate",
+      "city": "Framingham",
+      "address": "250 Worcester Rd",
+      "zip": "01702",
+      "source": "https://www.cultivatemass.com"
+    },
+    {
+      "name": "Temescal Wellness",
+      "city": "Framingham",
+      "address": "665 Cochituate Rd Ste B",
+      "zip": "01701",
+      "source": "https://ma.temescalwellness.com/"
+    },
+    {
+      "name": "NETA",
+      "city": "Franklin",
+      "address": "162 Grove St",
+      "zip": "02038",
+      "source": "https://dutchie.com/dispensary/neta-franklin-med"
+    },
+    {
+      "name": "Sanctuary Medicinals",
+      "city": "Gardner",
+      "address": "16 Pearson Blvd",
+      "zip": "01440",
+      "source": "https://www.sanctuarymed.com/"
+    },
+    {
+      "name": "Mission",
+      "city": "Georgetown",
+      "address": "401 E Main St",
+      "zip": "01833",
+      "source": "https://missiondispensaries.com/"
+    },
+    {
+      "name": "Theory Wellness",
+      "city": "Great Barrington",
+      "address": "394 Stockbridge Rd",
+      "zip": "01230",
+      "source": "https://www.theorywellness.org/"
+    },
+    {
+      "name": "Patriot Care",
+      "city": "Greenfield",
+      "address": "7 Legion Ave",
+      "zip": "01301",
+      "source": "https://patriotcare.org/"
+    },
+    {
+      "name": "The Heirloom Collective",
+      "city": "Hadley",
+      "address": "457 Russell St",
+      "zip": "01035",
+      "source": "https://www.theheirloomcollective.us"
+    },
+    {
+      "name": "Curaleaf",
+      "city": "Hanover",
+      "address": "2001 Washington St Ste B",
+      "zip": "02339",
+      "source": "https://curaleaf.com/"
+    },
+    {
+      "name": "East Coast Pharms",
+      "city": "Holyoke",
+      "address": "630 Beaulieu Street",
+      "zip": "01040",
+      "source": "https://eastcoastpharms.com/"
+    },
+    {
+      "name": "Native Sun Wellness, Inc.",
+      "city": "Hudson",
+      "address": "37 Coolidge Street",
+      "zip": "01749",
+      "source": "https://www.nativesuncannabis.com/"
+    },
+    {
+      "name": "Temescal Wellness",
+      "city": "Hudson",
+      "address": "252 Coolidge St",
+      "zip": "01749",
+      "source": "https://ma.temescalwellness.com/"
+    },
+    {
+      "name": "Alternative Compassion Services",
+      "city": "Hull",
+      "address": "175 George Washington Blvd",
+      "zip": "02045",
+      "source": "https://acscompassion.com/"
+    },
+    {
+      "name": "Cultivate",
+      "city": "Leicester",
+      "address": "1764 Main St",
+      "zip": "01524",
+      "source": "https://www.cultivatemass.com/"
+    },
+    {
+      "name": "Patriot Care",
+      "city": "Lowell",
+      "address": "70 Industrial Ave E",
+      "zip": "01852",
+      "source": "https://patriotcare.org/"
+    },
+    {
+      "name": "Apothca",
+      "city": "Lynn",
+      "address": "491 Lynnway",
+      "zip": "01905",
+      "source": "https://apothca.com/"
+    },
+    {
+      "name": "CommCan",
+      "city": "Mansfield",
+      "address": "611 West Street",
+      "zip": "02084",
+      "source": "https://www.commcan.com/"
+    },
+    {
+      "name": "Garden Remedies",
+      "city": "Marlborough",
+      "address": "416 Boston Post Road E",
+      "zip": "01752",
+      "source": "https://gardenremedies.com/"
+    },
+    {
+      "name": "Green Meadows Farm, LLC",
+      "city": "Marlborough",
+      "address": "239 Boston Post Rd W",
+      "zip": "01752",
+      "source": "https://greenmeadows.com/locations/marlborough/"
+    },
+    {
+      "name": "Health Circle, Inc.",
+      "city": "Marshfield",
+      "address": "120 Enterprise Drive",
+      "zip": "02053",
+      "source": "https://healthcirclema.com/cannabis-dispensary-marshfield-ma/"
+    },
+    {
+      "name": "Triple M",
+      "city": "Mashpee",
+      "address": "29 Echo Rd",
+      "zip": "02649",
+      "source": "https://www.mm-ma.org/"
+    },
+    {
+      "name": "Theory Wellness",
+      "city": "Medford",
+      "address": "162 Mystic Ave",
+      "zip": "02155",
+      "source": "https://theorywellness.org/ma/ma-faq/"
+    },
+    {
+      "name": "Garden Remedies",
+      "city": "Melrose",
+      "address": "732 Newburyport Tpke",
+      "zip": "02176",
+      "source": "https://gardenremedies.com/"
+    },
+    {
+      "name": "beWell Organic Medicine",
+      "city": "Merrimac",
+      "address": "17 Broad St",
+      "zip": "01860",
+      "source": "https://www.bewell420.com/"
+    },
+    {
+      "name": "ARL Healthcare",
+      "city": "Middleborough",
+      "address": "29 Harding St",
+      "zip": "02346",
+      "source": "https://panaceawellness.com"
+    },
+    {
+      "name": "Suncrafted",
+      "city": "Middleborough",
+      "address": "477 Wareham Street",
+      "zip": "02346",
+      "source": "https://suncraftedma.com/"
+    },
+    {
+      "name": "The Green Harbor Dispensary",
+      "city": "Middleborough",
+      "address": "29 Abbey Ln",
+      "zip": "02346",
+      "source": "https://greenharbordispensary.com/"
+    },
+    {
+      "name": "Perpetual Brands",
+      "city": "Millbury",
+      "address": "12 Latti Farm Road",
+      "zip": "01527",
+      "source": "https://plantdispensaries.com/"
+    },
+    {
+      "name": "CommCan",
+      "city": "Millis",
+      "address": "1525 Main St",
+      "zip": "02054",
+      "source": "https://www.commcan.com/"
+    },
+    {
+      "name": "Bountiful Farms",
+      "city": "Natick",
+      "address": "13 Mercer Rd",
+      "zip": "01760",
+      "source": "https://www.bountifulfarms.care/"
+    },
+    {
+      "name": "Garden Remedies",
+      "city": "Newton",
+      "address": "697 Washington St",
+      "zip": "02458",
+      "source": "https://gardenremedies.com/"
+    },
+    {
+      "name": "Verilife",
+      "city": "Newton",
+      "address": "232 Boylston Street",
+      "zip": "02459",
+      "source": "https://www.verilife.com/"
+    },
+    {
+      "name": "NETA",
+      "city": "Northampton",
+      "address": "118 Conz St",
+      "zip": "01060",
+      "source": "https://www.netacare.org/dispensary-locations"
+    },
+    {
+      "name": "Middlesex Integrative Medicine",
+      "city": "Norwood",
+      "address": "76 Astor Ave",
+      "zip": "02062",
+      "source": "https://mimrmd.com/"
+    },
+    {
+      "name": "Curaleaf",
+      "city": "Oxford",
+      "address": "425 Main St",
+      "zip": "01540",
+      "source": "https://curaleaf.com/"
+    },
+    {
+      "name": "Green Gold Group, Inc",
+      "city": "Palmer",
+      "address": "1140 Thorndike Street",
+      "zip": "01069",
+      "source": "https://www.greengold.group/palmer-dispensary-menu/"
+    },
+    {
+      "name": "Berkshire Roots",
+      "city": "Pittsfield",
+      "address": "501 Dalton Ave",
+      "zip": "01201",
+      "source": "https://www.berkshireroots.com/"
+    },
+    {
+      "name": "Temescal Wellness",
+      "city": "Pittsfield",
+      "address": "10 Callahan Dr",
+      "zip": "01201",
+      "source": "https://ma.temescalwellness.com/"
+    },
+    {
+      "name": "Triple M",
+      "city": "Plymouth",
+      "address": "9 Collins Ave",
+      "zip": "02360",
+      "source": "https://triplemdispensary.com/location/plymouth-ma/shop/"
+    },
+    {
+      "name": "Panacea Wellness",
+      "city": "Quincy",
+      "address": "216 Ricciuti Dr",
+      "zip": "02169",
+      "source": "https://panaceawellness.com/"
+    },
+    {
+      "name": "Fine Fettle",
+      "city": "Rowley",
+      "address": "116 Newburyport Tpke",
+      "zip": "01969",
+      "source": "https://www.finefettle.com/locations/mass/"
+    },
+    {
+      "name": "Alternative Therapies Group",
+      "city": "Salem",
+      "address": "50 Grove St",
+      "zip": "01970",
+      "source": "http://atgma.org/"
+    },
+    {
+      "name": "Alternative Therapies Group",
+      "city": "Salisbury",
+      "address": "107 Elm St",
+      "zip": "01952",
+      "source": "http://atgma.org/"
+    },
+    {
+      "name": "In Good Health",
+      "city": "Sandwich",
+      "address": "449 Route 130",
+      "zip": "02563",
+      "source": "https://ingoodhealthma.com/stores/in-good-health-sandwich"
+    },
+    {
+      "name": "Four Daughters Compassionate Care",
+      "city": "Sharon",
+      "address": "2 Merchant St. Suite 1",
+      "zip": "02067",
+      "source": ""
+    },
+    {
+      "name": "The Botanist",
+      "city": "Shrewsbury",
+      "address": "235 Hartford Tpke",
+      "zip": "01545",
+      "source": "https://www.shopbotanist.com/"
+    },
+    {
+      "name": "Verilife",
+      "city": "Shrewsbury",
+      "address": "939 Boston Tpke",
+      "zip": "01545",
+      "source": "https://www.verilife.com/ma"
+    },
+    {
+      "name": "Solar Therapeutics",
+      "city": "Somerset",
+      "address": "1400 Brayton Point Rd",
+      "zip": "02725",
+      "source": "https://solarthera.com/"
+    },
+    {
+      "name": "Liberty Cannabis",
+      "city": "Somerville",
+      "address": "304 Somerville Avenue",
+      "zip": "02143",
+      "source": "https://libertycannabis.com/shop/somerville/"
+    },
+    {
+      "name": "Revolutionary Clinics",
+      "city": "Somerville",
+      "address": "67 Broadway",
+      "zip": "02145",
+      "source": "https://www.revolutionaryclinics.org/?utm_source=local&utm_medium=organic&utm_campaign=gmb"
+    },
+    {
+      "name": "Green Meadows",
+      "city": "Southbridge",
+      "address": "64 Mill St",
+      "zip": "01550",
+      "source": "https://greenmeadows.com/"
+    },
+    {
+      "name": "INSA",
+      "city": "Springfield",
+      "address": "506 Cottage St",
+      "zip": "01104",
+      "source": "https://myinsa.com/"
+    },
+    {
+      "name": "Insa",
+      "city": "Springfield",
+      "address": "1200 W Columbus Ave",
+      "zip": "01105",
+      "source": "https://insa.com/stores/insa-springfield/product/flower-motorbreath-15-18850"
+    },
+    {
+      "name": "In Good Health",
+      "city": "Taunton",
+      "address": "30 Mozzone Blvd",
+      "zip": "02780",
+      "source": "https://ingoodhealthma.com/"
+    },
+    {
+      "name": "Medicine Man Wellness, LLC",
+      "city": "Taunton",
+      "address": "446 Winthrop Street",
+      "zip": "02780",
+      "source": "https://medicinemandispensary.com/"
+    },
+    {
+      "name": "Blackstone Valley Cannabis",
+      "city": "Uxbridge",
+      "address": "79 River Rd",
+      "zip": "01569",
+      "source": "https://bvcannabis.com/"
+    },
+    {
+      "name": "Rhelm Cannabis",
+      "city": "West Bridgewater",
+      "address": "63 Maple Street",
+      "zip": "02379",
+      "source": "https://www.rhelmcannabis.com/"
+    },
+    {
+      "name": "Affinity",
+      "city": "West Springfield",
+      "address": "175 Circuit Ave",
+      "zip": "01089",
+      "source": "https://www.affinityne.com"
+    },
+    {
+      "name": "Coastal Healing",
+      "city": "Westport",
+      "address": "248 State Road",
+      "zip": "02790",
+      "source": "https://coastalhealingwestport.com/"
+    },
+    {
+      "name": "Sanctuary Medicinals",
+      "city": "Woburn",
+      "address": "130 Commerce Way",
+      "zip": "01801",
+      "source": "https://www.sanctuarymedwoburn.com"
+    },
+    {
+      "name": "Good Chemistry",
+      "city": "Worcester",
+      "address": "9 Harrison St",
+      "zip": "01604",
+      "source": "http://ma.goodchem.org/"
+    },
+    {
+      "name": "Mission",
+      "city": "Worcester",
+      "address": "640 Lincoln Street, Suite 200",
+      "zip": "01605",
+      "source": "https://missiondispensaries.com/dispensaries/ma/worcester/"
+    },
+    {
+      "name": "Resinate",
+      "city": "Worcester",
+      "address": "1191 Millbury St",
+      "zip": "01607",
+      "source": "https://www.iresinate.com/"
+    },
+    {
+      "name": "The Botanist",
+      "city": "Worcester",
+      "address": "65 Pullman St",
+      "zip": "01606",
+      "source": "https://www.shopbotanist.com/"
+    }
+  ]
+}

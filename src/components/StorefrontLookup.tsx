@@ -5,7 +5,14 @@ import mi from '../data/directory/MI.json';
 import co from '../data/directory/CO.json';
 import ca from '../data/directory/CA.json';
 
+import ut from '../data/directory/UT.json';
+import vt from '../data/directory/VT.json';
+import ma from '../data/directory/MA.json';
+
 const directories = {
+  UT: { data: ut, coverage: 'Medical cannabis pharmacies in the Utah directory', registry: 'https://medicalcannabis.utah.gov/pharmacy-locations/' },
+  VT: { data: vt, coverage: 'Vermont medical-access dispensary listings', registry: 'https://ccb.vermont.gov/med-dispensaries' },
+  MA: { data: ma, coverage: 'Massachusetts medical dispensary listings from the state locator and operators', registry: 'https://masscannabiscontrol.com/where-to-buy/' },
   PA: { data: pa, coverage: 'Pennsylvania Department of Health dispensaries reported with product', registry: 'https://www.pa.gov/agencies/health/programs/medical-marijuana/dispensaries' },
   MI: { data: mi, coverage: 'Partial coverage from JARS and individually reviewed Michigan stores', registry: 'https://www.michigan.gov/cra/verify-a-license-1' },
   CO: { data: co, coverage: 'Partial coverage from LivWell and individually reviewed Colorado stores', registry: 'https://data.colorado.gov/Government/Licensed-Marijuana-Businesses-in-Colorado/93ae-ftjz' },
@@ -34,7 +41,7 @@ export function StorefrontLookup({ state, name }: { state: keyof typeof director
     <h2 className="font-serif text-2xl font-black">{name} dispensary lookup</h2>
     <p>{coverage}. {rows.length} locations.</p>
     <p className="text-sm">Check the store’s hours and availability before traveling. <a className="underline" href={registry}>State licensing directory</a></p>
-    <label className="block font-semibold">Search by city, ZIP code, street, or store name
+    <label className="block font-semibold">{state === 'UT' || state === 'VT' ? 'Search by city, street, or store name' : 'Search by city, ZIP code, street, or store name'}
       <input type="search" value={query} onChange={event => setQuery(event.target.value)}
         className="block mt-1 w-full rounded-lg border border-slate-400 bg-white p-3 font-normal" />
     </label>
@@ -46,10 +53,10 @@ export function StorefrontLookup({ state, name }: { state: keyof typeof director
         const address = `${row.address}, ${row.city}, ${state} ${row.zip}`;
         return <li key={address + row.name} className="rounded-xl border border-slate-200 bg-white p-4">
           <h3 className="font-bold">{row.name}</h3><p>{address}</p>
-          <p className="text-sm text-slate-600">{state === 'PA' ? 'State report dated' : 'Operator listing checked'} {row.asOf}</p>
+          <p className="text-sm text-slate-600">{state === 'PA' ? 'State report dated' : ['UT', 'VT', 'MA'].includes(state) ? 'Directory snapshot' : 'Operator listing checked'} {row.asOf}</p>
           <div className="mt-2 flex flex-wrap gap-4 text-sm underline">
             <a href={'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address)}>Directions</a>
-            {state !== 'PA' && <a href={row.source}>Store details</a>}
+            {state !== 'PA' && row.source && <a href={row.source}>Store details</a>}
           </div>
         </li>;
       })}
