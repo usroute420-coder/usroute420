@@ -198,7 +198,6 @@ export const USRoute420Section: React.FC<USRoute420SectionProps> = ({
                 </option>
               ))}
             </select>
-            </a>
 
             <a 
               href="#state-laws-comparison" 
