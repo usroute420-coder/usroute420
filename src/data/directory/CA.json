@@ -1,0 +1,152 @@
+{
+  "asOf": "2026-12-11",
+  "rows": [
+    {
+      "name": "Embarc Alameda Cannabis Dispensary",
+      "source": "https://goembarc.com/location/alameda-dispensary",
+      "zip": "94501",
+      "city": "Alameda",
+      "address": "1616 Webster St"
+    },
+    {
+      "name": "Chico Dispensary",
+      "source": "https://goembarc.com/location/chico-dispensary",
+      "zip": "95926",
+      "city": "Chico",
+      "address": "185 Cohasset Rd"
+    },
+    {
+      "name": "Colusa",
+      "source": "https://goembarc.com/location/colusa-dispensary",
+      "zip": "95932",
+      "city": "Colusa",
+      "address": "2967 Davison Ct, Suite B"
+    },
+    {
+      "name": "Embarc Fairfield Cannabis Dispensary",
+      "source": "https://goembarc.com/location/fairfield-dispensary",
+      "zip": "94533",
+      "city": "Fairfield",
+      "address": "180 Serrano Dr Suite A"
+    },
+    {
+      "name": "Embarc Fontana Cannabis Dispensary",
+      "source": "https://goembarc.com/location/fontana-dispensary",
+      "zip": "92335",
+      "city": "Fontana",
+      "address": "9132 Sierra Ave."
+    },
+    {
+      "name": "Embarc Fresno Shaw Cannabis Dispensary",
+      "source": "https://goembarc.com/location/fresno-dispensary-shaw-ave",
+      "zip": "93711",
+      "city": "Fresno",
+      "address": "1784 W Shaw Ave"
+    },
+    {
+      "name": "Embarc Fresno Cannabis Dispensary",
+      "source": "https://goembarc.com/location/fresno-dispensary-blackstone-ave",
+      "zip": "93726",
+      "city": "Fresno",
+      "address": "4592 N Blackstone Ave Suite 103"
+    },
+    {
+      "name": "Embarc Dispensary Madera",
+      "source": "https://goembarc.com/location/madera-dispensary",
+      "zip": "93638",
+      "city": "Madera",
+      "address": "530 E Yosemite Ave"
+    },
+    {
+      "name": "Embarc Martinez Cannabis Dispensary",
+      "source": "https://goembarc.com/location/martinez-dispensary",
+      "zip": "94553",
+      "city": "Martinez",
+      "address": "3503 Alhambra Ave"
+    },
+    {
+      "name": "Embarc Redwood City Cannabis Dispensary",
+      "source": "https://goembarc.com/location/redwood-city-dispensary",
+      "zip": "94063",
+      "city": "Redwood City",
+      "address": "1870 Broadway"
+    },
+    {
+      "name": "Riverside Cannabis Dispensary on Magnolia Ave",
+      "source": "https://goembarc.com/location/riverside-dispensary-magnolia-ave",
+      "zip": "92505",
+      "city": "Riverside",
+      "address": "10921 Magnolia Ave"
+    },
+    {
+      "name": "Riverside Cannabis Dispensary on University Ave",
+      "source": "https://goembarc.com/location/riverside-dispensary-university-ave",
+      "zip": "92507",
+      "city": "Riverside",
+      "address": "1601 University Ave"
+    },
+    {
+      "name": "Embarc Sacramento Cannabis Dispensary",
+      "source": "https://goembarc.com/location/sacramento-dispensary",
+      "zip": "95823",
+      "city": "Sacramento",
+      "address": "6233 Mack Rd"
+    },
+    {
+      "name": "San Bruno Dispensary",
+      "source": "https://goembarc.com/location/san-bruno-dispensary",
+      "zip": "94066",
+      "city": "San Bruno",
+      "address": "120 El Camino Real"
+    },
+    {
+      "name": "Embarc San Pablo Cannabis Dispensary",
+      "source": "https://goembarc.com/location/san-pablo-dispensary",
+      "zip": "94806",
+      "city": "San Pablo",
+      "address": "14501 San Pablo Ave, Suite B"
+    },
+    {
+      "name": "Embarc Meyers Cannabis Dispensary",
+      "source": "https://goembarc.com/location/meyers-dispensary",
+      "zip": "96150",
+      "city": "South Lake Tahoe",
+      "address": "3008 US-50"
+    },
+    {
+      "name": "Embarc Tahoe Cannabis Dispensary",
+      "source": "https://goembarc.com/location/tahoe-dispensary",
+      "zip": "96150",
+      "city": "South Lake Tahoe",
+      "address": "4035 Lake Tahoe Blvd"
+    },
+    {
+      "name": "Stockton Cannabis Dispensary on Route 99",
+      "source": "https://goembarc.com/location/stockton-dispensary-route-99",
+      "zip": "95215",
+      "city": "Stockton",
+      "address": "4895 CA-99 C"
+    },
+    {
+      "name": "Embarc Tracy Cannabis Dispensary",
+      "source": "https://goembarc.com/location/tracy-dispensary",
+      "zip": "95304",
+      "city": "Tracy",
+      "address": "2706 Pavilion Pkwy #110"
+    },
+    {
+      "name": "Embarc Ventura Cannabis Dispensary",
+      "source": "https://goembarc.com/location/ventura-dispensary",
+      "zip": "93001",
+      "city": "Ventura",
+      "address": "1890 E Main St"
+    },
+    {
+      "name": "Embarc Cannabis Outlet in Woodland, CA",
+      "source": "https://goembarc.com/location/woodland-dispensary",
+      "zip": "95776",
+      "city": "Woodland",
+      "address": "825 East St Suites 102 & 103"
+    }
+  ]
+}

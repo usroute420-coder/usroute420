@@ -1,0 +1,51 @@
+import { useState } from 'react';
+import pa from '../data/directory/PA.json';
+import mi from '../data/directory/MI.json';
+import co from '../data/directory/CO.json';
+import ca from '../data/directory/CA.json';
+
+const directories = {
+  PA: { data: pa, coverage: 'Pennsylvania Department of Health dispensaries reported with product', registry: 'https://www.pa.gov/agencies/health/programs/medical-marijuana/dispensaries' },
+  MI: { data: mi, coverage: 'Partial directory from the JARS Michigan store list', registry: 'https://www.michigan.gov/cra/verify-a-license-1' },
+  CO: { data: co, coverage: 'Partial directory from LivWell Colorado', registry: 'https://data.colorado.gov/Government/Licensed-Marijuana-Businesses-in-Colorado/93ae-ftjz' },
+  CA: { data: ca, coverage: 'Partial directory from Embarc California', registry: 'https://www.cannabis.ca.gov/resources/search-for-licensed-business/' },
+};
+
+export function hasStorefrontLookup(state: string): state is keyof typeof directories {
+  return Object.hasOwn(directories, state);
+}
+
+export function StorefrontLookup({ state, name }: { state: keyof typeof directories; name: string }) {
+  const [query, setQuery] = useState('');
+  const { data, coverage, registry } = directories[state];
+  const words = query.toLowerCase().trim().split(/\s+/);
+  const matches = data.rows.filter(row => {
+    const location = [row.name, row.address, row.city, row.zip].join(' ').toLowerCase();
+    return words.every(word => location.includes(word));
+  });
+
+  return <section className="space-y-4">
+    <h2 className="font-serif text-2xl font-black">{name} dispensary lookup</h2>
+    <p>{coverage}. {data.rows.length} locations. {state === 'PA' ? 'State report dated' : 'Operator directory checked'} {data.asOf}.</p>
+    <p className="text-sm">Check the store’s hours and availability before traveling. <a className="underline" href={registry}>State licensing directory</a></p>
+    <label className="block font-semibold">Search by city, ZIP code, street, or store name
+      <input type="search" value={query} onChange={event => setQuery(event.target.value)}
+        className="block mt-1 w-full rounded-lg border border-slate-400 bg-white p-3 font-normal" />
+    </label>
+    <p role="status">{matches.length ? `${matches.length} matching locations` : 'No locations in this directory match your search.'}
+      {query && <button className="ml-3 underline" onClick={() => setQuery('')}>Clear search</button>}
+    </p>
+    <ul className="grid grid-cols-1 gap-3 md:grid-cols-2">
+      {matches.map(row => {
+        const address = `${row.address}, ${row.city}, ${state} ${row.zip}`;
+        return <li key={address + row.name} className="rounded-xl border border-slate-200 bg-white p-4">
+          <h3 className="font-bold">{row.name}</h3><p>{address}</p>
+          <div className="mt-2 flex flex-wrap gap-4 text-sm underline">
+            <a href={'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address)}>Directions</a>
+            <a href={row.source}>{state === 'PA' ? 'State report (PDF)' : 'Store details'}</a>
+          </div>
+        </li>;
+      })}
+    </ul>
+  </section>;
+}

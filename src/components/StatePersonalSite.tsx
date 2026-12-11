@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { StorefrontLookup, hasStorefrontLookup } from './StorefrontLookup';
 import MedicalCannabisGuide from './MedicalCannabisGuide';
 import { 
   ArrowLeft, 
@@ -708,7 +709,10 @@ export const StatePersonalSite: React.FC<StatePersonalSiteProps> = ({
         )}
 
         {/* TAB 4: DISPENSARY DIRECTORY */}
-        {activeTab === 'dispensaries' && (
+        {activeTab === 'dispensaries' && hasStorefrontLookup(state.id) && (
+          <StorefrontLookup key={state.id} state={state.id} name={state.name} />
+        )}
+        {activeTab === 'dispensaries' && !hasStorefrontLookup(state.id) && (
           <div className="space-y-6 animate-in fade-in duration-150">
             
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">

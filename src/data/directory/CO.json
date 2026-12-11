@@ -1,0 +1,61 @@
+{
+  "asOf": "2026-12-11",
+  "rows": [
+    {
+      "name": "LivWell Berthoud",
+      "address": "1015 N 2nd St",
+      "city": "Berthoud",
+      "zip": "80513",
+      "source": "https://livwell.com/locations/berthoud-dispensary"
+    },
+    {
+      "name": "LivWell Broomfield",
+      "address": "137 Nickel Street",
+      "city": "Broomfield",
+      "zip": "80020",
+      "source": "https://livwell.com/locations/broomfield-dispensary"
+    },
+    {
+      "name": "LivWell Tower Road",
+      "address": "6651 N Tower Rd Suite 120",
+      "city": "Denver",
+      "zip": "80249",
+      "source": "https://livwell.com/locations/denver-dia-dispensary"
+    },
+    {
+      "name": "LivWell Uptown",
+      "address": "706 East 17th Avenue Suite 102",
+      "city": "Denver",
+      "zip": "80203",
+      "source": "https://livwell.com/locations/uptown-denver-dispensary"
+    },
+    {
+      "name": "LivWell Denver Tech Center",
+      "address": "7795 E. Belleview Ave #2",
+      "city": "Denver",
+      "zip": "80237",
+      "source": "https://livwell.com/locations/denver-tech-center-dispensary"
+    },
+    {
+      "name": "LivWell Federal Heights",
+      "address": "8860 Federal Blvd #66E",
+      "city": "Federal Heights",
+      "zip": "80260",
+      "source": "https://livwell.com/locations/federal-heights-dispensary"
+    },
+    {
+      "name": "LivWell Fort Collins",
+      "address": "900 N College Ave",
+      "city": "Fort Collins",
+      "zip": "80524",
+      "source": "https://livwell.com/locations/fort-collins-dispensary"
+    },
+    {
+      "name": "LivWell Garden City",
+      "address": "2647 8th Ave",
+      "city": "Garden City",
+      "zip": "80631",
+      "source": "https://livwell.com/locations/garden-city-dispensary"
+    }
+  ]
+}
