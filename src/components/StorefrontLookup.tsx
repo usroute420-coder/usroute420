@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import reviewed from '../data/directory/reviewed.json';
 import pa from '../data/directory/PA.json';
 import mi from '../data/directory/MI.json';
 import co from '../data/directory/CO.json';
@@ -6,9 +7,9 @@ import ca from '../data/directory/CA.json';
 
 const directories = {
   PA: { data: pa, coverage: 'Pennsylvania Department of Health dispensaries reported with product', registry: 'https://www.pa.gov/agencies/health/programs/medical-marijuana/dispensaries' },
-  MI: { data: mi, coverage: 'Partial directory from the JARS Michigan store list', registry: 'https://www.michigan.gov/cra/verify-a-license-1' },
-  CO: { data: co, coverage: 'Partial directory from LivWell Colorado', registry: 'https://data.colorado.gov/Government/Licensed-Marijuana-Businesses-in-Colorado/93ae-ftjz' },
-  CA: { data: ca, coverage: 'Partial directory from Embarc California', registry: 'https://www.cannabis.ca.gov/resources/search-for-licensed-business/' },
+  MI: { data: mi, coverage: 'Partial coverage from JARS and individually reviewed Michigan stores', registry: 'https://www.michigan.gov/cra/verify-a-license-1' },
+  CO: { data: co, coverage: 'Partial coverage from LivWell and individually reviewed Colorado stores', registry: 'https://data.colorado.gov/Government/Licensed-Marijuana-Businesses-in-Colorado/93ae-ftjz' },
+  CA: { data: ca, coverage: 'Partial coverage from Embarc and individually reviewed California stores', registry: 'https://www.cannabis.ca.gov/resources/search-for-licensed-business/' },
 };
 
 export function hasStorefrontLookup(state: string): state is keyof typeof directories {
@@ -19,14 +20,19 @@ export function StorefrontLookup({ state, name }: { state: keyof typeof director
   const [query, setQuery] = useState('');
   const { data, coverage, registry } = directories[state];
   const words = query.toLowerCase().trim().split(/\s+/);
-  const matches = data.rows.filter(row => {
+  const imported = data.rows.map(row => ({ ...row, asOf: data.asOf }));
+  const addressKey = (row: { zip: string; address: string }) => row.zip + '|' + row.address.trim().toLowerCase();
+  const importedKeys = new Set(imported.map(addressKey));
+  const extra = reviewed.filter(row => row.state === state && !importedKeys.has(addressKey(row)));
+  const rows = [...imported, ...extra].sort((a, b) => a.city.localeCompare(b.city) || a.name.localeCompare(b.name));
+  const matches = rows.filter(row => {
     const location = [row.name, row.address, row.city, row.zip].join(' ').toLowerCase();
     return words.every(word => location.includes(word));
   });
 
   return <section className="space-y-4">
     <h2 className="font-serif text-2xl font-black">{name} dispensary lookup</h2>
-    <p>{coverage}. {data.rows.length} locations. {state === 'PA' ? 'State report dated' : 'Operator directory checked'} {data.asOf}.</p>
+    <p>{coverage}. {rows.length} locations.</p>
     <p className="text-sm">Check the store’s hours and availability before traveling. <a className="underline" href={registry}>State licensing directory</a></p>
     <label className="block font-semibold">Search by city, ZIP code, street, or store name
       <input type="search" value={query} onChange={event => setQuery(event.target.value)}
@@ -40,6 +46,7 @@ export function StorefrontLookup({ state, name }: { state: keyof typeof director
         const address = `${row.address}, ${row.city}, ${state} ${row.zip}`;
         return <li key={address + row.name} className="rounded-xl border border-slate-200 bg-white p-4">
           <h3 className="font-bold">{row.name}</h3><p>{address}</p>
+          <p className="text-sm text-slate-600">{state === 'PA' ? 'State report dated' : 'Operator listing checked'} {row.asOf}</p>
           <div className="mt-2 flex flex-wrap gap-4 text-sm underline">
             <a href={'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address)}>Directions</a>
             <a href={row.source}>{state === 'PA' ? 'State report (PDF)' : 'Store details'}</a>

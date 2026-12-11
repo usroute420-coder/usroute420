@@ -119,6 +119,24 @@ def refresh(state):
     print(f"{state}: {len(rows)} storefronts, {stamp}")
 
 
+def export_csv():
+    export = DATA / "storefronts.csv"
+    with export.open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=["state", "name", "address", "city", "zip", "evidence", "asOf", "source"])
+        writer.writeheader()
+        reviewed = json.loads((DATA / "reviewed.json").read_text())
+        for state in SOURCES:
+            file = DATA / f"{state}.json"
+            if file.exists():
+                data = json.loads(file.read_text())
+                evidence = "State reported product available" if state == "PA" else "Listed by operator"
+                writer.writerows(dict(row, state=state, evidence=evidence, asOf=data["asOf"]) for row in data["rows"])
+                imported = {(row["zip"], row["address"].strip().lower()) for row in data["rows"]}
+                for row in reviewed:
+                    if row["state"] == state and (row["zip"], row["address"].strip().lower()) not in imported:
+                        writer.writerow(dict(row, evidence="Operator address manually reviewed"))
+
+
 if __name__ == "__main__":
     errors = []
     for state in SOURCES:
@@ -126,15 +144,6 @@ if __name__ == "__main__":
             refresh(state)
         except Exception as exc:
             errors.append(f"{state}: {exc}")
-    export = DATA / "storefronts.csv"
-    with export.open("w", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=["state", "name", "address", "city", "zip", "evidence", "asOf", "source"])
-        writer.writeheader()
-        for state in SOURCES:
-            file = DATA / f"{state}.json"
-            if file.exists():
-                data = json.loads(file.read_text())
-                evidence = "State reported product available" if state == "PA" else "Listed by operator"
-                writer.writerows(dict(row, state=state, evidence=evidence, asOf=data["asOf"]) for row in data["rows"])
+    export_csv()
     if errors:
         sys.exit("\n".join(errors))
