@@ -12,7 +12,19 @@ import ma from '../data/directory/MA.json';
 import tx from '../data/directory/TX.json';
 import sd from '../data/directory/SD.json';
 
+import nm from '../data/directory/NM.json';
+import ok from '../data/directory/OK.json';
+import or from '../data/directory/OR.json';
+import wa from '../data/directory/WA.json';
+
+const licenseDirectories = new Set(['NM', 'OK', 'OR', 'WA']);
+
 const directories = {
+  NM: { data: nm, coverage: 'New Mexico cannabis retailer addresses from the CTU directory. Operating status and current stock unconfirmed', registry: 'https://cannabistraininguniversity.com/directory/new-mexico/dispensaries/' },
+  OK: { data: ok, coverage: 'Oklahoma medical dispensary addresses from the CTU directory. Operating status and current stock unconfirmed', registry: 'https://cannabistraininguniversity.com/directory/oklahoma/dispensaries/' },
+  OR: { data: or, coverage: 'Oregon recreational retailer addresses from the CTU directory. Operating status and current stock unconfirmed', registry: 'https://cannabistraininguniversity.com/directory/oregon/dispensaries/' },
+  WA: { data: wa, coverage: 'Washington cannabis retailer addresses from the CTU directory. Operating status and current stock unconfirmed', registry: 'https://cannabistraininguniversity.com/directory/washington/dispensaries/' },
+
   TX: { data: tx, coverage: 'Prescription pickup sites. Confirm your order and pickup time with your operator before visiting', registry: 'https://www.dps.texas.gov/section/compassionate-use-program/licensed-dispensaries' },
   SD: { data: sd, coverage: 'Partial coverage of South Dakota medical dispensaries with street addresses, including a tribally operated location', registry: 'https://doh.sd.gov/programs/medical-cannabis/medical-cannabis-establishments/establishments-list/' },
   UT: { data: ut, coverage: 'Medical cannabis pharmacies in the Utah directory', registry: 'https://medicalcannabis.utah.gov/pharmacy-locations/' },
@@ -45,7 +57,7 @@ export function StorefrontLookup({ state, name }: { state: keyof typeof director
   return <section className="space-y-4">
     <h2 className="font-serif text-2xl font-black">{name} {state === 'TX' ? 'prescription pickup lookup' : 'dispensary lookup'}</h2>
     <p>{coverage}. {rows.length} locations.</p>
-    <p className="text-sm">Check the store’s hours and availability before traveling. <a className="underline" href={registry}>State licensing directory</a></p>
+    <p className="text-sm">Check the store’s hours and availability before traveling. <a className="underline" href={registry}>{licenseDirectories.has(state) ? 'Directory source' : 'State licensing directory'}</a></p>
     <label className="block font-semibold">{state === 'UT' || state === 'VT' ? 'Search by city, street, or store name' : 'Search by city, ZIP code, street, or store name'}
       <input type="search" value={query} onChange={event => setQuery(event.target.value)}
         className="block mt-1 w-full rounded-lg border border-slate-400 bg-white p-3 font-normal" />
@@ -58,10 +70,10 @@ export function StorefrontLookup({ state, name }: { state: keyof typeof director
         const address = `${row.address}, ${row.city}, ${state} ${row.zip}`;
         return <li key={address + row.name} className="rounded-xl border border-slate-200 bg-white p-4">
           <h3 className="font-bold">{row.name}</h3><p>{address}</p>
-          <p className="text-sm text-slate-600">{state === 'PA' ? 'State report dated' : ['UT', 'VT', 'MA', 'TX'].includes(state) ? 'Directory snapshot' : 'Operator listing checked'} {row.asOf}</p>
+          <p className="text-sm text-slate-600">{state === 'PA' ? 'State report dated' : (['UT', 'VT', 'MA', 'TX'].includes(state) || licenseDirectories.has(state)) ? 'Directory snapshot' : 'Operator listing checked'} {row.asOf}</p>
           <div className="mt-2 flex flex-wrap gap-4 text-sm underline">
             <a href={'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address)}>Directions</a>
-            {state !== 'PA' && row.source && <a href={row.source}>Store details</a>}
+            {state !== 'PA' && !licenseDirectories.has(state) && row.source && <a href={row.source}>Store details</a>}
           </div>
         </li>;
       })}

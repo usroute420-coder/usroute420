@@ -125,7 +125,7 @@ def export_csv():
         writer = csv.DictWriter(stream, fieldnames=["state", "name", "address", "city", "zip", "evidence", "asOf", "source"])
         writer.writeheader()
         reviewed = json.loads((DATA / "reviewed.json").read_text())
-        for state in [*SOURCES, "UT", "VT", "MA", "TX", "SD"]:
+        for state in [*SOURCES, "UT", "VT", "MA", "TX", "SD", "NM", "OK", "OR", "WA"]:
             file = DATA / f"{state}.json"
             if file.exists():
                 data = json.loads(file.read_text())
@@ -134,6 +134,8 @@ def export_csv():
                     evidence = "Medical access directory snapshot"
                 if state == "TX":
                     evidence = "Operator prescription pickup directory snapshot"
+                if state in {"NM", "OK", "OR", "WA"}:
+                    evidence = "CTU retailer directory; operation unconfirmed"
                 writer.writerows(dict(row, state=state, evidence=evidence, asOf=data["asOf"]) for row in data["rows"])
                 imported = {(row["zip"], row["address"].strip().lower()) for row in data["rows"]}
                 for row in reviewed:

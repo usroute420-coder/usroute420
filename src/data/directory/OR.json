@@ -1,0 +1,4205 @@
+{
+  "asOf": "2026-12-10",
+  "rows": [
+    {
+      "name": "MYTHOS",
+      "address": "851 NE Columbia Blvd. Portland OR",
+      "city": "97211 Portland",
+      "zip": "97211",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Beaver Bowls Cannabis Showroom",
+      "address": "1434 Pacific Blvd SE",
+      "city": "Albany",
+      "zip": "97321",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Canna Bros",
+      "address": "815 Southeast 9th Avenue",
+      "city": "Albany",
+      "zip": "97322",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Emerald Triangle Dispensary - Albany",
+      "address": "838 Pacific Blvd SE",
+      "city": "Albany",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Going Green Albany",
+      "address": "1225 Commercial Way SE",
+      "city": "Albany",
+      "zip": "97322",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Room Dispensary - Albany Pacific Blvd",
+      "address": "820 Pacific Blvd Suite B",
+      "city": "Albany",
+      "zip": "97321",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Homegrown Oregon - Albany",
+      "address": "921 9TH AVE SE",
+      "city": "Albany",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon Cannabis Co.",
+      "address": "1977 Santiam Hwy SE",
+      "city": "Albany",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Cannabis Shop",
+      "address": "37575 Century DR NE",
+      "city": "Albany",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Beaverton",
+      "address": "3695 SW Elliot Place",
+      "city": "Aloha",
+      "zip": "97003",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Shaw",
+      "address": "18918 SW Shaw St",
+      "city": "Aloha",
+      "zip": "97078",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Canna Bros - Amity",
+      "address": "108 S Trade St",
+      "city": "Amity",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Breeze Botanicals - Ashland",
+      "address": "1526 Siskiyou Blvd",
+      "city": "Ashland",
+      "zip": "97520",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kaleafa Cannabis Company - Ashland",
+      "address": "1253 Siskiyou Blvd, Ste A",
+      "city": "Ashland",
+      "zip": "97520",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kingston Cannabis Company",
+      "address": "2366 Ashland St",
+      "city": "Ashland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Ashland Main",
+      "address": "488 N Main St",
+      "city": "Ashland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Rogue Valley Cannabis - Ashland",
+      "address": "505 Siskiyou Blvd.",
+      "city": "Ashland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Spot Cannabis Collective Ashland",
+      "address": "800 N. MAIN ST.",
+      "city": "Ashland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Five Zero Trees - Astoria",
+      "address": "1169 Commercial St",
+      "city": "Astoria",
+      "zip": "97103",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Good Life Collective",
+      "address": "193 Marine Dr",
+      "city": "Astoria",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Hashstoria",
+      "address": "229 West Marine Dr, Suite C",
+      "city": "Astoria",
+      "zip": "97103",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Mr. Nice Guy - Bond St.",
+      "address": "730 Bond St, Suite B",
+      "city": "Astoria",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Mr. Nice Guy - Olney Ave",
+      "address": "690 Olney Ave",
+      "city": "Astoria",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Smooth Roots Astoria",
+      "address": "491 W Marine Dr",
+      "city": "Astoria",
+      "zip": "97103",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sweet Relief - Astoria,OR",
+      "address": "1444 Commercial St",
+      "city": "Astoria",
+      "zip": "97103",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Farmacy - Astoria",
+      "address": "2911 MARINE DR. SUITE B",
+      "city": "Astoria",
+      "zip": "97103",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Justice Cannabis Company",
+      "address": "21558 Hwy 99E NE",
+      "city": "Aurora",
+      "zip": "97002",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Blooming Deals by Cannabis Nation",
+      "address": "15915 NW Schendel Ave, #104",
+      "city": "Beaverton",
+      "zip": "97006",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Broadway Cannabis Market - Beaverton",
+      "address": "9952 SW Beaverton Hillsdale Hwy.",
+      "city": "Beaverton",
+      "zip": "97005",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Denney",
+      "address": "6950 SW 105th Ave",
+      "city": "Beaverton",
+      "zip": "97008",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Growing ReLeaf - Beaverton",
+      "address": "4160 SW 109th AVE, Between Home Depot and Target",
+      "city": "Beaverton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kaleafa Cannabis Company - Beaverton",
+      "address": "10920 SW Beaverton Hillsdale Hwy",
+      "city": "Beaverton",
+      "zip": "97005",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Aloha",
+      "address": "20595 SW Tualatin Valley Hwy",
+      "city": "Beaverton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Beaverton Allen",
+      "address": "14195 SW Allen Blvd",
+      "city": "Beaverton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Beaverton Hall",
+      "address": "8705 SW Hall Blvd",
+      "city": "Beaverton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Beaverton Regatta",
+      "address": "15930 SW Regatta LN",
+      "city": "Beaverton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Northwest Cannabis Company - Beaverton",
+      "address": "17877 NW Evergreen Pl",
+      "city": "Beaverton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon Bud Company - Beaverton",
+      "address": "3270 SW Cedar Hills Blvd, Suite 104",
+      "city": "Beaverton",
+      "zip": "97005",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Green Planet - Aloha",
+      "address": "21600 SW Tualatin Valley Hwy",
+      "city": "Beaverton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Green Planet - Beaverton",
+      "address": "10100 SW Canyon Rd.",
+      "city": "Beaverton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "CannaVida",
+      "address": "325 NE Franklin Ave",
+      "city": "Bend",
+      "zip": "97701",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cannabend",
+      "address": "3312 N Highway 97",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cannabis Nation SunRiver",
+      "address": "56789 Lunar Dr",
+      "city": "Bend",
+      "zip": "97707",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "DiamondTree - Westside Bend",
+      "address": "1233 NW Galveston Ave",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Fyre of Bend",
+      "address": "2650 NE Division St",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Cross Cannabis Emporium - Bend",
+      "address": "341 SW Century Dr",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Jenny's Dispensary Bend",
+      "address": "932 NE 3rd St, Suite 1",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Miracle Greens",
+      "address": "905 SE 3rd St",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregrown - Bend, Oregon",
+      "address": "1199 NW Wall St",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Substance - Division",
+      "address": "1814 NE Division St",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Substance - Empire",
+      "address": "20365 Empire Ave, Suite 140",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Flower Room - Downtown",
+      "address": "817 NW Hill St",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Herb Center- Bend",
+      "address": "2205 NE Division St",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Local Market",
+      "address": "1216 NE 1st St",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Tokyo Starfish Box Factory Dispensary",
+      "address": "542 NW Arizona Ave",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Tokyo Starfish SE 3rd St Dispensary",
+      "address": "923 SE 3rd St",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Top Shelf Medicine- Bend",
+      "address": "815 NE Greenwood Ave",
+      "city": "Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Bud Bros",
+      "address": "1240 Chetco Ave, Ste. E",
+      "city": "Brookings",
+      "zip": "97415",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "High Tide Wellness Center North",
+      "address": "1105 Chetco Avenue",
+      "city": "Brookings",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Brookings",
+      "address": "307 Fern Avenue",
+      "city": "Brookings",
+      "zip": "97415",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The farmers daughters dispensary",
+      "address": "1025 Chetco Ave",
+      "city": "Brookings",
+      "zip": "97415",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Top Shelf Cannabis - Brookings",
+      "address": "704 Chetco Ave",
+      "city": "Brookings",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "West Coast Organics",
+      "address": "855 Railroad St, Suite C",
+      "city": "Brookings",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Bahama Buds - Cannon Beach",
+      "address": "1088 S Hemlock St",
+      "city": "Cannon Beach",
+      "zip": "97110",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Purple Sunset Premium Cannabis",
+      "address": "3115 S Hemlock St",
+      "city": "Cannon Beach",
+      "zip": "97103",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Bud Bros. - Cave Junction",
+      "address": "335 S Redwood HWY",
+      "city": "Cave Junction",
+      "zip": "97523",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Budz Redwood",
+      "address": "214 Redwood Hwy",
+      "city": "Cave Junction",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Emerald Triangle Dispensary- Four Corners",
+      "address": "5022 Table Rock Rd Central Point, Oregon 97502",
+      "city": "Central Point",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Ocean Grown Cannabis Company - Medford",
+      "address": "1597 E Vilas Rd",
+      "city": "Central Point",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Rogue Valley Cannabis- Central Point",
+      "address": "6388 Crater Lake Ave",
+      "city": "Central Point",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Herbal Choices - Charleston",
+      "address": "63247 Troller Rd",
+      "city": "Charleston",
+      "zip": "97420",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon Bud Company - Clackamas",
+      "address": "16631 SE 82nd Drive",
+      "city": "Clackamas",
+      "zip": "97015",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Bahama Buds - Coos Bay",
+      "address": "1415 N Bayshore Dr",
+      "city": "Coos Bay",
+      "zip": "97420",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Herbal Choices - Coos Bay",
+      "address": "965 S 1st St",
+      "city": "Coos Bay",
+      "zip": "97420",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Pioneer Cannabis Co. - Coos Bay",
+      "address": "63049 HIGHWAY 101",
+      "city": "Coos Bay",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Positive Vibrations",
+      "address": "3682 Tremont st.",
+      "city": "Coos Bay",
+      "zip": "97420",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Hash It Out",
+      "address": "1080 W CENTRAL BLVD",
+      "city": "Coquille",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Beaver Bowls",
+      "address": "227 SW 6th St",
+      "city": "Corvallis",
+      "zip": "97333",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Bloominati Cannabis - Corvallis",
+      "address": "240 SW Washington Ave",
+      "city": "Corvallis",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Room Dispensary - Corvallis HWY 99",
+      "address": "2521 NW 9th St",
+      "city": "Corvallis",
+      "zip": "97330",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Room Dispensary - Corvallis OSU Campus",
+      "address": "111 NW 16th St",
+      "city": "Corvallis",
+      "zip": "97330",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Room Dispensary - Corvallis Southtown",
+      "address": "1665 SE 3rd Street",
+      "city": "Corvallis",
+      "zip": "97333",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "High Quality",
+      "address": "1435 NW 9th St Unit 110",
+      "city": "Corvallis",
+      "zip": "97330",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "High Quality - Twin Oaks Circle",
+      "address": "580 SW Twin Oaks Circle",
+      "city": "Corvallis",
+      "zip": "97333",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Marie Janes Cannabis Connection",
+      "address": "568 SW 3rd St",
+      "city": "Corvallis",
+      "zip": "97333",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Mystic Moss",
+      "address": "119 sw 4th st",
+      "city": "Corvallis",
+      "zip": "97333",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "OG Collective- Corvallis",
+      "address": "414 NW 4th st",
+      "city": "Corvallis",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sativa's Place",
+      "address": "1106 NW Van Buren Ave",
+      "city": "Corvallis",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Top Crop - Corvallis",
+      "address": "1945 NW 9th St",
+      "city": "Corvallis",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Top Shelf Medicine - Corvallis",
+      "address": "116 SW 4th St",
+      "city": "Corvallis",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Phresh Start - Cottage Grove",
+      "address": "710 Row River Road",
+      "city": "Cottage Grove",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Substance - Cottage Grove",
+      "address": "2715 ROW RIVER RD STE A",
+      "city": "Cottage Grove",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Holistic Co-op",
+      "address": "1049 E Main St",
+      "city": "Cottage Grove",
+      "zip": "97424",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Medication Station - Cottage Grove",
+      "address": "1041 N Pacific Coast Highway",
+      "city": "Cottage Grove",
+      "zip": "97424",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Damascus",
+      "address": "15252 OR-224 Suite B",
+      "city": "Damascus",
+      "zip": "97089",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Apple N.W.",
+      "address": "24180 SE Borges Rd",
+      "city": "Damascus",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Drain",
+      "address": "257 2nd Ave",
+      "city": "Drain",
+      "zip": "97435",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Chalice Farms - Dundee",
+      "address": "1178 SW OR-99W",
+      "city": "Dundee",
+      "zip": "97115",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Amazon Organics",
+      "address": "3443 Hilyard St. Suite F, Behind Dari Mart in south Eugene",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Apothca",
+      "address": "1205 Alder ST",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Better Daze",
+      "address": "1910 EMPIRE PARK DR",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Canna Leaf",
+      "address": "485 E Broadway",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cannabis On Time",
+      "address": "1985 W 7TH AVE",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Chalice Farms Recreational Weed Dispensary - Sorority House",
+      "address": "588 E 11th Ave",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cookies - Eugene",
+      "address": "1158 High St #101",
+      "city": "Eugene",
+      "zip": "97401",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Dark Matter - Eugene",
+      "address": "1675 Franklin Blvd",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Dreams Dispensary",
+      "address": "1000 Obie St",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Dreams Dispensary - Willamette St",
+      "address": "1111 Willamette Street",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Dreams Dispensary on 7th Ave",
+      "address": "1681 W 7th Ave",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Eugene",
+      "address": "1201 W 11th Ave",
+      "city": "Eugene",
+      "zip": "97402",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Emerald City Medicinal",
+      "address": "1474 W. 6th Avenue",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Eugene OG",
+      "address": "2045 Franklin Blvd",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Flowr of Lyfe",
+      "address": "114 West Broadway",
+      "city": "Eugene",
+      "zip": "97401",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Going Green Eugene",
+      "address": "439 W 1st Ave",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Grasslands Dispensary",
+      "address": "154 Lawrence St",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Health Eugene",
+      "address": "607 Highway 99 N",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Happy Haze",
+      "address": "1409 Oak St",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Hive Cannabis Connect",
+      "address": "2836 West 11th ave, Unit #2",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Holy Grail - Eugene",
+      "address": "1293 LINCOLN STREET",
+      "city": "Eugene",
+      "zip": "97401",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Jamaica Joel's",
+      "address": "37 W 13th Ave, #201",
+      "city": "Eugene",
+      "zip": "97401",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Eugene",
+      "address": "1291 West 7th Ave",
+      "city": "Eugene",
+      "zip": "97402",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Lucky Lion - Eugene",
+      "address": "2164 W 7th Ave",
+      "city": "Eugene",
+      "zip": "97402",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Moss Crossing",
+      "address": "2751 Friendly Street, \"The Friendliest Joint!\"",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Eugene 6th",
+      "address": "698 W 6th Ave",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Eugene River",
+      "address": "340 River Rd",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "New Millennium",
+      "address": "2893 Oak Street",
+      "city": "Eugene",
+      "zip": "97405",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Next Level Wellness",
+      "address": "2837 Willamette St, Suite A",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "NoDak Green Prairie",
+      "address": "390 Coburg Rd, Suite A2",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon's Green Rush",
+      "address": "2644 River Road",
+      "city": "Eugene",
+      "zip": "97404",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregrown - Eugene",
+      "address": "211 W 6TH AVE",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Peach Cannabis",
+      "address": "1553 Oak Street",
+      "city": "Eugene",
+      "zip": "97401",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Prohibition Falls",
+      "address": "2270 W 11th Ave",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Rare Earth Organics",
+      "address": "2880 Elmira Rd, Suite B",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "SpaceBuds The Dispensary",
+      "address": "741 Lincoln St",
+      "city": "Eugene",
+      "zip": "97401",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sweet Tree Farms",
+      "address": "4097 West 11th Ave",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "TJ's on Willamette",
+      "address": "1027 Willamette St., Suite. 1331",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Greener Side: Eugene",
+      "address": "1407 River Rd",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Herbal Connection",
+      "address": "463 River Ave",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The People's Wellness Center",
+      "address": "71 Centennial Loop, Suite B",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Track Town Collective",
+      "address": "3675 Franklin Blvd",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Twenty After Four Wellness",
+      "address": "420 Blair Blvd Ste A",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "WeedAgain - Eugene",
+      "address": "86784 Franklin Blvd, Unit A",
+      "city": "Eugene",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Buds4u Florence",
+      "address": "1480 Rhododendron Drive",
+      "city": "Florence",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Arboretum",
+      "address": "1541 HWY 101",
+      "city": "Florence",
+      "zip": "97439",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Bloominati Cannabis - Forest Grove",
+      "address": "2420 Pacific Ave",
+      "city": "Forest Grove",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Broadway Cannabis Market - Forest Grove",
+      "address": "3821 Pacific Ave Bldg A",
+      "city": "Forest Grove",
+      "zip": "97116",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Forest Grove",
+      "address": "3139 Pacific Ave",
+      "city": "Forest Grove",
+      "zip": "97116",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Forest Grove",
+      "address": "3331 Pacific Ave",
+      "city": "Forest Grove",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Phresh Cannabis",
+      "address": "2743 19th Ave",
+      "city": "Forest Grove",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Today’s Herbal Choice – Forest Grove",
+      "address": "3130 PACIFIC AVE",
+      "city": "Forest Grove",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sweet Relief Gearhart",
+      "address": "4210 HWY 101",
+      "city": "Gearhart",
+      "zip": "97138",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Club Sockeye",
+      "address": "29970 Ellensburg Ave.",
+      "city": "Gold Beach",
+      "zip": "97444",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Gold Beach",
+      "address": "29846 Ellensburg Ave",
+      "city": "Gold Beach",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Breeze Botanicals - Gold Hill",
+      "address": "315 Second Ave",
+      "city": "Gold Hill",
+      "zip": "97525",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Budz Cannabis Superstore",
+      "address": "3600 Merlin Road",
+      "city": "Grants Pass",
+      "zip": "97526",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cafe Verde",
+      "address": "2455 Rogue River Highway",
+      "city": "Grants Pass",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Diamond Cannabis",
+      "address": "300 SW 6th St",
+      "city": "Grants Pass",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Emerald Triangle Dispensary - Merlin",
+      "address": "3388 Merlin Rd",
+      "city": "Grants Pass",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Grants Pass",
+      "address": "162 NE Beacon Dr, #105",
+      "city": "Grants Pass",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Redwood Cannabis",
+      "address": "825 NE F St",
+      "city": "Grants Pass",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "SkunkRx",
+      "address": "8979 Rogue River Hwy",
+      "city": "Grants Pass",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Southern Oregon Cannabis Connection",
+      "address": "1950 NE 7th St",
+      "city": "Grants Pass",
+      "zip": "97526",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cannabis Nation Gresham",
+      "address": "1500 NE Division St",
+      "city": "Gresham",
+      "zip": "97030",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Mountain Fire",
+      "address": "21951 SE Stark St",
+      "city": "Gresham",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kaleafa Cannabis Company - Gresham",
+      "address": "1450 SE Orient Dr",
+      "city": "Gresham",
+      "zip": "97080",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Gresham",
+      "address": "505 NW Burnside Rd",
+      "city": "Gresham",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Gresham 3rd",
+      "address": "2445 SE 3rd Street",
+      "city": "Gresham",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "SWED.CO",
+      "address": "2058 NW Burnside Rd",
+      "city": "Gresham",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Happy Valley",
+      "address": "16416 SE Sunnyside Rd",
+      "city": "Happy Valley",
+      "zip": "97015",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Hillsboro",
+      "address": "2795 SE Tualatin Valley Hwy",
+      "city": "Hillsboro",
+      "zip": "97123",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kaleafa Cannabis Company - Hillsboro",
+      "address": "353 SW Walnut St",
+      "city": "Hillsboro",
+      "zip": "97123",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Mint Cannabis Co - Hillsboro",
+      "address": "1775 SE Tualatin Valley Hwy",
+      "city": "Hillsboro",
+      "zip": "97123",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Hillsboro",
+      "address": "1180 SE 13th Ave",
+      "city": "Hillsboro",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Speedy Janes",
+      "address": "733 SW Dennis Ave",
+      "city": "Hillsboro",
+      "zip": "97123",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Vth",
+      "address": "1234 SW Baseline St, A",
+      "city": "Hillsboro",
+      "zip": "97123",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Western Oregon Dispensary - Hillsboro",
+      "address": "652 SW Baseline St.",
+      "city": "Hillsboro",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Evergreen Cannabis Supply",
+      "address": "1408 13th St",
+      "city": "Hood River",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Farm Grass Table",
+      "address": "4140 Westcliff Drive",
+      "city": "Hood River",
+      "zip": "97031",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Frontier Farms - Hood River",
+      "address": "602 Oak St",
+      "city": "Hood River",
+      "zip": "97031",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Gorge Greenery",
+      "address": "13 Oak Street",
+      "city": "Hood River",
+      "zip": "97031",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Hood River Naturals",
+      "address": "1817 Cascade Ave",
+      "city": "Hood River",
+      "zip": "97031",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Hierba Buena",
+      "address": "3674 Pacific Hwy",
+      "city": "Hubbard",
+      "zip": "97032",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "420Ville",
+      "address": "210 Washington St W",
+      "city": "Huntington",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Knotty Leaves",
+      "address": "769 N Main, Suite C",
+      "city": "Independence",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Rocky Mtn Dispensary",
+      "address": "743 West Main Street",
+      "city": "John Day",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "M Thrive Organics - Joseph",
+      "address": "600 N Main St",
+      "city": "Joseph",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Elevate Northwest",
+      "address": "3700 River Rd N Suite 9",
+      "city": "Keizer",
+      "zip": "97303",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon Bud Company - Keizer",
+      "address": "3450 River Rd N",
+      "city": "Keizer",
+      "zip": "97303",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Stokes Dispensary",
+      "address": "4570 RIVER RD N",
+      "city": "Keizer",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The New Amsterdam - Kerby",
+      "address": "24394 REDWOOD HWY",
+      "city": "Kerby",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Cross Cannabis Emporium - North",
+      "address": "3165 River Rd",
+      "city": "Kiezer",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Green Planet - King City",
+      "address": "15350 SW 116th Ave",
+      "city": "King City",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "A Better Way Cannabis",
+      "address": "3255 Washburn Way, #4",
+      "city": "Klamath Falls",
+      "zip": "97603",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Emerald Triangle - HWY 97",
+      "address": "3945 N HIGHWAY 97",
+      "city": "Klamath Falls",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Emerald Triangle Dispensary - Klamath Falls",
+      "address": "3480 Washburn Way",
+      "city": "Klamath Falls",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Emerald Triangle Dispensary- Superstore",
+      "address": "2226 Washburn Way",
+      "city": "Klamath Falls",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Knottz Kfalls",
+      "address": "2437 S 6TH ST",
+      "city": "Klamath Falls",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "High Lakes Cannabis Co",
+      "address": "2820 Maywood Drive",
+      "city": "Klamath Falls",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Knottz",
+      "address": "51546 Highway 97, #7",
+      "city": "La Pine",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "House of Hash",
+      "address": "51456 US-97 #3",
+      "city": "La Pine",
+      "zip": "97739",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Hyroot Organics",
+      "address": "52410 River Pine Rd",
+      "city": "La Pine",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Northwest Cannabis Company",
+      "address": "17937 SW McEwan Rd",
+      "city": "Lake Oswego",
+      "zip": "97224",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Green Planet - Lake Oswego",
+      "address": "15171 Bangy Rd",
+      "city": "Lake Oswego",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Western Oregon Dispensary - Lake Oswego",
+      "address": "17750 LOWER BOONES FERRY RD #2",
+      "city": "Lake Oswego",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Buds 4 U - Lakeside",
+      "address": "72217 Highway 101",
+      "city": "Lakeside",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "High Desert Flower",
+      "address": "1250 S 12th St",
+      "city": "Lakeview",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Lebanon",
+      "address": "620 S Main St",
+      "city": "Lebanon",
+      "zip": "97355",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Lebanon 3",
+      "address": "2645 South Main Road",
+      "city": "Lebanon",
+      "zip": "97355",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Santiam Hwy",
+      "address": "260 Santiam Hwy",
+      "city": "Lebanon",
+      "zip": "97355",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Modern Forest",
+      "address": "634 S Main St",
+      "city": "Lebanon",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "THClear - Lebanon",
+      "address": "712 Park St",
+      "city": "Lebanon",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Weeds",
+      "address": "2175 S SANTIAM HWY",
+      "city": "Lebanon",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Wanderlust Premium Cannabis",
+      "address": "1111 S Main St",
+      "city": "Lebanon",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Attis Trading - Lincoln City",
+      "address": "3026 NE Highway 101",
+      "city": "Lincoln City",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Lincoln City Collective",
+      "address": "1266 SW 50th st",
+      "city": "Lincoln City",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Pacific Wave Resource Center - Lincoln City",
+      "address": "1543 NW 19th St",
+      "city": "Lincoln City",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Pipe Dreams Dispensary - Lincoln City",
+      "address": "1745 SW Highway 101, Suite C",
+      "city": "Lincoln City",
+      "zip": "97367",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Smooth Roots Lincoln City",
+      "address": "325 SE Hwy 101",
+      "city": "Lincoln City",
+      "zip": "97367",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sunray Cannabis",
+      "address": "1347 NW HWY 101",
+      "city": "Lincoln City",
+      "zip": "97367",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Central Organics",
+      "address": "780 SW 4th St",
+      "city": "Madras",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "DiamondTREE - Madras",
+      "address": "380 N Highway 26",
+      "city": "Madras",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Knottz - Madras",
+      "address": "108 SW D St, Suite A",
+      "city": "Madras",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Pioneer Cannabis Company",
+      "address": "141 SE, NW 5th St",
+      "city": "Madras",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon Coast Cannabis",
+      "address": "868 Laneda Ave",
+      "city": "Manzanita",
+      "zip": "97130",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Ridge Apothecary",
+      "address": "106 NE 8th St",
+      "city": "McMinnville",
+      "zip": "97128",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Smooth Roots McMinnville",
+      "address": "1500 SW Baker Street",
+      "city": "McMinnville",
+      "zip": "97128",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Top Shelf Cannabis - McMinnville",
+      "address": "353 SE Baker St Ste C",
+      "city": "McMinnville",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "ABC.Coop - The Angel Store",
+      "address": "633 MARKET ST STE 100",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "BUDZ Barn",
+      "address": "3528 South Pacific Highway",
+      "city": "Medford",
+      "zip": "97501",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "BUDZ Mart",
+      "address": "429 S Central Ave.",
+      "city": "Medford",
+      "zip": "97501",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "C&C Farms Rec Shop",
+      "address": "2390 W Main St, Suite D",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cannabiz Experience",
+      "address": "333 N Riverside Ave",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Crater Cannabis",
+      "address": "1180 Crater Lake Ave",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Emerald Triangle - McAndrews",
+      "address": "1818 E McAndrews RD",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Emerald Triangle Dispensary- Medford",
+      "address": "246 E. 10th St.",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kanopy 7 - West Medford",
+      "address": "1252 W McAndrews Rd, Suite 2",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kush Gardens Co. - Medford",
+      "address": "924 S Central Ave",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Medford Court",
+      "address": "1037 Court St.",
+      "city": "Medford",
+      "zip": "97501",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Pacific Hwy",
+      "address": "3460 N Pacific Highway",
+      "city": "Medford",
+      "zip": "97501",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Riverside",
+      "address": "17 S Riverside Ave",
+      "city": "Medford",
+      "zip": "97501",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Stewart Ave",
+      "address": "620 W Stewart Ave",
+      "city": "Medford",
+      "zip": "97501",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - West Main",
+      "address": "1945 West Main street",
+      "city": "Medford",
+      "zip": "97501",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Medford Barnett",
+      "address": "259 E Barnett Rd, Ste 1",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon Farmacy",
+      "address": "1 W 6th St, Suite #104",
+      "city": "Medford",
+      "zip": "97501",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon Grown Cannabis",
+      "address": "1201 W Stewart Ave",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Rogue Valley Cannabis - West Main",
+      "address": "2060 West Main St",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sensible Cannabis Company",
+      "address": "3338 N Pacific Hwy",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Substance - Crater Lake",
+      "address": "3425 CRATER LAKE HWY",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Substance - Medford",
+      "address": "1749 E MCANDREWS RD",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Herbsman",
+      "address": "1244 S Riverside Ave",
+      "city": "Medford",
+      "zip": "97501",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Spot Cannabis Collective",
+      "address": "2590 Crater Lake Hwy",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Top Shelf Wellness Center - Medford",
+      "address": "1925 Elm Avenue",
+      "city": "Medford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Weedbucks - medford",
+      "address": "437 S Central Ave",
+      "city": "Medford",
+      "zip": "97501",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Wicked Flower Shop",
+      "address": "600 E Jackson",
+      "city": "Medford",
+      "zip": "97504",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Budz River City",
+      "address": "115 Galice Rd.",
+      "city": "Merlin",
+      "zip": "97532",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "weedbucks - merlin",
+      "address": "330 Galice Rd",
+      "city": "Merlin",
+      "zip": "97532",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Lion - McLoughlin",
+      "address": "17030 SE Mcloughlin Blvd",
+      "city": "Milwaukie",
+      "zip": "97267",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Milwaukie Harmony",
+      "address": "6335 Harmony Rd.",
+      "city": "Milwaukie",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Milwaukie McLoughlin",
+      "address": "13800 SE McLoughlin Blvd",
+      "city": "Milwaukie",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Paradise Found - Milwaukie",
+      "address": "10655 SE 42nd Ave",
+      "city": "Milwaukie",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Ripped City Greenz",
+      "address": "15591 SE McLoughlin Blvd",
+      "city": "Milwaukie",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Today's Herbal Choice - Milwaukie",
+      "address": "3087 SE Monroe St.",
+      "city": "Milwaukie",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Top Hat Express",
+      "address": "11916 SE 22nd Avenue, Suite B",
+      "city": "Milwaukie",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Bigfoot Bud Company",
+      "address": "109 W Main St",
+      "city": "Molalla",
+      "zip": "97038",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Today's Herbal Choice Molalla",
+      "address": "31568 OR-213",
+      "city": "Molalla",
+      "zip": "97038",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "High Lakes Cannabis Co - Jackson Street",
+      "address": "593 Jackson St E",
+      "city": "Monmouth",
+      "zip": "97361",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oasis Cannabis - Monmouth",
+      "address": "221 Main St E",
+      "city": "Monmouth",
+      "zip": "97361",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Myrtle Point",
+      "address": "1994 Roseburg Road",
+      "city": "Myrtle Point",
+      "zip": "97458",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Redbarn- Myrtle Point",
+      "address": "1107 Maryland Ave",
+      "city": "Myrtle Point",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Canna Bros. - Newberg",
+      "address": "2316 E Portland Rd, Unit C2",
+      "city": "Newberg",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oasis Cannabis - Newberg",
+      "address": "308 Villa Rd, Suite 115",
+      "city": "Newberg",
+      "zip": "97132",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Green Planet - Newberg",
+      "address": "301 West 1st Street",
+      "city": "Newberg",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Western Oregon Dispensary Newberg",
+      "address": "1013 N Springbrook Rd.",
+      "city": "Newberg",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Newport Cannabis",
+      "address": "157 NW 15th St",
+      "city": "Newport",
+      "zip": "97365",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon Bud Company - Newport",
+      "address": "1155 SW COAST HWY",
+      "city": "Newport",
+      "zip": "97365",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Seaweed Reef",
+      "address": "5417 N Coast Hwy Unit 3",
+      "city": "Newport",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Medication Station - Newport",
+      "address": "454 SW Coast Highway",
+      "city": "Newport",
+      "zip": "97365",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Top Shelf Medicine - Newport",
+      "address": "657 SW Coast Hwy",
+      "city": "Newport",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Lion - North Bend",
+      "address": "1760 Virginia Ave",
+      "city": "North Bend",
+      "zip": "97459",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Herbal Choices - North Bend",
+      "address": "1845 N Sherman Ave",
+      "city": "North Bend",
+      "zip": "97459",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "WeedAgain - North Bend",
+      "address": "2674 Broadway Ave.",
+      "city": "North Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Green Planet - Milwaukie",
+      "address": "15080 SE McLoughlin Blvd",
+      "city": "Oak Grove",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Oaks",
+      "address": "48122 Highway 58",
+      "city": "Oakridge",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Burnt River Farms",
+      "address": "1055 Washington Avenue",
+      "city": "Ontario",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cannabis & Glass - Ontario",
+      "address": "182 E Lane",
+      "city": "Ontario",
+      "zip": "97914",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cookies Ontario",
+      "address": "2317 NW 11th Street",
+      "city": "Ontario",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Elevation 2150",
+      "address": "2876 SW 4th Ave Suite 1",
+      "city": "Ontario",
+      "zip": "97914",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "High Supply",
+      "address": "482 NE 3rd St",
+      "city": "Ontario",
+      "zip": "97914",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Hotbox Farms - Ontario",
+      "address": "325 NE Goodfellow St",
+      "city": "Ontario",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Ontario 1st St",
+      "address": "1200 SE 1st St",
+      "city": "Ontario",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Red Eye - Ontario - PICK UP AVAILABLE!!",
+      "address": "833 SW 30th St",
+      "city": "Ontario",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Bud House",
+      "address": "115 NE 2nd Ave",
+      "city": "Ontario",
+      "zip": "97914",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Top Crop - Ontario",
+      "address": "297 SE 10th St",
+      "city": "Ontario",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Treasure Valley Cannabis Company - Ontario",
+      "address": "560 SE 12th Ave",
+      "city": "Ontario",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Weedology",
+      "address": "591 E Idaho Ave",
+      "city": "Ontario",
+      "zip": "97914",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Zion Cannabis - Ontario",
+      "address": "340 SE 13th St.",
+      "city": "Ontario",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cannabis Nation Oregon City",
+      "address": "1128 Main St",
+      "city": "Oregon City",
+      "zip": "97045",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Oregon City",
+      "address": "1279 Molalla Ave",
+      "city": "Oregon City",
+      "zip": "97045",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Five Zero Trees - Oregon City",
+      "address": "719 Main St",
+      "city": "Oregon City",
+      "zip": "97045",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Gnome Grown Oregon - Beavercreek",
+      "address": "2005 Beavercreek Rd",
+      "city": "Oregon City",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kaleafa Cannabis Company - Oregon City",
+      "address": "19197 S Molalla Ave",
+      "city": "Oregon City",
+      "zip": "97045",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Herb Center - Oregon City",
+      "address": "921 7th st",
+      "city": "Oregon city",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Otis Collective",
+      "address": "1257 Salmon River Hwy",
+      "city": "Otis",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Citi Zen - Pacific City/Pacific Beach",
+      "address": "6305 Pacific Ave",
+      "city": "Pacific City",
+      "zip": "97112",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "High Desert Cannabis",
+      "address": "341 SW 20th St.",
+      "city": "Pendleton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kind Leaf Pendleton",
+      "address": "1733 SW Court Ave",
+      "city": "Pendleton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Pendleton Cannabis",
+      "address": "816 Southgate",
+      "city": "Pendleton",
+      "zip": "97801",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Top Shelf Wellness Center Phoenix",
+      "address": "205 N Phoenix Rd Ste C",
+      "city": "Phoenix",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "POPS -Port Orford Dispensary",
+      "address": "264 6th St, Unit A",
+      "city": "Port Orford",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "ADNA Portland",
+      "address": "12550 SE Division St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "ASAP BUDS COLLECTIVE",
+      "address": "105 NE 8th Ave",
+      "city": "Portland",
+      "zip": "97232",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Alternative Remedies",
+      "address": "8109 SE Flavel St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Alternative Solutions",
+      "address": "13560 SE Powell Blvd",
+      "city": "Portland",
+      "zip": "97236",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "AmeriCannaRx",
+      "address": "8654 NE Sandy Blvd.",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Archive Portland",
+      "address": "10645 SE Henry St.",
+      "city": "Portland",
+      "zip": "97266",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Attis Trading - 2606 SE Gladstone",
+      "address": "2606 SE Gladstone St, Upstairs - 2nd Floor",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Attis Trading - 4920 NE Cully",
+      "address": "4920 NE Cully Blvd.",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Belmont Collective",
+      "address": "2036 SE Belmont St.",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Blue Dream Cannabis & Vintage (Now Open!)",
+      "address": "1436 SE Powell Blvd Frontage Rd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Bridge City Collective - North Portland",
+      "address": "4312 N Williams Ave",
+      "city": "Portland",
+      "zip": "97217",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Bridge City Collective - Southeast Portland",
+      "address": "215 SE Grand Ave",
+      "city": "Portland",
+      "zip": "97214",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Broadway Cannabis Market - Clay St",
+      "address": "1016 SW Clay St.",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Broadway Cannabis Market - McLoughlin",
+      "address": "5035 SE McLoughlin Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Broadway Cannabis Market - NW Pearl",
+      "address": "427 NW Broadway",
+      "city": "Portland",
+      "zip": "97209",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Broadway Cannabis Market - SW Downtown",
+      "address": "219 SW Broadway",
+      "city": "Portland",
+      "zip": "97205",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Brothers Cannabis -Buckman",
+      "address": "1328 SE Morrison St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Brothers Cannabis- Richmond",
+      "address": "3609 SE Division",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Budlandia - Division St.",
+      "address": "16440 SE Division St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Budlandia - Woodward St.",
+      "address": "8135 SE Woodward St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Budlandia- MLK",
+      "address": "7536 NE Martin Luther King Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Bullseye Cannabis",
+      "address": "4450 NE Sandy Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Buzz Box",
+      "address": "6611 SE Powell Blvd.",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cannabis Corner",
+      "address": "5431 SE 72nd Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Chalice Farms - Airport",
+      "address": "13315 Northeast Airport Way",
+      "city": "Portland",
+      "zip": "97230",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Chalice Farms - Tigard",
+      "address": "16735 SW Pacific Hwy",
+      "city": "Portland",
+      "zip": "97224",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Chalice Farms Downtown",
+      "address": "823 SW Naito Parkway",
+      "city": "Portland",
+      "zip": "97204",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Chalice Farms Recreational Weed Dispensary - Powell",
+      "address": "5333 SE Powell Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Chronix Dispensary",
+      "address": "933 Ne 82nd Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Club Sky High",
+      "address": "8957 N Lombard St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cookies Halsey",
+      "address": "16102 NE Halsey St",
+      "city": "Portland",
+      "zip": "97230",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cookies PDX",
+      "address": "621 SE 7th Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cultiv8",
+      "address": "5230 SE 52nd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cured Green",
+      "address": "3715 N Lombard St #B",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Deanz Greenz Portland - Foster",
+      "address": "5625 SE 85th Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Deanz Greenz Portland - Sandy",
+      "address": "10415 NE Sandy Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Alberta",
+      "address": "1313 NE Alberta St.",
+      "city": "Portland",
+      "zip": "97211",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Cedar Hills",
+      "address": "1450 SW Marlow Ave",
+      "city": "Portland",
+      "zip": "97225",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Division",
+      "address": "17020 SE Division",
+      "city": "Portland",
+      "zip": "97236",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Holgate",
+      "address": "12131 SE Holgate Blvd",
+      "city": "Portland",
+      "zip": "97266",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Sandy",
+      "address": "2026 NE Sandy Blvd",
+      "city": "Portland",
+      "zip": "97232",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Sellwood",
+      "address": "7703 SE 13TH AVE",
+      "city": "Portland",
+      "zip": "97202",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Weidler",
+      "address": "203 NE Weidler St",
+      "city": "Portland",
+      "zip": "97232",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Farma",
+      "address": "916 SE Hawthorne Blvd",
+      "city": "Portland",
+      "zip": "97214",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Farma On Hillsdale",
+      "address": "5336 SW Beaverton-Hilsdale Hwy",
+      "city": "Portland",
+      "zip": "97221",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Floyd's Fine Cannabis Division",
+      "address": "10561 SE Division",
+      "city": "Portland",
+      "zip": "97216",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Floyd's Fine Cannabis Slabtown",
+      "address": "2515 Northwest Nicolai Street",
+      "city": "Portland",
+      "zip": "97210",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Floyd's Fine Cannabis on 28th",
+      "address": "5217 SE 28th Ave",
+      "city": "Portland",
+      "zip": "97202",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Floyd's Fine Cannabis on Broadway",
+      "address": "801 NE Broadway St",
+      "city": "Portland",
+      "zip": "97232",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Floyd's Fine Cannabis on Columbia",
+      "address": "1602 N Columbia Blvd",
+      "city": "Portland",
+      "zip": "97217",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Floyd's Fine Cannabis on Sandy",
+      "address": "5944 NE Sandy Blvd",
+      "city": "Portland",
+      "zip": "97213",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Gnome Grown - Alberta",
+      "address": "5012 NE 28th Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Good Times Dispensary",
+      "address": "8124 SE 6th Ave.",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Gram Central Station",
+      "address": "6430 NE Martin Luther King Jr Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Greeley Gallery",
+      "address": "6512 N Greeley Ave",
+      "city": "Portland",
+      "zip": "97217",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Front REC",
+      "address": "6834 NE Glisan St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Goddess Remedies",
+      "address": "5435 SW Taylors Ferry Rd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Gratitude",
+      "address": "10322 se Holgate Blvd",
+      "city": "Portland",
+      "zip": "97080",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Lion - Clackamas",
+      "address": "7000 Johnson Creek Blvd",
+      "city": "Portland",
+      "zip": "97206",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Lion - Portland",
+      "address": "6011 SE 72ND AVE",
+      "city": "Portland",
+      "zip": "97206",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Mart",
+      "address": "12745 SW Walker Rd, Ste 100A",
+      "city": "Portland",
+      "zip": "97225",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Muse",
+      "address": "5515 NE 16th",
+      "city": "Portland",
+      "zip": "97211",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Oasis Cannabis",
+      "address": "1035 SE Tacoma St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Happy Leaf",
+      "address": "1301 NE Broadway",
+      "city": "Portland",
+      "zip": "97232",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Hawthorne Cannabis",
+      "address": "4300 SE Hawthorne Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Herban",
+      "address": "1034 SE 122nd Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Home Grown Apothecary",
+      "address": "1937 NE Pacific St",
+      "city": "Portland",
+      "zip": "97232",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Homegrown Oregon - Beaverton",
+      "address": "6330 SW Beaverton Hillsdale Highway",
+      "city": "Portland",
+      "zip": "97221",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Hotbox - Portland",
+      "address": "5103 NE Fremont St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Jayne",
+      "address": "2145 NE Martin Luther King Jr Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kaleafa Cannabis Co - Glisan (Medical)",
+      "address": "11821 NE Glisan St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kaleafa Cannabis Company - Woodstock",
+      "address": "5232 SE Woodstock Blvd",
+      "city": "Portland",
+      "zip": "97206",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kind Heart Collective",
+      "address": "8217 N Denver Ave",
+      "city": "Portland",
+      "zip": "97217",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kings of Canna",
+      "address": "1465 NE Prescott St, Suite C",
+      "city": "Portland",
+      "zip": "97211",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - North Portland",
+      "address": "9440 N Saint Louis Ave",
+      "city": "Portland",
+      "zip": "97203",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Northeast Portland",
+      "address": "4999 NE 99th Ave",
+      "city": "Portland",
+      "zip": "97220",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Portland - Sandy Blvd",
+      "address": "9046 NE Sandy Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - SE Johnson",
+      "address": "3226 SE Johnson Creek Blvd",
+      "city": "Portland",
+      "zip": "97222",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - SE Portland",
+      "address": "7435 SE 52nd Ave",
+      "city": "Portland",
+      "zip": "97206",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Stark",
+      "address": "12015 SE Stark St",
+      "city": "Portland",
+      "zip": "97216",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Taylors Ferry",
+      "address": "1103 SW Taylors Ferry Road",
+      "city": "Portland",
+      "zip": "97219",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Left Coast Connection, LLC",
+      "address": "10055 NE Glisan St",
+      "city": "Portland",
+      "zip": "97220",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Lemonnade - PDX",
+      "address": "6218 NE Columbia Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Lemonnade - Portland",
+      "address": "11321 SW 64th Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Lemonnade Milwaukie",
+      "address": "18819 SE McLoughlin Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Lifted Northwest",
+      "address": "11121 SE Division St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Local Leaf",
+      "address": "7625 SW Oleson Rd.",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "LoveBuzz on Broadway",
+      "address": "6802 NE Broadway",
+      "city": "Portland",
+      "zip": "97213",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "LoveBuzz on Glisan",
+      "address": "5425 NE Glisan St",
+      "city": "Portland",
+      "zip": "97213",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "LoveBuzz on Sandy",
+      "address": "7420 Northeast Sandy Boulevard",
+      "city": "Portland",
+      "zip": "97213",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Lucky Lion Weed Dispensary Portland 148th & Powell",
+      "address": "16148 NE Sandy Blvd",
+      "city": "Portland",
+      "zip": "97230",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Lucky Lion Weed Dispensary Powell",
+      "address": "14800 #1 SE Powell Blvd.",
+      "city": "Portland",
+      "zip": "97236",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Major League Bud",
+      "address": "4565 NE 60TH AVE",
+      "city": "Portland",
+      "zip": "97218",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Marijuana Paradise",
+      "address": "9663 SW Barbur Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Maritime Cafe - Gladstone",
+      "address": "17417 SE McLoughlin Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Medizen",
+      "address": "4069 NE Martin Luther King Jr Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "MindRite",
+      "address": "1780 NW Marshall St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Mint Cannabis Co Dispensary",
+      "address": "729 SE Powell Blvd",
+      "city": "Portland",
+      "zip": "97202",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Mint Cannabis Co.",
+      "address": "625 Southwest 10th Avenue",
+      "city": "Portland",
+      "zip": "97205",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Mongoose Cannabis Co.",
+      "address": "3123 SE Belmont St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Mr. Nice Guy - Holgate",
+      "address": "11030 SE Holgate Blvd",
+      "city": "Portland",
+      "zip": "97266",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Natural Remedies East",
+      "address": "9810 E Burnside St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Natural Remedies West",
+      "address": "8700 SW Barbur Court, Suite Z",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Natural Wonders",
+      "address": "3831 SE Main St",
+      "city": "Portland",
+      "zip": "97214",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nature's Alternative, Inc.",
+      "address": "15350 NE Sandy Blvd",
+      "city": "Portland",
+      "zip": "97230",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nebula Cannabis",
+      "address": "11605 SE Powell Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - 11th",
+      "address": "510 NW 11th Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - 122nd & Holladay",
+      "address": "1019 NE 122nd Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - 122nd and Division",
+      "address": "2367 SE 122nd Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - 68th and Sandy",
+      "address": "6714 NE Sandy Blvd.",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Alberta",
+      "address": "2338 NE Alberta St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Barbur",
+      "address": "10931 SW 53rd Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Division",
+      "address": "2123 SE Division St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Gresham 162nd",
+      "address": "407 SE 162nd Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Gresham Halsey",
+      "address": "1624 NE 181st Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Happy Valley",
+      "address": "10201 SE 82nd Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Hawthorne",
+      "address": "2422 SE Hawthorne Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Mississippi",
+      "address": "4125 N Mississippi Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Portland Beaverton Hillsdale",
+      "address": "4709 SW Beaverton Hillsdale Hwy",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Powell",
+      "address": "8201 SE Powell Blvd, Suite F",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Sandy & 33rd",
+      "address": "3350 NE Sandy Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Stark",
+      "address": "9127 SE Stark St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Terwilliger",
+      "address": "8601 SW Terwilliger Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Woodstock",
+      "address": "9222 SE Woodstock Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "One Draw Two",
+      "address": "11711 NE Halsey St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon Bud Company - Cesar Chavez Portland",
+      "address": "4511 Cesar E. Chavez Blvd.",
+      "city": "Portland",
+      "zip": "97211",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon Bud Company - Portland 122nd",
+      "address": "5515 SE 122 Ave",
+      "city": "Portland",
+      "zip": "97236",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon House of Herbs",
+      "address": "8105 N Fessenden",
+      "city": "Portland",
+      "zip": "97203",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon Weedery",
+      "address": "2327 NW Kearney St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon's Best Buds - Portland",
+      "address": "10128 E Burnside St, Unit A",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon's Finest - Convention Center",
+      "address": "505 NE Grand Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon's Finest - Pearl",
+      "address": "911 NW 14th AVE",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregrown - PDX",
+      "address": "111 NE 12th Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "PDX High Standards",
+      "address": "5926 NE Killingsworth St.",
+      "city": "Portland",
+      "zip": "97218",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Papa Buds",
+      "address": "4020 SE Cesar Estrada Chavez Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Paradise Found - Portland",
+      "address": "10735 NE Halsey St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Plane Jane's",
+      "address": "10530 NE Simpson St",
+      "city": "Portland",
+      "zip": "97220",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Plus Dispensary",
+      "address": "45 NE 122nd Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Portland Best Buds",
+      "address": "6313 N Lombard St, Suite B",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Portland Dispensary - Weed Land",
+      "address": "4027 N Interstate Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Portland Pot Shop",
+      "address": "4730 North Lombard St.",
+      "city": "Portland",
+      "zip": "97203",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Potland",
+      "address": "1761 NE Dekum ST",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Power Plant Foster",
+      "address": "10215 SE Foster Rd",
+      "city": "Portland",
+      "zip": "97266",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Power Plant on Thurman",
+      "address": "2384 NW Thurman Street",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Refinery",
+      "address": "2707 NE Broadway St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Rose Budz PDX",
+      "address": "2410 N. Mississippi Ave.",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Rosebud Growers Cannabis Shop",
+      "address": "2637 NE MARTIN LUTHER KING JR. BLVD",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "SOMEWHERE",
+      "address": "2128 NW Overton Street",
+      "city": "Portland",
+      "zip": "97210",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Satchel",
+      "address": "6900 N Interstate",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Serra Belmont",
+      "address": "2519 SE Belmont St",
+      "city": "Portland",
+      "zip": "97214",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Silver Stem Drive-Thru Portland Hayden Island",
+      "address": "12240 N Jantzen Dr",
+      "city": "Portland",
+      "zip": "97217",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Smooth Roots - Multnomah",
+      "address": "3005 SW Multnomah Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Smooth Roots-Greeley",
+      "address": "5938 N. Greeley Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Stone Age Farmacy - Beaverton",
+      "address": "8621 SW Canyon Dr",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sweet Leaf Illusions",
+      "address": "8434 SE 82nd Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "THX Cannabis Dispensary – Alberta",
+      "address": "4931 NE 33RD AVE",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "TJ's on Powell",
+      "address": "7827 SE Powell Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The CDC",
+      "address": "10015 SW Hall Blvd, Suite B",
+      "city": "Portland",
+      "zip": "97223",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Canna Shoppe",
+      "address": "6316 NE Halsey St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Canna Shoppe - N Anchor",
+      "address": "925 N ANCHOR WAY",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Dime Store - Portland",
+      "address": "3210 N Lombard St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Dispensary on 52nd",
+      "address": "4452 SE 52nd Ave",
+      "city": "Portland",
+      "zip": "97206",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Green Planet - 17332 SE Powell Blvd",
+      "address": "17332 SE Powell Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Green Remedy",
+      "address": "12436 SE Powell Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The New Amsterdam",
+      "address": "2201 N Killingsworth St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Today's Herbal Choice - Barbur",
+      "address": "9220 SW Barbur Blvd Ste 107",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Tree House Collective - North",
+      "address": "5701 N Lombard St",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Tree House Collective - Sandy",
+      "address": "2419 NE Sandy Blvd",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Trees Dispensary",
+      "address": "1234 NE 102nd Ave.",
+      "city": "Portland",
+      "zip": "97220",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Trees Waterfront",
+      "address": "3607 SW Corbett Ave",
+      "city": "Portland",
+      "zip": "97239",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Truly Pure",
+      "address": "1006 SE Grand Ave",
+      "city": "Portland",
+      "zip": "97214",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Union Dispensary",
+      "address": "1639 SE Flavel Steet",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Uplift Botanicals",
+      "address": "5421 NE 33rd Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Urban Farmacy",
+      "address": "420 NE 60th Ave",
+      "city": "Portland",
+      "zip": "97213",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "VIBE Cannabis | Portland Dispensary (49th Ave)",
+      "address": "2407 SE 49th Ave",
+      "city": "Portland",
+      "zip": "97206",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Verdaze",
+      "address": "7501 SW Capitol Hwy",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Vibe Cannabis | Portland Dispensary (Harold)",
+      "address": "8056 SE Harold St (Located at 82nd and Foster)",
+      "city": "Portland",
+      "zip": "97206",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Wild West Emporium - Jantzen Beach",
+      "address": "11850 N Center Ave",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Willamette Valley Cannabis",
+      "address": "8265 SE McLoughlin Blvd #6851",
+      "city": "Portland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Xclusives Taste",
+      "address": "4855 SE Tualatin Valley Hwy Ste A",
+      "city": "Portland",
+      "zip": "97206",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Zion Cannabis",
+      "address": "2331 SW 6th Ave",
+      "city": "Portland",
+      "zip": "97201",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Today's Herbal Choice Rainier",
+      "address": "75936 Rockcrest St Suite A",
+      "city": "Rainier",
+      "zip": "97048",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Herbal Choices - Reedsport",
+      "address": "1891 Winchester Ave",
+      "city": "Reedsport",
+      "zip": "97467",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The House of Dank",
+      "address": "379 Fir Ave, #6-8",
+      "city": "Reedsport",
+      "zip": "97467",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Rockaway Beach",
+      "address": "158 S. Highway 101",
+      "city": "Rockaway Beach",
+      "zip": "97136",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Weedbucks - rogue river",
+      "address": "204 Madrone St",
+      "city": "Rogue River",
+      "zip": "97537",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "420 Club",
+      "address": "2576 NE Stephens St",
+      "city": "Roseburg",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "CannaKing Marijuana Dispensaries",
+      "address": "1449 NW Mulholland Dr",
+      "city": "Roseburg",
+      "zip": "97470",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cougar Cannabis",
+      "address": "1989 NE Diamond Lake Blvd",
+      "city": "Roseburg",
+      "zip": "97470",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Roseburg",
+      "address": "644 SE Cass Ave",
+      "city": "Roseburg",
+      "zip": "97470",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - Roseburg Stephens St",
+      "address": "573 NE Stephens St",
+      "city": "Roseburg",
+      "zip": "97470",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Redbarn- Roseburg Stephens",
+      "address": "1810 NE Stephens St",
+      "city": "Roseburg",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Redbarn- Roseburg Umpqua",
+      "address": "634 Umpqua Street",
+      "city": "Roseburg",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Smiles",
+      "address": "655 NE Chestnut Ave Roseburg",
+      "city": "Roseburg",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "A Prime Leaf",
+      "address": "2974 12th St SE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Capitol Green Leaf",
+      "address": "1890 Capitol Street NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Club Pitbull",
+      "address": "1860 State St",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Cross Cannabis Emporium - Center",
+      "address": "1695 CENTER ST NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Cross Cannabis Emporium - Portland Rd",
+      "address": "4618 Portland Road NE Suite 110",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Cross Cannabis Emporium - South",
+      "address": "4550 Commercial St SE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Growing Releaf - Salem",
+      "address": "309 Shipping St NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Hall of Strains",
+      "address": "2595 State St",
+      "city": "Salem",
+      "zip": "97301",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Herbal Remedies - South",
+      "address": "3940 Commercial St SE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Hi Cascade - Salem",
+      "address": "5070 Commercial St, Suite 115",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Homegrown Oregon - Lansing Ave",
+      "address": "1803 Lansing Ave NE",
+      "city": "Salem",
+      "zip": "97301",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Homegrown Oregon - West Salem",
+      "address": "1077 Edgewater St NW",
+      "city": "Salem",
+      "zip": "97304",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "LiveWell Dispensary - Broadway",
+      "address": "1522 Broadway St NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "LiveWell Dispensary - Hawthorne",
+      "address": "696 Hawthorne Ave NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Salem Commercial",
+      "address": "3514 Commercial St SE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Salem Liberty",
+      "address": "4142 Liberty Rd S",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "OG Collective - Cross St.",
+      "address": "1255 Cross St SE, Suite 150",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "OG Collective - Hawthorne",
+      "address": "3410 Hawthorne Ave NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "OG Collective - Liberty",
+      "address": "1617 Liberty ST NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "OG Collective - West Salem",
+      "address": "908 Edgewater ST NW",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "OG Collective Dispensary - Commercial",
+      "address": "3537 Commercial St SE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Piper's Holistic Essentials",
+      "address": "1729 Center St. NE, #170",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Preserve Oregon",
+      "address": "1201 Commercial St SE",
+      "city": "Salem",
+      "zip": "97302",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Preserve Oregon - Liberty",
+      "address": "2820 Liberty St NE",
+      "city": "Salem",
+      "zip": "97301",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "River Valley Remedies - Salem",
+      "address": "1487 Broadway St NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "STINKIN BUDZ",
+      "address": "1040 COMMERCIAL ST SE",
+      "city": "Salem",
+      "zip": "97302",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Salem Organics",
+      "address": "4980 Commercial St E",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Chronic on Commercial",
+      "address": "3024 COMMERCIAL ST SE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Joint on Market - Salem",
+      "address": "3270 Market St NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Joint on State",
+      "address": "2350 State St",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Rock Dispensary",
+      "address": "1911 Lancaster Dr. NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Truth Dispenary - Center ST",
+      "address": "2345 CENTER ST NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Truth Dispensary",
+      "address": "1735 Lancaster Dr NE",
+      "city": "Salem",
+      "zip": "97305",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Truth Dispensary - Commercial St",
+      "address": "1026 COMMERCIAL ST NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "WeedAgain - Fairgrounds",
+      "address": "2390 Fairgrounds Rd NE",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "WeedAgain - Mission",
+      "address": "2410 Mission ST SE, Suite 010",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "West Salem Cannabis",
+      "address": "2625 Salem Dallas Hwy NW",
+      "city": "Salem",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sweet Relief - Scappoose",
+      "address": "52515 Columbia River Highway",
+      "city": "Scappoose",
+      "zip": "97056",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Canna Beach Junction",
+      "address": "84834 Highway 101",
+      "city": "Seaside",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cannabis Nation Seaside",
+      "address": "550 S Roosevelt Dr",
+      "city": "Seaside",
+      "zip": "97138",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Coastal Craft Cannabis - Seaside",
+      "address": "200 N Roosevelt Dr",
+      "city": "Seaside",
+      "zip": "97138",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Highway 420",
+      "address": "1803 S Roosevelt Suite C",
+      "city": "Seaside",
+      "zip": "97138",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oasis Cannabis - Seaside",
+      "address": "1111 S Holladay Dr",
+      "city": "Seaside",
+      "zip": "97138",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Western Oregon Dispensary - Sherwood",
+      "address": "15025 SW Tualatin-Sherwood Rd",
+      "city": "Sherwood",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Lucky Leaf",
+      "address": "208 Jersey St",
+      "city": "Silverton",
+      "zip": "97381",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cannabis LLC",
+      "address": "1936 Main St.",
+      "city": "Springfield",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Chalice Farms Recreational Weed Dispensary - Main St",
+      "address": "2600 Main St, Suite E",
+      "city": "Springfield",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Deep Roots Cannabis",
+      "address": "2155 Olympic St",
+      "city": "Springfield",
+      "zip": "97477",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Good Karma - Springfield",
+      "address": "3332 Main St",
+      "city": "Springfield",
+      "zip": "97478",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Lucky Lion - Springfield",
+      "address": "2147 MAIN ST",
+      "city": "Springfield",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Springfield",
+      "address": "3650 Main St",
+      "city": "Springfield",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Old School Bliss",
+      "address": "2090 Olympic St., unit D",
+      "city": "Springfield",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Redbarn- Springfield",
+      "address": "1045 Gateway Loop",
+      "city": "Springfield",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Spacebuds The Outpost",
+      "address": "38498 McKenzie Hwy",
+      "city": "Springfield",
+      "zip": "97478",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Substance - Springfield",
+      "address": "2329 OLYMPIC ST",
+      "city": "Springfield",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sweet Leaf Cannabis - Springfield",
+      "address": "3912 Main Street",
+      "city": "Springfield",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "The Toke Shop",
+      "address": "1853 2nd St",
+      "city": "Springfield",
+      "zip": "97477",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Urban Canna Dispensary",
+      "address": "1815 Main St Unit A",
+      "city": "Springfield",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Lion - St. Helens",
+      "address": "365 S Columbia River",
+      "city": "St. Helens",
+      "zip": "97051",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sweet Relief - St. Helens",
+      "address": "1809 Columbia Blvd St",
+      "city": "St. Helens",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Canna Bros- Stayton",
+      "address": "2420 Martin Drive",
+      "city": "Stayton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "HomeGrown Remedies",
+      "address": "277 N 3rd Ave",
+      "city": "Stayton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Today's Herbal Choice - Stayton",
+      "address": "494 Wilco Rd",
+      "city": "Stayton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sumpter's Nugget",
+      "address": "160 N. Mill St.",
+      "city": "Sumpter",
+      "zip": "97877",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Going Green Sweet Home",
+      "address": "2252 Main Street",
+      "city": "Sweet Home",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "La Mota - sweet home 2",
+      "address": "4320 Highway 20",
+      "city": "Sweet Home",
+      "zip": "97386",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Modern Forest - Sweet Home",
+      "address": "160 S MAIN ST",
+      "city": "Sweet Home",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Emerald Triangle Dispensary- Talent",
+      "address": "103 N Pacific Highway, Unit B",
+      "city": "Talent",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Tangent Farmacy",
+      "address": "32990 OR-99E",
+      "city": "Tangent",
+      "zip": "97389",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Columbia River Herbals",
+      "address": "2630 W 6th St",
+      "city": "The Dalles",
+      "zip": "97058",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Frontier Farms - The Dalles",
+      "address": "609 E 2nd St",
+      "city": "The Dalles",
+      "zip": "97058",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "High Mountain Rec",
+      "address": "2722 W 2nd St",
+      "city": "The Dalles",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "M Thrive Organics",
+      "address": "3226 W 2nd St",
+      "city": "The Dalles",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Three Kings Organics",
+      "address": "224 Terminal Ave Ste A",
+      "city": "The Dalles",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Cola Cove",
+      "address": "13553 SW Pacific Hwy",
+      "city": "Tigard",
+      "zip": "97223",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Electric Lettuce - Tigard",
+      "address": "11642 SW Pacific Hwy, Ste 100",
+      "city": "Tigard",
+      "zip": "97223",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Kaleafa Cannabis Company - Tigard",
+      "address": "11540 SW Pacific Highway",
+      "city": "Tigard",
+      "zip": "97223",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Tigard Bull Mountain Rd",
+      "address": "11300 SW Bull Mountain Rd",
+      "city": "Tigard",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Attis Trading Company - Tillamook",
+      "address": "1830 Goodspeed Rd N",
+      "city": "Tillamook",
+      "zip": "97141",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Nectar - Tillamook",
+      "address": "575 Main Ave N",
+      "city": "Tillamook",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sweet Relief - Tillamook",
+      "address": "1906 1st St",
+      "city": "Tillamook",
+      "zip": "97141",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Today's Herbal Choice Tillamook LLC",
+      "address": "2180 Larson Road",
+      "city": "Tillamook",
+      "zip": "97141",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Very Good Plus",
+      "address": "809 NE HARLOW RD",
+      "city": "Troutdale",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Oregon's Herbal Remedies",
+      "address": "88344 Territorial Rd",
+      "city": "Veneta",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Smooth Roots Veneta",
+      "address": "25805 OR-126 Suite 1-B",
+      "city": "Veneta",
+      "zip": "97487",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Vernonia's Natural Choice",
+      "address": "736 Bridge St #1",
+      "city": "Vernonia",
+      "zip": "97064",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Discovery Cannabis Waldport",
+      "address": "250 SW Hwy 101",
+      "city": "Waldport",
+      "zip": "97394",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Mr. Nice Guy - Waldport",
+      "address": "220 NW Alsea Hwy",
+      "city": "Waldport",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Sea of Green",
+      "address": "1466 SW PACIFIC COAST HWY",
+      "city": "Waldport",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Space Camp",
+      "address": "56821 Columbia River Hwy",
+      "city": "Warren",
+      "zip": "97053",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Green Man Collective",
+      "address": "675 Nehalem Blvd ste a",
+      "city": "Wheeler",
+      "zip": "97147",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Top Shelf Wellness Center - White City",
+      "address": "7162 Crater Lake Highway",
+      "city": "White City",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Going Green Grand Ronde",
+      "address": "8675 Fort Hill Rd",
+      "city": "Willamina",
+      "zip": "97396",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Salmon River Collective",
+      "address": "26033 Salmon River Hwy",
+      "city": "Willamina",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "NW Compassion Medical Center",
+      "address": "1970 NE 238th Drive, Suite B",
+      "city": "Wood Village",
+      "zip": "97060",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Treestar",
+      "address": "1385 Industrial Ave",
+      "city": "Woodburn",
+      "zip": "97071",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    },
+    {
+      "name": "Yachats Cannabis Company",
+      "address": "430 Hwy 101 N",
+      "city": "Yachats",
+      "zip": "97498",
+      "source": "https://cannabistraininguniversity.com/directory/oregon/dispensaries/"
+    }
+  ]
+}

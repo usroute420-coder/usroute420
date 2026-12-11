@@ -1,0 +1,2987 @@
+{
+  "asOf": "2026-12-10",
+  "rows": [
+    {
+      "name": "Cannabis 21 - Aberdeen",
+      "address": "1000 E Wishkah St",
+      "city": "Aberdeen",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cutie Judy's Cannabis Co",
+      "address": "5613 Olympic Highway",
+      "city": "Aberdeen",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kaleafa Cannabis Company - Aberdeen",
+      "address": "401 South Boone Street",
+      "city": "Aberdeen",
+      "zip": "98520",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Sweet Leaf Cannabis - Recreational",
+      "address": "100 Old Hill Rd",
+      "city": "Aberdeen",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Toker Friendly - Spokane",
+      "address": "1515 S Lyons",
+      "city": "Airway Heights",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "North Bay Marijuana",
+      "address": "211 E. North Bay Road",
+      "city": "Allyn",
+      "zip": "98524",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "High Society - Anacortes",
+      "address": "8630 S March Point Rd",
+      "city": "Anacortes",
+      "zip": "98221",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Western Bud | Anacortes, WA",
+      "address": "6186 WA-20",
+      "city": "Anacortes",
+      "zip": "98221",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cascade Kropz - Recreational",
+      "address": "19127 Smokey Point Blvd, Building 1",
+      "city": "Arlington",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cloud 9 Cannabis Co. WA",
+      "address": "20308 77th Ave NE",
+      "city": "Arlington",
+      "zip": "98223",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Euphorium - Arlington",
+      "address": "26828 WA-9",
+      "city": "Arlington",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "PRC Arlington",
+      "address": "5200 172nd St NE, Bdg F, Ste 101",
+      "city": "Arlington",
+      "zip": "98223",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "LUCID - AUBURN",
+      "address": "3310 Auburn Way North",
+      "city": "Auburn",
+      "zip": "98002",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Evergreen Market - Auburn",
+      "address": "402 16th St NE, Suite A-100",
+      "city": "Auburn",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Stash Box",
+      "address": "3108 A ST. SE Suite F",
+      "city": "Auburn",
+      "zip": "98002",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Paper & Leaf",
+      "address": "8040 NE Day Road W",
+      "city": "Bainbridge Island",
+      "zip": "98110",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannabis Country Store",
+      "address": "1910 W Main St",
+      "city": "Battle Ground",
+      "zip": "98604",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Ganja Vita",
+      "address": "23441 Ne State Route 3",
+      "city": "Belfair",
+      "zip": "98528",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Root Cellar",
+      "address": "23632 NE STATE ROUTE 3",
+      "city": "Belfair",
+      "zip": "98528",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Evergreen Market Cannabis Dispensary - South Renton",
+      "address": "4242 E Valley Rd f2",
+      "city": "Bellevue",
+      "zip": "98004",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Higher Leaf Bellevue - BelRed",
+      "address": "1940 124th Ave NE, Suite A-101",
+      "city": "Bellevue",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Higher Leaf Bellevue - Factoria",
+      "address": "12827 SE 40th Pl",
+      "city": "Bellevue",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Higher Leaf Cannabis Bellevue - Eastgate",
+      "address": "3079 156th Ave SE",
+      "city": "Bellevue",
+      "zip": "98007",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Evergreen Market - Bellevue - Now Open!",
+      "address": "638 116th Ave NE",
+      "city": "Bellevue",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Novel Tree - Bellevue",
+      "address": "1817 130th Ave NE, Suite C",
+      "city": "Bellevue",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Novel Tree | Bellevue Pot Shop",
+      "address": "1817 130th Ave NE suite b",
+      "city": "Bellevue",
+      "zip": "98005",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "2020 Solutions - Iron St.",
+      "address": "2018 Iron St.",
+      "city": "Bellingham",
+      "zip": "98225",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "2020 Solutions - Pacific Highway",
+      "address": "4770 Pacific Hwy",
+      "city": "Bellingham",
+      "zip": "98226",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "2020 Solutions- Mt Baker Hwy",
+      "address": "1706 Mt. Baker HWY",
+      "city": "Bellingham",
+      "zip": "98226",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannazone - Bellingham",
+      "address": "5655 Meridian St, Suite B",
+      "city": "Bellingham",
+      "zip": "98226",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Caravan Cannabis Company - Bellingham",
+      "address": "1317 W Bakerview Rd",
+      "city": "Bellingham",
+      "zip": "98226",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cascade Herb Company",
+      "address": "1240 E Maple St, Suite 103",
+      "city": "Bellingham",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Evolve Cannabis - Bellingham",
+      "address": "4712 Pacific Hwy",
+      "city": "Bellingham",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Piece of Mind Cannabis Bellingham",
+      "address": "100 East Maple St.",
+      "city": "Bellingham",
+      "zip": "98225",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Red Fox Cannabis",
+      "address": "4444 Meridian St",
+      "city": "Bellingham",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Smoking Crow - Bellingham",
+      "address": "2010 Moore St",
+      "city": "Bellingham",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Star Buds - Bellingham",
+      "address": "145 Samish Way",
+      "city": "Bellingham",
+      "zip": "98225",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Trippy Hippie Cannabis Co",
+      "address": "794 Kentucky St",
+      "city": "Bellingham",
+      "zip": "98225",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Trove Cannabis",
+      "address": "218 North Samish Way",
+      "city": "Bellingham",
+      "zip": "98225",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Western Bud Cannabis Co. - Bellingham",
+      "address": "1401 Iowa St",
+      "city": "Bellingham",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Margie's Pot Shop - Columbia Gorge",
+      "address": "405 East Steuben Street, STE A",
+      "city": "Bingen",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Birch Bay Budz",
+      "address": "8125 Birch Bay Square St #222",
+      "city": "Blaine",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Dank Of America",
+      "address": "2530 Peace Portal Drive Suite B",
+      "city": "Blaine",
+      "zip": "98230",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "A Greener Today - Bothell",
+      "address": "19315 Bothell Everett Hwy Unit 1",
+      "city": "Bothell",
+      "zip": "98012",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Chronic Solutions",
+      "address": "212 W Winesap Rd, Suite 101",
+      "city": "Bothell",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Have a Heart - Bothell",
+      "address": "22624 Meridian Ave S, Suite B",
+      "city": "Bothell",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Herbal Nation - Bothell",
+      "address": "19302 Bothell Everett Hwy",
+      "city": "Bothell",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "PRC - Bothell",
+      "address": "212 W Winesap Rd Ste 101",
+      "city": "Bothell",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Theorem Cannabis - Kenmore",
+      "address": "6251 NE Bothell Way",
+      "city": "Bothell",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Budeez",
+      "address": "2111 E 11th St",
+      "city": "Bremerton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Destination HWY 420",
+      "address": "1225 Hollis St",
+      "city": "Bremerton",
+      "zip": "98310",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Emerald Coast Cannabis",
+      "address": "6721 Kitsap Way, Bldg 1",
+      "city": "Bremerton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Fillabong - Bremerton",
+      "address": "3249 Perry Ave Suite B",
+      "city": "Bremerton",
+      "zip": "98310",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Novel Tree – Bremerton",
+      "address": "3720 Kitsap Way, Ste AA",
+      "city": "Bremerton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Reef - Bremerton",
+      "address": "1107 N Callow Ave",
+      "city": "Bremerton",
+      "zip": "98312",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kush21 - Buckley",
+      "address": "29393 STATE ROUTE 410 E STE D",
+      "city": "Buckley",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kush21 - Burien's First Pot Shop",
+      "address": "17730 Ambaum Blvd. S",
+      "city": "Burien",
+      "zip": "98148",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Joint - Burien",
+      "address": "14325 1st Ave South",
+      "city": "Burien",
+      "zip": "98168",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannazone - Burlington",
+      "address": "20333 State Rte 20",
+      "city": "Burlington",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Caravan Cannabis Company - Burlington",
+      "address": "9574 Old Hwy 99 N",
+      "city": "Burlington",
+      "zip": "98233",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Floyd's Cannabis Co. - Burlington",
+      "address": "735 s Burlington Blvd",
+      "city": "Burlington",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Bud Hut Camano Island",
+      "address": "1131 State Highway 532",
+      "city": "Camano Island",
+      "zip": "98282",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "House of Cannabis - Twisp",
+      "address": "1017 East Methow Valley HWY",
+      "city": "Carlton",
+      "zip": "98814",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Forbidden Cannabis Club Carson",
+      "address": "1171 Wind River HWY",
+      "city": "Carson",
+      "zip": "98610",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Happy Crop Shoppe - Cashmere",
+      "address": "5736 Vale Rd",
+      "city": "Cashmere",
+      "zip": "98815",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Tru Greenthumb",
+      "address": "1254 MT ST Helens Hwy",
+      "city": "Castle Rock",
+      "zip": "98611",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cathlamet Cannabis Company",
+      "address": "295 WA-4",
+      "city": "Cathlamet",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Freedom Market Cathlamet Recreational",
+      "address": "327 WA-4",
+      "city": "Cathlamet",
+      "zip": "98612",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Greens On Gold",
+      "address": "1039 S Gold St",
+      "city": "Centralia",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Uncle Ando's Wurld of Weed - Centralia",
+      "address": "1905 Johnson Rd",
+      "city": "Centralia",
+      "zip": "98531",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Gypsy Greens Chehalis",
+      "address": "1570 N National Ave.",
+      "city": "Chehalis",
+      "zip": "98532",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lucid - Cheney",
+      "address": "1845 1st St",
+      "city": "Cheney",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Chimacum Cannabis Co.",
+      "address": "9034 Beaver Valley Rd",
+      "city": "Chimacum",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The World Famous Cannabis Store",
+      "address": "8962 BEAVER VALLEY RD",
+      "city": "Chimacum",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Canna4Life - Clarkston",
+      "address": "721 6th St",
+      "city": "Clarkston",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Greenfield Company - Recreational",
+      "address": "728 6th St",
+      "city": "Clarkston",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Sativa Sisters - Clarkston",
+      "address": "712 5th St",
+      "city": "Clarkston",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Savage THC",
+      "address": "4426 B Williams Valley Road",
+      "city": "Clayton",
+      "zip": "99110",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannabis Superstore",
+      "address": "705 E 1st St",
+      "city": "Cle Elum",
+      "zip": "98922",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Happy Trees",
+      "address": "407 E 1st St",
+      "city": "Cle Elum",
+      "zip": "98922",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Herbal E Scents",
+      "address": "120 NE Canning Dr",
+      "city": "Colville",
+      "zip": "99114",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Marley 420 Recreational Covington",
+      "address": "27022 168th Place SE",
+      "city": "Covington",
+      "zip": "98042",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Molecule Cannabis",
+      "address": "206 Morgan St",
+      "city": "Davenport",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Natural Green Cannabis",
+      "address": "51 Morgan Street",
+      "city": "Davenport",
+      "zip": "99122",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Green Stop - Recreational",
+      "address": "7466 Mt. Baker Hwy",
+      "city": "Deming",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Greenside Recreational - Des Moines",
+      "address": "23407 Pacific Hwy S",
+      "city": "Des Moines",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kaleafa Cannabis Company - Des Moines",
+      "address": "25745 Pacific Hwy S",
+      "city": "Des Moines",
+      "zip": "98198",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Nirvana Cannabis East Wenatchee",
+      "address": "181 Rock Island Rd",
+      "city": "East Wenatchee",
+      "zip": "98802",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Happy Crop Shoppe East Wenatchee 21+ Recreational & Medical Cannabis",
+      "address": "50 Rock Island Rd",
+      "city": "East Wenatchee",
+      "zip": "98802",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Orcas Island Cannabis",
+      "address": "1533 Mt Baker Rd",
+      "city": "Eastsound",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannazone - Edmonds",
+      "address": "7217 212TH ST SW",
+      "city": "Edmonds",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Dank's Warehouse - Edmonds",
+      "address": "7207 212th St SW",
+      "city": "Edmonds",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "PRC Edmonds",
+      "address": "23221 Edmonds Way, #A",
+      "city": "Edmonds",
+      "zip": "98026",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Fire House",
+      "address": "1714 S Canyon Rd",
+      "city": "Ellensburg",
+      "zip": "98926",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Green Shelf",
+      "address": "400 S Main St",
+      "city": "Ellensburg",
+      "zip": "98926",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Station",
+      "address": "1514 W University Way",
+      "city": "Ellensburg",
+      "zip": "98926",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "420 Elma on Main",
+      "address": "306 W Main St",
+      "city": "Elma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Miller's Marijuana",
+      "address": "302 W Waldrip St., Suite A",
+      "city": "Elma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "2020 Solutions - Ephrata",
+      "address": "1615 Basin St SW",
+      "city": "Ephrata",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannarail Station",
+      "address": "1448 Basin St NW ste a",
+      "city": "Ephrata",
+      "zip": "98823",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Bud Hut Everett",
+      "address": "11603 Hwy 99",
+      "city": "Everett",
+      "zip": "98204",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Buds Garage - Everett",
+      "address": "2712 Hewitt Ave",
+      "city": "Everett",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Floyds Everett",
+      "address": "4218 Rucker Ave",
+      "city": "Everett",
+      "zip": "98203",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Hashtag Cannabis - Everett",
+      "address": "10 SE Everett Mall Way, Suite C",
+      "city": "Everett",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "KushMart - Everett",
+      "address": "6309 Evergreen Way, Suite C",
+      "city": "Everett",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "KushMart - South Everett",
+      "address": "13220 Hwy 99",
+      "city": "Everett",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kushman's - Everett",
+      "address": "8911 Evergreen Way",
+      "city": "Everett",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Local Roots - Everett 128th St",
+      "address": "517 128th St SW",
+      "city": "Everett",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Joint - Everett",
+      "address": "9506 19th Ave SE",
+      "city": "Everett",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Kushery - Everett",
+      "address": "4808 Evergreen Way",
+      "city": "Everett",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Kushery at Cathcart",
+      "address": "5626 134th PL SE",
+      "city": "Everett",
+      "zip": "98208",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "West Coast Wellness (WCW)",
+      "address": "3708 Mt Baker Hwy",
+      "city": "Everson",
+      "zip": "98247",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cascade Herb Company - Ferndale",
+      "address": "6167 Portal Way",
+      "city": "Ferndale",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cultivating Cannabis Collectives",
+      "address": "6061 Portal Way",
+      "city": "Ferndale",
+      "zip": "98248",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Gallery - Fife",
+      "address": "5303 Pacific Hwy E",
+      "city": "Fife",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannabis Coast",
+      "address": "362 LaPush Rd",
+      "city": "Forks",
+      "zip": "98331",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Island Herb",
+      "address": "5565 Van Barr Pl, Unit F",
+      "city": "Freeland",
+      "zip": "98249",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Whidbey Island Cannabis Company",
+      "address": "1860 Scott Rd",
+      "city": "Freeland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Bud Hut Friday Harbor",
+      "address": "70 Saltspring Dr. Suite 120",
+      "city": "Friday Harbor",
+      "zip": "98250",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Local Dispensary",
+      "address": "322 Daniel Ln",
+      "city": "Friday Harbor",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Bake Shop George",
+      "address": "216 Royal Anne Dr W.",
+      "city": "George",
+      "zip": "98848",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Gallery - Gig Harbor",
+      "address": "14122 92nd Ave NW",
+      "city": "Gig Harbor",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Golden Dispensaries",
+      "address": "650 Llama Lane",
+      "city": "Goldendale",
+      "zip": "98620",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "28 Grahams Cannabis",
+      "address": "10315 200th St E",
+      "city": "Graham",
+      "zip": "98338",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannabis 21 - Hoquiam",
+      "address": "428 10th ST",
+      "city": "Hoquiam",
+      "zip": "98550",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannabis 21 - Ocean Shores",
+      "address": "2294 State Route 109",
+      "city": "Hoquiam",
+      "zip": "98550",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Zia - Recreational",
+      "address": "905 Simpson Avenue",
+      "city": "Hoquiam",
+      "zip": "98550",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Freedom Market Ilwaco - Recreational",
+      "address": "133 Howerton Way SE",
+      "city": "Ilwaco",
+      "zip": "98624",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cliff's Cannabis",
+      "address": "1410 NW Gilman Blvd Suite A",
+      "city": "Issaquah",
+      "zip": "98027",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Issaquah Cannabis Company",
+      "address": "230 NE Juniper St, Suite 201",
+      "city": "Issaquah",
+      "zip": "98027",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kelso Marijuana",
+      "address": "508 Allen Street, A",
+      "city": "Kelso",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Uncle Willie's Cannabis",
+      "address": "508 Allen St",
+      "city": "Kelso",
+      "zip": "98626",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Theorem Cannabis",
+      "address": "6251 NE Bothell Way",
+      "city": "Kenmore",
+      "zip": "98028",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Green2Go",
+      "address": "214307 E SR 397",
+      "city": "Kennewick",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Secret Herb Shop",
+      "address": "2 Columbia Dr, Suite B",
+      "city": "Kettle Falls",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "BORED N BUZZED",
+      "address": "11516 124th Ave NE",
+      "city": "Kirkland",
+      "zip": "98033",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Evergreen Market Cannabis Dispensary - Kirkland",
+      "address": "11438 NE 124th St",
+      "city": "Kirkland",
+      "zip": "98034",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Higher Leaf Kirkland",
+      "address": "12525 Willows Rd NE, Suite 10",
+      "city": "Kirkland",
+      "zip": "98034",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kush Kirkland",
+      "address": "11834 NE 90th St.",
+      "city": "Kirkland",
+      "zip": "98033",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "420 Carpenter - Recreational",
+      "address": "422 Carpenter Rd SE, Suite 105",
+      "city": "Lacey",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Forbidden Cannabis Club Olympia",
+      "address": "1123 Slater Kinney Road",
+      "city": "Lacey",
+      "zip": "98503",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lacey - Forbidden Cannabis Club",
+      "address": "6326 Martin Way E, Suite 103",
+      "city": "Lacey",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lucid - Lacey",
+      "address": "4820 Yelm Hwy SE",
+      "city": "Lacey",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "T Brothers Recreational",
+      "address": "5740 Ruddell Rd SE",
+      "city": "Lacey",
+      "zip": "98503",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Mr. Greens Cannabis",
+      "address": "15029 Bothell Way NE",
+      "city": "Lake Forest Park",
+      "zip": "98155",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannablyss - Recreational",
+      "address": "2705 Hartford Dr, Suite B",
+      "city": "Lake Stevens",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Marijuana Mercantile LLC",
+      "address": "8411 State Route 92 #5",
+      "city": "Lake Stevens",
+      "zip": "98252",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Vault - Lake Stevens",
+      "address": "9626 32nd St SE",
+      "city": "Lake Stevens",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannabis & Glass - Liberty Lake",
+      "address": "25101 E Appleway Ave",
+      "city": "Liberty Lake",
+      "zip": "99019",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "420 Holiday",
+      "address": "2028 10th Ave",
+      "city": "Longview",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Better Buds - Longview",
+      "address": "946 Washington Way #100",
+      "city": "Longview",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Freedom Market Longview - Recreational",
+      "address": "971 14th Ave.",
+      "city": "Longview",
+      "zip": "98632",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Greener Daze Cannabis",
+      "address": "945 Washington Way",
+      "city": "Longview",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Greenview Cannabis",
+      "address": "530 7TH AVE STE D",
+      "city": "Longview",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "LocalAmster",
+      "address": "1006 California Way",
+      "city": "Longview",
+      "zip": "98632",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Westside420 Recreational",
+      "address": "4503 Ocean Beach Hwy, #103",
+      "city": "Longview",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "395 Herb",
+      "address": "3948B 3rd Ave Unit 2",
+      "city": "Loon Lake",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Star Outlet",
+      "address": "7157 WA-539, Suite 3",
+      "city": "Lynden",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "A Greener Today - Lynnwood",
+      "address": "14608 WA-99 #304",
+      "city": "Lynnwood",
+      "zip": "98087",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Euphorium - Lynnwood",
+      "address": "20925 Cypress Way",
+      "city": "Lynnwood",
+      "zip": "98036",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Galaxy Cannabis Lynnwood",
+      "address": "16300 Motor Place",
+      "city": "Lynnwood",
+      "zip": "98087",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "HypeHerbally - Lynnwood",
+      "address": "14702 Hwy 99",
+      "city": "Lynnwood",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kushman's - Lynnwood",
+      "address": "15804 Hwy 99 Unit A",
+      "city": "Lynnwood",
+      "zip": "98087",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Puff n Chill - Lynnwood",
+      "address": "15919 Hwy 99",
+      "city": "Lynnwood",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "White Rabbit Cannabis",
+      "address": "15928 Highway 99",
+      "city": "Lynnwood",
+      "zip": "98087",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Galaxy Cannabis",
+      "address": "16300 Motor Pl, 201a",
+      "city": "Lynwood",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Bud Hut Maple Valley",
+      "address": "26207 Maple Valley Black Diamond Rd SE",
+      "city": "Maple Valley",
+      "zip": "98038",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Goobie's Doobies",
+      "address": "28730 Maple Valley-Black Diamond Road Suite #A",
+      "city": "Maple Valley",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Yakima Weed Co.",
+      "address": "513 MAIN ST SW",
+      "city": "Mattawa",
+      "zip": "99349",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Apex Cannabis",
+      "address": "955 W Broadway Ave",
+      "city": "Moses Lake",
+      "zip": "98837",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Green Roads Cannabis",
+      "address": "224 W Valley Rd",
+      "city": "Moses Lake",
+      "zip": "98837",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Mary Jane's",
+      "address": "1037 W Marina Dr",
+      "city": "Moses Lake",
+      "zip": "98837",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Green Seed",
+      "address": "412 S Interlake Road",
+      "city": "Moses Lake",
+      "zip": "98837",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannazone - Old Highway 99",
+      "address": "3010 Old Hwy 99 South Rd Ste B",
+      "city": "Mount Vernon",
+      "zip": "98273",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannazone - SR536",
+      "address": "17905 State Route WA-536",
+      "city": "Mount Vernon",
+      "zip": "98273",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Floyds Mt Vernon",
+      "address": "17929 WA-536",
+      "city": "Mount Vernon",
+      "zip": "98273",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Forbidden Cannabis Club Mount Vernon",
+      "address": "3818 Old Hwy 99 South Rd",
+      "city": "Mount Vernon",
+      "zip": "98273",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Happy Time - Mount Vernon",
+      "address": "200 Suzanne Ln",
+      "city": "Mount Vernon",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Loving Farms - Mount Vernon",
+      "address": "2615 Old Hwy 99 S, Suite D",
+      "city": "Mount Vernon",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lucky Cannabis - Mt. Vernon",
+      "address": "2714 Henson Rd, Suite A",
+      "city": "Mount Vernon",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Mt Vernon - Forbidden Cannabis Club",
+      "address": "3818 Old Highway 99 South Rd",
+      "city": "Mount Vernon",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "PRC Conway",
+      "address": "18729 Fir Island Rd, Suite C",
+      "city": "Mount Vernon",
+      "zip": "98273",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Sweet Relief - Mount Vernon",
+      "address": "14637 State Route 20",
+      "city": "Mount Vernon",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Fweedom Cannabis in Mountlake Terrace",
+      "address": "21911 64th Ave W, Suite D",
+      "city": "Mountlake Terrace",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Slow Burn",
+      "address": "304 W Seattle Ave Suite F",
+      "city": "Moxee",
+      "zip": "98936",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "DISPO 42",
+      "address": "4204 Russell Road, Suite M",
+      "city": "Mukilteo",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kush Pointe",
+      "address": "11811 Mukilteo Speedway, Suite 111",
+      "city": "Mukilteo",
+      "zip": "98275",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kush21 - Mukilteo",
+      "address": "11400 Mukilteo Speedway",
+      "city": "Mukilteo",
+      "zip": "98275",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Pend Oreille Cannabis Co - Newport",
+      "address": "601 HWY 20",
+      "city": "Newport",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Pend Oreille Cannabis Company",
+      "address": "601 Highway 20",
+      "city": "Newport",
+      "zip": "99156",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "High Life Cannabis - Nine Mile Falls",
+      "address": "5978 Highway 291 Unit 6",
+      "city": "Nine Mile Falls",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannazone - North Bend",
+      "address": "45120 SE North Bend Way Ste B",
+      "city": "North Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kaleafa Cannabis Company - Oak Harbor",
+      "address": "33858 State Rt 20, Suite 101",
+      "city": "Oak Harbor",
+      "zip": "98277",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Green Room - Oak Harbor",
+      "address": "1640 NE Goldie Rd, Building B",
+      "city": "Oak Harbor",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Have a Heart Ocean Shores",
+      "address": "668 Ocean Shores Blvd. NW",
+      "city": "Ocean Shores",
+      "zip": "98569",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Forbidden Cannabis Club Okanogan-Omak Marijuana Dispensary",
+      "address": "2108 Elmway St",
+      "city": "Okanogan",
+      "zip": "98840",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "420 West - Olympia",
+      "address": "410 Ronlee Ln NW",
+      "city": "Olympia",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Bud Barn Lacey",
+      "address": "6725 Martin Way East",
+      "city": "Olympia",
+      "zip": "98516",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Green Lady Marijuana Eastside",
+      "address": "3044 Pacific Ave SE",
+      "city": "Olympia",
+      "zip": "98501",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Green Lady Marijuana Westside",
+      "address": "2405 Harison Ave NW Suite 102",
+      "city": "Olympia",
+      "zip": "98502",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Gypsy Greens Olympia",
+      "address": "234 Division St NW",
+      "city": "Olympia",
+      "zip": "98502",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Olympia Weed Company",
+      "address": "401 93rd Ave SE",
+      "city": "Olympia",
+      "zip": "98501",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Olympia Weed Company - Pacific Ave",
+      "address": "3015 Pacific Ave Southeast",
+      "city": "Olympia",
+      "zip": "98501",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "THC of Olympia",
+      "address": "3203 Martin Way E",
+      "city": "Olympia",
+      "zip": "98506",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Fire Cannabis Co.",
+      "address": "903 Engh Rd suite d",
+      "city": "Omak",
+      "zip": "98841",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Sage Shop",
+      "address": "309 N Main St",
+      "city": "Omak",
+      "zip": "98841",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Zen Den",
+      "address": "257 Engh Rd",
+      "city": "Omak",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Sage Shop",
+      "address": "33607 US-97",
+      "city": "Oroville",
+      "zip": "98844",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Sage Shop - Oroville",
+      "address": "33607 US HW 97 Ste B",
+      "city": "Oroville",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Apex Cannabis - Spokane / Liberty Lake / Otis Orchards",
+      "address": "21502 E Gilbert Rd",
+      "city": "Otis Orchards",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Nirvana Cannabis Company - Otis Orchards",
+      "address": "24713 East Wellesley Ave",
+      "city": "Otis Orchards",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Primo Cannabis",
+      "address": "21630 E Gilbert Rd",
+      "city": "Otis Orchards",
+      "zip": "99027",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Gallery - Tacoma",
+      "address": "13005 Pacific Ave S",
+      "city": "Parkland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lucky Leaf Co. - Downtown Pasco",
+      "address": "528 W Clark St.",
+      "city": "Pasco",
+      "zip": "99301",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Pacific Outpost",
+      "address": "3221 Court Street",
+      "city": "Pasco",
+      "zip": "99301",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "American Harvest",
+      "address": "7550 US 97",
+      "city": "Peshastin",
+      "zip": "98847",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Better Buds - Port Angeles",
+      "address": "2840 E Hwy 101",
+      "city": "Port Angeles",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Floyd's Cannabis Co. - Port Angeles",
+      "address": "1403 East 1st St.",
+      "city": "Port Angeles",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Mister Buds",
+      "address": "536 Marine Dr",
+      "city": "Port Angeles",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Sparket",
+      "address": "1215 E Front St",
+      "city": "Port Angeles",
+      "zip": "98362",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Hidden Bush",
+      "address": "3230 E. Hwy 101",
+      "city": "Port Angeles",
+      "zip": "98362",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Link - Port Angeles",
+      "address": "2947 E Hwy 101",
+      "city": "Port Angeles",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Better Buds - Port Hadlock",
+      "address": "841 Ness' Corner Rd",
+      "city": "Port Hadlock",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Sea Change Cannabis",
+      "address": "11323 Rhody Drive",
+      "city": "Port Hadlock",
+      "zip": "98339",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "420 Spot Shop",
+      "address": "1374 SE Lund Ave",
+      "city": "Port Orchard",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Greenway Marijuana",
+      "address": "4851 Geiger Rd",
+      "city": "Port Orchard",
+      "zip": "98367",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Herban Market",
+      "address": "3965 Bethel Rd SE Ste 3",
+      "city": "Port Orchard",
+      "zip": "98366",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kitsap Cannabis - Port Orchard",
+      "address": "4255 SE Mile Hill Dr #101",
+      "city": "Port Orchard",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Legal Marijuana Superstore - Recreational",
+      "address": "3610 Bethel Rd SE",
+      "city": "Port Orchard",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Pot Zone",
+      "address": "1703 SE Sedgwick Rd, #113",
+      "city": "Port Orchard",
+      "zip": "98366",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Discovery Bay Cannabis",
+      "address": "282023 Highway 101",
+      "city": "Port Townsend",
+      "zip": "98368",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "One Hit Wonder Cannabis",
+      "address": "2427 W Sims Way Ste F",
+      "city": "Port Townsend",
+      "zip": "98368",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "HWY 420 - Poulsbo",
+      "address": "19740 Viking Way NW",
+      "city": "Poulsbo",
+      "zip": "98370",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Altitude - Recreational",
+      "address": "260 Merlot Dr",
+      "city": "Prosser",
+      "zip": "99350",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Happy Trees - Prosser",
+      "address": "354 Chardonnay Ave #3",
+      "city": "Prosser",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Bake Shop - Prosser",
+      "address": "19705 South Griffin Road",
+      "city": "Prosser",
+      "zip": "99350",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Floyds Cannabis Co Pullman",
+      "address": "5952 Pullman Airport Road",
+      "city": "Pullman",
+      "zip": "99163",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kush21 - Pullman",
+      "address": "1212 N Grand Ave",
+      "city": "Pullman",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Magic Tree Collective",
+      "address": "745 N Grand Ave Suit# 106",
+      "city": "Pullman",
+      "zip": "99163",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Piece of Mind Cannabis Pullman",
+      "address": "1330 SE Bishop Blvd",
+      "city": "Pullman",
+      "zip": "99163",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Green Nugget - Pullman",
+      "address": "1340 SE Bishop Blvd",
+      "city": "Pullman",
+      "zip": "99163",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "112th Street Cannabis",
+      "address": "5809 112th St E",
+      "city": "Puyallup",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "LUCID - Puyallup",
+      "address": "7924 River Road E",
+      "city": "Puyallup",
+      "zip": "98371",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Gallery - South Hill",
+      "address": "11821 Canyon Rd E",
+      "city": "Puyallup",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Zips Cannabis on 176th",
+      "address": "10310 SUNRISE BLVD E",
+      "city": "Puyallup",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "GoodBudS",
+      "address": "5384 Rd. K NW",
+      "city": "Quincy",
+      "zip": "98848",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Hashtag Cannabis Redmond",
+      "address": "7829 Leary Wy NE",
+      "city": "Redmond",
+      "zip": "98052",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Higher Leaf - Redmond Avondale",
+      "address": "8210 Avondale Way, NE",
+      "city": "Redmond",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Higher Leaf - Redmond Downtown",
+      "address": "15937 Redmond Way",
+      "city": "Redmond",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Origins Cannabis Redmond Recreational Marijuana Dispensary",
+      "address": "16390 Cleveland St",
+      "city": "Redmond",
+      "zip": "98052",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Buddy's - Renton",
+      "address": "420 Sunset Blvd N, Suite A",
+      "city": "Renton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Danks Warehouse - Renton",
+      "address": "14300 SE PETROVITSKY RD STE C",
+      "city": "Renton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Emerald Haze Cannabis Emporium - Renton",
+      "address": "4033 NE Sunset Blvd, Suite 5",
+      "city": "Renton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Evergreen Market - North Renton",
+      "address": "409 Rainier Ave N",
+      "city": "Renton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Mountain High Cannabis",
+      "address": "16271 Hwy 21 N",
+      "city": "Republic",
+      "zip": "99166",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Nirvana Cannabis Company - Tri Cities",
+      "address": "4950 Arena Rd",
+      "city": "Richland",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "I-90 Green House",
+      "address": "1611 Smitty's Blvd Suite B",
+      "city": "Ritzville",
+      "zip": "99169",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "420 GRAND CENTRAL",
+      "address": "19941 Old Highway 99 SW",
+      "city": "Rochester",
+      "zip": "98579",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Roslyn Herbs",
+      "address": "600 South 1st Street",
+      "city": "Roslyn",
+      "zip": "98941",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "A Greener Today - South Seattle",
+      "address": "5209 MLK Jr Way South",
+      "city": "Seattle",
+      "zip": "98118",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "A Greener Today Burien",
+      "address": "10825 Myers Way S",
+      "city": "Seattle",
+      "zip": "98168",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "American Mary",
+      "address": "321 NE 45th St.",
+      "city": "Seattle",
+      "zip": "98105",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Canna West Seattle",
+      "address": "5440 California Ave SW",
+      "city": "Seattle",
+      "zip": "98136",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannazone Seattle Cannabis Dispensary",
+      "address": "1956 1st Ave S",
+      "city": "Seattle",
+      "zip": "98134",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cloud Cannabis",
+      "address": "11401 Rainier Ave S",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Clutch Cannabis - Seattle",
+      "address": "11537 Rainier Ave S",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Dockside Cannabis - 85th & Aurora",
+      "address": "8401 Aurora Ave. North",
+      "city": "Seattle",
+      "zip": "98103",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Dockside Cannabis - Ballard",
+      "address": "4601 Leary Way Northwest",
+      "city": "Seattle",
+      "zip": "98107",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Dockside Cannabis - SODO",
+      "address": "1728 4th Ave S",
+      "city": "Seattle",
+      "zip": "98134",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Dockside Cannabis Express on Aurora & 85th",
+      "address": "8401 Aurora Ave N, Suite F",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Dockside Cannabis in Ballard",
+      "address": "4601 Leary Way NW",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Forbidden Cannabis Club - Seattle",
+      "address": "2413 E Union St",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Galaxy Cannabis",
+      "address": "3845 Bridge Way N",
+      "city": "Seattle",
+      "zip": "98103",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Greenside Queen Anne Dispensary",
+      "address": "523 Queen Anne Ave N",
+      "city": "Seattle",
+      "zip": "98109",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Greenworks Cannabis (Greenwood)",
+      "address": "315 N 105th St",
+      "city": "Seattle",
+      "zip": "98133",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Hashtag Cannabis - Fremont Marijuana Dispensary",
+      "address": "224 Nickerson St",
+      "city": "Seattle",
+      "zip": "98109",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Have a Heart Belltown",
+      "address": "115 Blanchard St",
+      "city": "Seattle",
+      "zip": "98121",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Have a Heart Greenwood",
+      "address": "300 NW 85th St.",
+      "city": "Seattle",
+      "zip": "98117",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Have a Heart Skyway",
+      "address": "12833 MLK Jr Way S",
+      "city": "Seattle",
+      "zip": "98178",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Herbn Elements – Lake City, Seattle",
+      "address": "11013 Lake City Way NE",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Herbs House Cannabis Store & Weed Dispensary",
+      "address": "716 NW 65th St",
+      "city": "Seattle",
+      "zip": "98117",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Hi-Top Cannabis",
+      "address": "9724 Aurora Ave N",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kemp's Cannabis",
+      "address": "3035 1st Ave",
+      "city": "Seattle",
+      "zip": "98121",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kemp's Cannabis SODO",
+      "address": "2764 1st Ave S",
+      "city": "Seattle",
+      "zip": "98134",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kings Cannabis Dispensary",
+      "address": "12925 Martin Luther King Junior Way",
+      "city": "Seattle",
+      "zip": "98178",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kush 21 - BURIEN",
+      "address": "17730 Ambaum Blvd S Seattle",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Local Amsterdam",
+      "address": "3200 15th Ave W, Unit B",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lux Pot Shop Ballard",
+      "address": "4912 17th Ave NW",
+      "city": "Seattle",
+      "zip": "98107",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lux Pot Shop Belltown",
+      "address": "114 Vine St",
+      "city": "Seattle",
+      "zip": "98121",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lux Pot Shop Lake City",
+      "address": "10333 Lake City Way NE",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "NiMBiN",
+      "address": "10861 1st Ave S",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Origins Cannabis West Seattle Marijuana Dispensary",
+      "address": "4822 California Ave SW",
+      "city": "Seattle",
+      "zip": "98116",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Ounce King Cannabis",
+      "address": "11463 Rainier Ave S.",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Piece of Mind Cannabis Seattle-Fremont",
+      "address": "316 N 36th street",
+      "city": "Seattle",
+      "zip": "98134",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Pot Shop Seattle",
+      "address": "1628 Dexter Ave N Suite B",
+      "city": "Seattle",
+      "zip": "98109",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Ruckus - Fremont",
+      "address": "316 N 36TH ST",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Seattle Tonics",
+      "address": "12059 Aurora Ave N",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Starbuds - Queen Anne",
+      "address": "522 Queen Anne Ave N",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Bakereé - Wall St",
+      "address": "222 WALL ST",
+      "city": "Seattle",
+      "zip": "98121",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Bakeréé- Georgetown",
+      "address": "74 South Lucile Street",
+      "city": "Seattle",
+      "zip": "98134",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Green Door Seattle",
+      "address": "828 Rainier Ave S",
+      "city": "Seattle",
+      "zip": "98144",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Joint Seattle",
+      "address": "4336 Roosevelt Way NE",
+      "city": "Seattle",
+      "zip": "98105",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Reef Cannabis Dispensary",
+      "address": "1525 E Olive Wy",
+      "city": "Seattle",
+      "zip": "98122",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Reef Georgetown",
+      "address": "303 S Michigan St",
+      "city": "Seattle",
+      "zip": "98108",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Uncle Ike's - Lake City",
+      "address": "11306 Lake City Way NE",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Uncle Ike's Dispensary Seattle Capitol Hill",
+      "address": "501 15th Ave E",
+      "city": "Seattle",
+      "zip": "98112",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Uncle Ike's Dispensary Seattle Central District",
+      "address": "2310 E Union St",
+      "city": "Seattle",
+      "zip": "98122",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Uncle Ike's Dispensary Seattle Olive Way",
+      "address": "1411 E Olive Wy",
+      "city": "Seattle",
+      "zip": "98122",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Uncle Ike's Dispensary Seattle White Center Outlet",
+      "address": "9822 15th Ave SW",
+      "city": "Seattle",
+      "zip": "98106",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Zips Cannabis | SODO",
+      "address": "2215 4th Ave S",
+      "city": "Seattle",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Mr. Doobees Natural High Store",
+      "address": "1410 40th St.",
+      "city": "Seaview",
+      "zip": "98644",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Floyd's Cannabis Co. - Sedro-Woolley",
+      "address": "410 W State St",
+      "city": "Sedro-Woolley",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Karma Cannabis",
+      "address": "131 River Road",
+      "city": "Sequim",
+      "zip": "98382",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Nature's Gifts",
+      "address": "822 West Washington Street",
+      "city": "Sequim",
+      "zip": "98382",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Sasha's Cannabis Co.",
+      "address": "931 E JOHNS PRAIRIE RD",
+      "city": "Shelton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Shelton Cannabis Company",
+      "address": "1428 Olympic Highway South, #1",
+      "city": "Shelton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "TJ's Cannabis",
+      "address": "3005 Northview Cir, Unit 1",
+      "city": "Shelton",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "TJ's Cannabis Buds, Edibles, Oils & More",
+      "address": "1428 Olympic Highway South",
+      "city": "Shelton",
+      "zip": "98584",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "365 Recreational Cannabis - Seattle",
+      "address": "17517 15th Ave NE Unit B",
+      "city": "Shoreline",
+      "zip": "98155",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "A Greener Today - Shoreline",
+      "address": "16053 Aurora Ave N Suite B",
+      "city": "Shoreline",
+      "zip": "98133",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannabis Provisions Inc",
+      "address": "938 N 200th St D",
+      "city": "Shoreline",
+      "zip": "98133",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kush Klub",
+      "address": "20019 AURORA AVE N SUITE B",
+      "city": "Shoreline",
+      "zip": "98133",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Kushery - Lake Forest Park",
+      "address": "19258 15th Ave NE Suite B",
+      "city": "Shoreline",
+      "zip": "98155",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Better Buds - Silverdale",
+      "address": "10384 Silverdale Way NW Suite 101, 101",
+      "city": "Silverdale",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Fillabong - Silverdale",
+      "address": "2839 NW Kitsap PL STE A",
+      "city": "Silverdale",
+      "zip": "98383",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "HWY 420 - Silverdale",
+      "address": "11493 Clear Creek Rd NW",
+      "city": "Silverdale",
+      "zip": "98383",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Green Dreams - Washington",
+      "address": "8529 52nd St SE",
+      "city": "Snohomish",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Hangar 420 - Clearview",
+      "address": "18026 State Route 9 SE",
+      "city": "Snohomish",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Hangar 420 Snohomish",
+      "address": "9929 Airport Way, Unit 1",
+      "city": "Snohomish",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Kushery - Clearview",
+      "address": "18026 State Route 9 SE, Ste. A",
+      "city": "Snohomish",
+      "zip": "98296",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Kushery - Trombley",
+      "address": "16412 TROMBLEY RD",
+      "city": "Snohomish",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Growers Outlet",
+      "address": "613 Montana Ave #2",
+      "city": "South Bend",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Northwest Cannabis Connection",
+      "address": "11522 Canyon Rd East",
+      "city": "South Hill",
+      "zip": "98373",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Natural Blessing Cannabis",
+      "address": "17024 Pacific Ave S",
+      "city": "Spanaway",
+      "zip": "98387",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Gallery - Spanaway",
+      "address": "21802 Mountain Hwy E",
+      "city": "Spanaway",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "420 Friendly",
+      "address": "1515 South Lewis Street",
+      "city": "Spokane",
+      "zip": "99224",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Apex Cannabis - Downtown Spokane",
+      "address": "1325 N Division St, Suite 104",
+      "city": "Spokane",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannabis & Glass - North Spokane",
+      "address": "605 E. Francis Ave",
+      "city": "Spokane",
+      "zip": "99208",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannabis & Glass - Spokane Valley",
+      "address": "9403 East Trent Ave",
+      "city": "Spokane",
+      "zip": "99206",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cinder - Downtown",
+      "address": "927 West 2nd Ave",
+      "city": "Spokane",
+      "zip": "99201",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cinder - North Division",
+      "address": "6010 N Division St",
+      "city": "Spokane",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Frosted Cannabis Weed Dispensary",
+      "address": "4123 E SPRAGUE AVE STE A",
+      "city": "Spokane",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Greenhand Inc",
+      "address": "2424 N Monroe St",
+      "city": "Spokane",
+      "zip": "99205",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kush 21 - Spokane",
+      "address": "6620 N Market St #100",
+      "city": "Spokane",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lidz Cannabis North Spokane",
+      "address": "9301 N Division St",
+      "city": "Spokane",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lovely Buds Division",
+      "address": "1403 N Division, Suite A",
+      "city": "Spokane",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lovely Buds Weed Dispensary Francis Ave",
+      "address": "1919 E Francis Ave",
+      "city": "Spokane",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Lucky Leaf Co. Spokane",
+      "address": "1111 West 1st Ave, Suite A",
+      "city": "Spokane",
+      "zip": "99201",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Mary Jane's - Spokane",
+      "address": "2829 N Market St",
+      "city": "Spokane",
+      "zip": "99207",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Piece of Mind Cannabis - South Hill Spokane",
+      "address": "2804 E 30th Ave",
+      "city": "Spokane",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Piece of Mind Cannabis South Spokane",
+      "address": "2804 E 30th",
+      "city": "Spokane",
+      "zip": "99223",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Smokane",
+      "address": "3801 East Sprague Ave.",
+      "city": "Spokane",
+      "zip": "99202",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Spokane Green Leaf",
+      "address": "9107 N Country Homes Blvd, Unit #13",
+      "city": "Spokane",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Green Nugget - Mead",
+      "address": "11414 North Newport Highway",
+      "city": "Spokane",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Green Nugget - Spokane",
+      "address": "322 E Francis Ave.",
+      "city": "Spokane",
+      "zip": "99208",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Top Shelf",
+      "address": "1305 S Hayford Rd, Ste A",
+      "city": "Spokane",
+      "zip": "99224",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Vault - Spokane",
+      "address": "2720 E 29th Ave",
+      "city": "Spokane",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Amsterdam Coffee Club",
+      "address": "10525 E. Trent Ave",
+      "city": "Spokane Valley",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cinder - Spokane Valley",
+      "address": "1421 North Mullan Road",
+      "city": "Spokane Valley",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Greenlight - Spokane",
+      "address": "10309 E Trent Ave",
+      "city": "Spokane Valley",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Locals Canna House - Spokane Valley",
+      "address": "9616 E Sprague Ave",
+      "city": "Spokane Valley",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "TreeHouse Club",
+      "address": "14421 E Trent Ave",
+      "city": "Spokane Valley",
+      "zip": "99216",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Kushery - Stanwood",
+      "address": "27206 88th Avenue NW",
+      "city": "Stanwood",
+      "zip": "98292",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Vault - Stanwood",
+      "address": "1323 E Pioneer Hwy",
+      "city": "Stanwood",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "High 5 Cannabis - Stevenson",
+      "address": "25 NE 2nd St",
+      "city": "Stevenson",
+      "zip": "98648",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Toke of the Town - Sultan",
+      "address": "36728 US-2",
+      "city": "Sultan",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "420 Tacoma Cannabis Company",
+      "address": "2128 S 37th St",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Clear Choice Cannabis - Tacoma",
+      "address": "8001 S Hosmer St",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Danks Warehouse - Tacoma",
+      "address": "2632 S 38TH ST STE A",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Diamond Green Recreational Marijuana - Tacoma",
+      "address": "4002 S 12th St",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Emerald Leaves - Tacoma Recreational",
+      "address": "2609 6th Ave",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "House of Cannabis - Tacoma",
+      "address": "764 S 56th Street",
+      "city": "Tacoma",
+      "zip": "98408",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kush21 - Tacoma",
+      "address": "5917 N 26TH ST STE A",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Mary Mart - Recreational",
+      "address": "3002 6th Ave",
+      "city": "Tacoma",
+      "zip": "98406",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Natural Care",
+      "address": "4001 Pacific Ave",
+      "city": "Tacoma",
+      "zip": "98418",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Herbal Gardens",
+      "address": "4803 Center St",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Joint - Tacoma",
+      "address": "7233 South Tacoma Way",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "World of Weed - Tacoma",
+      "address": "3202 Portland Ave E",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Zips Cannabis - 6th Ave",
+      "address": "5924 6TH AVE",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Zips Cannabis | 38th",
+      "address": "3213 S 38th St",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Zips Cannabis | 72nd",
+      "address": "317 s 72nd st",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Zips Cannabis | Downtown",
+      "address": "2611 Pacific Ave",
+      "city": "Tacoma",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "420 Capitol",
+      "address": "5980 Capitol Blvd",
+      "city": "Tumwater",
+      "zip": "98501",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Bud Commander",
+      "address": "849 Trosper Rd SW, Suite 207",
+      "city": "Tumwater",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Bake Shop",
+      "address": "4007 Main St",
+      "city": "Union Gap",
+      "zip": "98903",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Slow Burn",
+      "address": "4101 Main St",
+      "city": "Union Gap",
+      "zip": "98903",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Slow Burn",
+      "address": "1151 Market St",
+      "city": "Union Gap",
+      "zip": "98903",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Access Canibus LLC",
+      "address": "3082 Waitts Lake",
+      "city": "Valley",
+      "zip": "99181",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Craft Cannabis - Mill Plain",
+      "address": "6515 E Mill Plain Rd",
+      "city": "Vancouver",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Craft Cannabis Andresen",
+      "address": "8603 NE Andresen Rd",
+      "city": "Vancouver",
+      "zip": "98665",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Fire & Frost Cannabis",
+      "address": "6818 NE Fourth Plain Blvd, Ste C",
+      "city": "Vancouver",
+      "zip": "98661",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "High 5 Cannabis",
+      "address": "6511 NE 137th Ave",
+      "city": "Vancouver",
+      "zip": "98682",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "High End Market Place",
+      "address": "1924 Broadway",
+      "city": "Vancouver",
+      "zip": "98663",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Main Street Marijuana - East Vancouver",
+      "address": "16219 SE 12th St, Suite 104",
+      "city": "Vancouver",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Main Street Marijuana - North Vancouver",
+      "address": "7908 NE HIGHWAY 99",
+      "city": "Vancouver",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Main Street Marijuana - Orchards",
+      "address": "12300 NE FOURTH PLAIN BLVD STE B",
+      "city": "Vancouver",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Main Street Marijuana - Vancouver",
+      "address": "2314 Main St",
+      "city": "Vancouver",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Orchards Cannabis Market",
+      "address": "11800 NE 65th St, Suite 101",
+      "city": "Vancouver",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Pot Zone of Vancouver",
+      "address": "7701 NE Hwy 99",
+      "city": "Vancouver",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Sticky's Pot Shop",
+      "address": "9411 NE Highway 99, Suite 4",
+      "city": "Vancouver",
+      "zip": "98665",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "THE HERBERY - CHKALOV",
+      "address": "330 NE Chkalov Dr",
+      "city": "Vancouver",
+      "zip": "98684",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Herbery - BLVD",
+      "address": "2815 St Johns BLVD",
+      "city": "Vancouver",
+      "zip": "98661",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Herbery - NE 78th",
+      "address": "1401 NE 78th St.",
+      "city": "Vancouver",
+      "zip": "98665",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Herbery Fourth Plain",
+      "address": "12001 NE Fourth Plain Blvd",
+      "city": "Vancouver",
+      "zip": "98682",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Herbery- ST. JOHNS",
+      "address": "6018 NE St Johns Rd, Ste D",
+      "city": "Vancouver",
+      "zip": "98661",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Kush21 - Vashon Island",
+      "address": "19001 Vashon Highway SW, Suite A",
+      "city": "Vashon",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "A Greener Today - Walla Walla",
+      "address": "655 West Poplar St",
+      "city": "Walla Walla",
+      "zip": "99362",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Walla Walla Cannabis Company",
+      "address": "927 W Main St",
+      "city": "Walla Walla",
+      "zip": "99362",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Walla Walla Weedery",
+      "address": "1603 E Isaacs Ave",
+      "city": "Walla Walla",
+      "zip": "99362",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Cannabis Provisions East - Wenatchee",
+      "address": "831 N Miller St",
+      "city": "Wenatchee",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Craft Cannabis Dispensary North Wenatchee",
+      "address": "1510 N Wenatchee Ave",
+      "city": "Wenatchee",
+      "zip": "98801",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Green Life Cannabis - Recreational",
+      "address": "3012 GS Center Road",
+      "city": "Wenatchee",
+      "zip": "98801",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Back Porch - Recreational",
+      "address": "907 N Wenatchee Ave, Suite B",
+      "city": "Wenatchee",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Happy Crop Shoppe Wenatchee 21+ Recreational & Medical Cannabis",
+      "address": "1210 N Wenatchee Ave J",
+      "city": "Wenatchee",
+      "zip": "98801",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Euphorium Woodinville - Recreational Marijuana",
+      "address": "21127 WA-9 N",
+      "city": "Woodinville",
+      "zip": "98072",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "20AFTER4",
+      "address": "1511 N Goerig St",
+      "city": "Woodland",
+      "zip": "98674",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Fire Cannabis Co - Cannabis Store",
+      "address": "1401 S 1st St suite 102",
+      "city": "Yakima",
+      "zip": "98901",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Fire Cannabis Co. - Yakima",
+      "address": "1401 South 1st Street, 102",
+      "city": "Yakima",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Happy Time Weed Dispensary Yakima",
+      "address": "1315 N 1st St suite a",
+      "city": "Yakima",
+      "zip": "98901",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Local Roots - Yakima",
+      "address": "1009 E Yakima Ave",
+      "city": "Yakima",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Slow Burn",
+      "address": "1300 N 40th Ave #111",
+      "city": "Yakima",
+      "zip": "98908",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "The Slow Burn - Yakima",
+      "address": "1300 N 40th Ave",
+      "city": "Yakima",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Yakima Weed Co South",
+      "address": "1209 E Washington Ave",
+      "city": "Yakima",
+      "zip": "98902",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Yakima Weed Co. North",
+      "address": "1606 Fruitvale Blvd",
+      "city": "Yakima",
+      "zip": "98902",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "Bud Barn - Yelm",
+      "address": "10619 Vancil Rd SE",
+      "city": "Yelm",
+      "zip": "",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    },
+    {
+      "name": "King Cronic",
+      "address": "1110 East Yelm #3",
+      "city": "Yelm",
+      "zip": "98597",
+      "source": "https://cannabistraininguniversity.com/directory/washington/dispensaries/"
+    }
+  ]
+}
