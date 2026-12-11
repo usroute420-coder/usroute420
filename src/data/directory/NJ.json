@@ -1,0 +1,2336 @@
+{
+  "asOf": "2026-12-11",
+  "rows": [
+    {
+      "name": "OTC Jersey — Recreational cannabis",
+      "address": "167 New Jersey Ave",
+      "city": "Absecon",
+      "zip": "08201",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Red Oak Dispensary — Recreational cannabis",
+      "address": "401 White Horse Pike",
+      "city": "Absecon",
+      "zip": "08201",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Public Absecon — Recreational cannabis",
+      "address": "792a White Horse Pike",
+      "city": "Absecon",
+      "zip": "08201",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Andover Cannabis — Recreational cannabis",
+      "address": "144-146 Main St",
+      "city": "Andover",
+      "zip": "07821",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Buddy's Dispensary — Recreational cannabis",
+      "address": "203 Main St 1st Floor",
+      "city": "Andover",
+      "zip": "07821",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Holistic Solutions — Medicinal cannabis",
+      "address": "451 White Horse Pike",
+      "city": "Atco",
+      "zip": "08004",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Green Oasis Dispensary — Recreational cannabis",
+      "address": "632 White Horse Pike",
+      "city": "Atco",
+      "zip": "08004",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Rollin' Green — Recreational cannabis",
+      "address": "1011 Arctic Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Design 710 — Medicinal cannabis",
+      "address": "112 Park Pl",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Salt Air Botanicals — Recreational cannabis",
+      "address": "1127 Arctic Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "High Rollers Dispensary — Recreational cannabis",
+      "address": "120 S Indiana Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Everest Dispensary — Recreational cannabis",
+      "address": "1226 Atlantic Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "MPX NJ — Medicinal cannabis",
+      "address": "153 S New York Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Marvins Gardens — Recreational cannabis",
+      "address": "1723 Pacific Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Honey Buzz Farms — Recreational cannabis",
+      "address": "1724 Atlantic Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The THC Shop — Recreational cannabis",
+      "address": "1740 Atlantic Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Sweet Leaf's LLC — Recreational cannabis",
+      "address": "21 S Tennessee Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Juniper Lane — Recreational cannabis",
+      "address": "2305 Atlantic Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Healing Side — Recreational cannabis",
+      "address": "2415 Pacific Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Bakin’ Bad — Recreational cannabis",
+      "address": "2834 Atlantic Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "PPP Dispensary — Recreational cannabis",
+      "address": "3001 Atlantic Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "SunnyTien — Recreational cannabis",
+      "address": "3004 Atlantic Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Legal Distribution — Recreational cannabis",
+      "address": "3112 Atlantic Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "AC Leef — Recreational cannabis",
+      "address": "470 N Albany Ave",
+      "city": "Atlantic City",
+      "zip": "08401",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Mad Hatter Dispensary — Recreational cannabis",
+      "address": "845 US-1",
+      "city": "Avenel",
+      "zip": "07001",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Nevaeh Verde Dispensary — Recreational cannabis",
+      "address": "176 Belmont Ave",
+      "city": "Belleville",
+      "zip": "07109",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Natural Apothecary — Recreational cannabis",
+      "address": "27 Washington Ave",
+      "city": "Belleville",
+      "zip": "07109",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "La Vida Gardens — Recreational cannabis",
+      "address": "523 Washington Ave",
+      "city": "Belleville",
+      "zip": "07109",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Curaleaf — Medicinal cannabis",
+      "address": "640 Creek Rd",
+      "city": "Bellmawr",
+      "zip": "08031",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Quality Cannabliss — Recreational cannabis",
+      "address": "1610 N Black Horse Pike",
+      "city": "Blackwood",
+      "zip": "08012",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Midnight Greens — Recreational cannabis",
+      "address": "5100 NJ-42",
+      "city": "Blackwood",
+      "zip": "08012",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Flower & Flame Dispensary — Recreational cannabis",
+      "address": "601 College Dr",
+      "city": "Blackwood",
+      "zip": "08012",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Blue Oak NJ 1 — Recreational cannabis",
+      "address": "1025 Broad St suite 2",
+      "city": "Bloomfield",
+      "zip": "07003",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "A-Z Supply — Recreational cannabis",
+      "address": "1283 Broad St",
+      "city": "Bloomfield",
+      "zip": "07003",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "RISE — Medicinal cannabis",
+      "address": "26-48 Bloomfield Ave",
+      "city": "Bloomfield",
+      "zip": "07003",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Cre8 Balance — Recreational cannabis",
+      "address": "289 Glenwood Ave",
+      "city": "Bloomfield",
+      "zip": "07003",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Emerald Tea Supply Co. — Recreational cannabis",
+      "address": "368b Broad St",
+      "city": "Bloomfield",
+      "zip": "07003",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Nightjar — Recreational cannabis",
+      "address": "549 Bloomfield Ave",
+      "city": "Bloomfield",
+      "zip": "07003",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Boone Town Provisions — Recreational cannabis",
+      "address": "677 Myrtle Ave",
+      "city": "Boonton",
+      "zip": "07005",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Evolve Cannabis — Recreational cannabis",
+      "address": "186 US-130",
+      "city": "Bordentown",
+      "zip": "08505",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Curaleaf — Medicinal cannabis",
+      "address": "191 US-130",
+      "city": "Bordentown",
+      "zip": "08505",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Social Dispensary — Recreational cannabis",
+      "address": "614 N Pearl St",
+      "city": "Bridgeton",
+      "zip": "08302",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Blazin Buddiez — Recreational cannabis",
+      "address": "991 E Commerce St",
+      "city": "Bridgeton",
+      "zip": "08302",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Indigo — Recreational cannabis",
+      "address": "302 Crescent Blvd",
+      "city": "Brooklawn",
+      "zip": "08030",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "High Life Cannabis Dispensary — Recreational cannabis",
+      "address": "700 Crescent Blvd",
+      "city": "Brooklawn",
+      "zip": "08030",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Far & Dotter — Recreational cannabis",
+      "address": "348 Lakehurst Rd",
+      "city": "Browns Mills",
+      "zip": "08015",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Taste of Earth — Recreational cannabis",
+      "address": "108 Wheat Rd",
+      "city": "Buena",
+      "zip": "08310",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Evergreen Nature's Remedy — Recreational cannabis",
+      "address": "1242 NJ-23",
+      "city": "Butler",
+      "zip": "07405",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Loud House — Recreational cannabis",
+      "address": "112 N 3rd St",
+      "city": "Camden",
+      "zip": "08102",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Camden Apothecary — Recreational cannabis",
+      "address": "1205 Haddon Ave",
+      "city": "Camden",
+      "zip": "08103",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The G Factory - Recreational Dispensary — Recreational cannabis",
+      "address": "1848 White Horse Pike",
+      "city": "Camden",
+      "zip": "08103",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Cuzzie's — Recreational cannabis",
+      "address": "2750 Mt Ephraim Ave",
+      "city": "Camden",
+      "zip": "08104",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Organic Farms — Recreational cannabis",
+      "address": "2895 Mt Ephraim Ave",
+      "city": "Camden",
+      "zip": "08104",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Shore House Canna — Recreational cannabis",
+      "address": "124 Sunset Blvd",
+      "city": "Cape May",
+      "zip": "08204",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "INSA Coastline Dispensary — Recreational cannabis",
+      "address": "1580 US-9",
+      "city": "Cape May Court House",
+      "zip": "08210",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Herb Haus — Recreational cannabis",
+      "address": "300 Washington Ave",
+      "city": "Carlstadt",
+      "zip": "07072",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Twisted Hat Cannabis — Recreational cannabis",
+      "address": "515 Shell Rd",
+      "city": "Carneys Point",
+      "zip": "08069",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Green Lightning Cannabis — Recreational cannabis",
+      "address": "1503 Taylors Ln",
+      "city": "Cinnaminson",
+      "zip": "08077",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "HoneyGrove — Medicinal cannabis",
+      "address": "1337 Blackwood-Clementon Rd",
+      "city": "Clementon",
+      "zip": "08021",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Leaf and Seed Dispensary — Recreational cannabis",
+      "address": "328 White Horse Pike Unit L",
+      "city": "Clementon",
+      "zip": "08021",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "NJ Leaf Aberdeen — Recreational cannabis",
+      "address": "369 NJ-35 S",
+      "city": "Cliffwood",
+      "zip": "07721",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Botanist — Medicinal cannabis",
+      "address": "35 W Crescent Blvd",
+      "city": "Collingswood",
+      "zip": "08108",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Breakwater Dispensary Cranbury — Recreational cannabis",
+      "address": "2 Corporate Dr Ste E",
+      "city": "Cranbury",
+      "zip": "08512",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Castaway Cannabis — Recreational cannabis",
+      "address": "6006 US-130",
+      "city": "Delran",
+      "zip": "08075",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Zacate — Recreational cannabis",
+      "address": "Millside Shopping Center II, 4037 US-130",
+      "city": "Delran",
+      "zip": "08075",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Cannabist — Medicinal cannabis",
+      "address": "1692 Clements Bridge Rd",
+      "city": "Deptford",
+      "zip": "08096",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Casa Verde Wellness — Recreational cannabis",
+      "address": "315 US-46",
+      "city": "Dover",
+      "zip": "07801",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Premo Dover — Recreational cannabis",
+      "address": "330 S Salem St",
+      "city": "Dover",
+      "zip": "07801",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "HZY Goods — Recreational cannabis",
+      "address": "19 Prospect St",
+      "city": "East Orange",
+      "zip": "07017",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Baked Goodz — Recreational cannabis",
+      "address": "484 Main St",
+      "city": "East Orange",
+      "zip": "07018",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Breakwater — Medicinal cannabis",
+      "address": "2 Corporate Dr",
+      "city": "East Windsor",
+      "zip": "08512",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Wildflower Market — Recreational cannabis",
+      "address": "1810 Wayside Rd suite a",
+      "city": "Eatontown",
+      "zip": "07724",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Fresh Dispensary Eatontown — Recreational cannabis",
+      "address": "315 NJ-35 #5",
+      "city": "Eatontown",
+      "zip": "07724",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Ayr Wellness — Medicinal cannabis",
+      "address": "59 NJ-35",
+      "city": "Eatontown",
+      "zip": "07724",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Curaleaf — Medicinal cannabis",
+      "address": "4237 US-130",
+      "city": "Edgewater Park",
+      "zip": "08010",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "NJ Pure — Recreational cannabis",
+      "address": "A-10, 4313 US-130",
+      "city": "Edgewater Park",
+      "zip": "08010",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Atlantic Flower — Recreational cannabis",
+      "address": "118 White Horse Pike",
+      "city": "Egg Harbor City",
+      "zip": "08215",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Med Leaf — Recreational cannabis",
+      "address": "201 Philadelphia Ave",
+      "city": "Egg Harbor City",
+      "zip": "08215",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Botanist — Medicinal cannabis",
+      "address": "100 Century Dr",
+      "city": "Egg Harbor Township",
+      "zip": "08234",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "City Leaves — Recreational cannabis",
+      "address": "2516 Fire Rd",
+      "city": "Egg Harbor Township",
+      "zip": "08234",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Brute's Roots — Medicinal cannabis",
+      "address": "6206 Black Horse Pike",
+      "city": "Egg Harbor Township",
+      "zip": "08234",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Zen Leaf — Medicinal cannabis",
+      "address": "117 Spring St",
+      "city": "Elizabeth",
+      "zip": "07201",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Budzooka Weed Dispensary — Recreational cannabis",
+      "address": "142 Broad St",
+      "city": "Elizabeth",
+      "zip": "07201",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Green Haven Industries — Recreational cannabis",
+      "address": "402 Elizabeth Ave",
+      "city": "Elizabeth",
+      "zip": "07206",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Fresh Elizabeth — Recreational cannabis",
+      "address": "460 Maple Ave",
+      "city": "Elizabeth",
+      "zip": "07202",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Urge — Recreational cannabis",
+      "address": "941 Elizabeth Ave",
+      "city": "Elizabeth",
+      "zip": "07201",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Cannavibes — Recreational cannabis",
+      "address": "1 US-46",
+      "city": "Elmwood Park",
+      "zip": "07407",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Ohm Theory — Recreational cannabis",
+      "address": "213 US-46",
+      "city": "Elmwood Park",
+      "zip": "07407",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Ruuted — Recreational cannabis",
+      "address": "14 Main St",
+      "city": "Englishtown",
+      "zip": "07726",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Bud It Up — Recreational cannabis",
+      "address": "34 Main St FL 2",
+      "city": "Englishtown",
+      "zip": "07726",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Plantopia — Recreational cannabis",
+      "address": "37 Main St",
+      "city": "Englishtown",
+      "zip": "07726",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Scarlet Reserve Room — Recreational cannabis",
+      "address": "5 Hamilton Rd",
+      "city": "Englishtown",
+      "zip": "07726",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Highway 90 — Recreational cannabis",
+      "address": "90 Old Marlton Pike",
+      "city": "Evesham",
+      "zip": "08053",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Simply Pure Trenton — Recreational cannabis",
+      "address": "1531 N Olden Ave",
+      "city": "Ewing Township",
+      "zip": "08638",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "BLOC — Medicinal cannabis",
+      "address": "1761 N Olden Ave",
+      "city": "Ewing Township",
+      "zip": "08638",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Aunt Mary's Dispensary — Medicinal cannabis",
+      "address": "100 Reaville Ave",
+      "city": "Flemington",
+      "zip": "08822",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Indoor Treez — Recreational cannabis",
+      "address": "2143 Rte 4",
+      "city": "Fort Lee",
+      "zip": "07024",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Ascend — Medicinal cannabis",
+      "address": "461-469 West St",
+      "city": "Fort Lee",
+      "zip": "07024",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Theo A. Cannabis — Medicinal cannabis",
+      "address": "3059 NJ-27 unit 104",
+      "city": "Franklin Park",
+      "zip": "08823",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Sparkology — Recreational cannabis",
+      "address": "3231 NJ-27",
+      "city": "Franklin Park",
+      "zip": "08823",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "NJ Leaf Freehold — Medicinal cannabis",
+      "address": "546 Park Ave",
+      "city": "Freehold",
+      "zip": "07728",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Garfield Gardens Dispensary — Medicinal cannabis",
+      "address": "517 River Dr",
+      "city": "Garfield",
+      "zip": "07026",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Jane’s Joint Boutique Dispensary — Recreational cannabis",
+      "address": "142 Lakeview Dr S",
+      "city": "Gibbsboro",
+      "zip": "08026",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "One Green Leaf — Recreational cannabis",
+      "address": "95 Lakeview Dr N",
+      "city": "Gibbsboro",
+      "zip": "08026",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Restore NJ — Medicinal cannabis",
+      "address": "300 William Dalton Dr",
+      "city": "Glassboro",
+      "zip": "08028",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Altius NJ — Recreational cannabis",
+      "address": "60 Delsea Dr N",
+      "city": "Glassboro",
+      "zip": "08028",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Jersey Joint Dispensary — Recreational cannabis",
+      "address": "7-11 State St",
+      "city": "Glassboro",
+      "zip": "08028",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "BluLight Cannabis Dispensary - Gloucester City — Recreational cannabis",
+      "address": "401 N Broadway",
+      "city": "Gloucester City",
+      "zip": "08030",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Hashery — Recreational cannabis",
+      "address": "409 NJ-17",
+      "city": "Hackensack",
+      "zip": "07601",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Hackettstown Dispensary — Recreational cannabis",
+      "address": "321 Mountain Ave",
+      "city": "Hackettstown",
+      "zip": "07840",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "High Street Dispensary — Recreational cannabis",
+      "address": "811 High St",
+      "city": "Hackettstown",
+      "zip": "07840",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Molly Ann Farms — Recreational cannabis",
+      "address": "256 Belmont Ave",
+      "city": "Haledon",
+      "zip": "07508",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Sweetspot Dispensary Hamilton — Recreational cannabis",
+      "address": "147 Sloan Ave",
+      "city": "Hamilton Township",
+      "zip": "08619",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Northeast Alternatives Dispensary — Recreational cannabis",
+      "address": "780 US-130",
+      "city": "Hamilton Township",
+      "zip": "08691",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Hello High — Recreational cannabis",
+      "address": "7685 Black Horse Pike",
+      "city": "Hammonton",
+      "zip": "08037",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Cookies Harrison — Recreational cannabis",
+      "address": "335 Angelo Cifelli Dr",
+      "city": "Harrison",
+      "zip": "07029",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Botera Harrison — Recreational cannabis",
+      "address": "701 Frank E Rodgers Blvd N",
+      "city": "Harrison",
+      "zip": "07029",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "4Twenty Somewhere — Recreational cannabis",
+      "address": "1938 Union Valley Rd",
+      "city": "Hewitt",
+      "zip": "07421",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "BLKBRN Cannabis Dispensary — Recreational cannabis",
+      "address": "176 Woodbridge Ave",
+      "city": "Highland Park",
+      "zip": "08904",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Anja Life — Recreational cannabis",
+      "address": "225 Woodbridge Ave",
+      "city": "Highland Park",
+      "zip": "08904",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Herbalicity — Recreational cannabis",
+      "address": "246 Raritan Ave",
+      "city": "Highland Park",
+      "zip": "08904",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Main Street Dispensary — Recreational cannabis",
+      "address": "311 Raritan Ave",
+      "city": "Highland Park",
+      "zip": "08904",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Honorable Plant — Recreational cannabis",
+      "address": "123 Bay Ave",
+      "city": "Highlands",
+      "zip": "07732",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Hudsonica Inc. — Recreational cannabis",
+      "address": "1427 Grand St",
+      "city": "Hoboken",
+      "zip": "07030",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Village Hoboken — Recreational cannabis",
+      "address": "516 Washington St",
+      "city": "Hoboken",
+      "zip": "07030",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Blue Violets — Recreational cannabis",
+      "address": "628 Washington St",
+      "city": "Hoboken",
+      "zip": "07030",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Station — Medicinal cannabis",
+      "address": "86 River St",
+      "city": "Hoboken",
+      "zip": "07030",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Sky Cannabis — Recreational cannabis",
+      "address": "52 E Broad St unit 9",
+      "city": "Hopewell",
+      "zip": "08525",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Springfield Ave Dispensary — Recreational cannabis",
+      "address": "1070 Springfield Ave",
+      "city": "Irvington",
+      "zip": "07111",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Nature’s Motivation — Recreational cannabis",
+      "address": "1095 Clinton Ave",
+      "city": "Irvington",
+      "zip": "07111",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Flowerbomb Dispensary — Recreational cannabis",
+      "address": "1108 Clinton Ave",
+      "city": "Irvington",
+      "zip": "07111",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Organic Fusion Dispensary — Recreational cannabis",
+      "address": "1114 Springfield Ave",
+      "city": "Irvington",
+      "zip": "07111",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Uforia Dispensary — Recreational cannabis",
+      "address": "138 Griffith St",
+      "city": "Jersey City",
+      "zip": "07307",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Downtown FLWR — Medicinal cannabis",
+      "address": "141 Newark Ave",
+      "city": "Jersey City",
+      "zip": "07302",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Authorized Dealer Dispensary III — Recreational cannabis",
+      "address": "150 Bay St",
+      "city": "Jersey City",
+      "zip": "07302",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Cannabis Place — Recreational cannabis",
+      "address": "1544 John F. Kennedy Blvd",
+      "city": "Jersey City",
+      "zip": "07305",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Memes Danckk World — Recreational cannabis",
+      "address": "1704 John F. Kennedy Blvd",
+      "city": "Jersey City",
+      "zip": "07305",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Garden Greenz — Recreational cannabis",
+      "address": "190 Newark Ave",
+      "city": "Jersey City",
+      "zip": "07302",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "RIPT — Medicinal cannabis",
+      "address": "220 Broadway",
+      "city": "Jersey City",
+      "zip": "07306",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "CREAM Cannabis Dispensary — Recreational cannabis",
+      "address": "284 1st St",
+      "city": "Jersey City",
+      "zip": "07302",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Benedict's Supply — Recreational cannabis",
+      "address": "3523 John F. Kennedy Blvd",
+      "city": "Jersey City",
+      "zip": "07307",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Other Side Dispensary — Recreational cannabis",
+      "address": "36 Congress St",
+      "city": "Jersey City",
+      "zip": "07307",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Candid Dispensary — Recreational cannabis",
+      "address": "3662 John F. Kennedy Blvd",
+      "city": "Jersey City",
+      "zip": "07307",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Leaf Joint — Recreational cannabis",
+      "address": "391 Central Ave",
+      "city": "Jersey City",
+      "zip": "07307",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "1634 Funk — Recreational cannabis",
+      "address": "394 Communipaw Ave",
+      "city": "Jersey City",
+      "zip": "07304",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Hazy Harvest Dispensary — Recreational cannabis",
+      "address": "398 Pacific Ave Unit 1",
+      "city": "Jersey City",
+      "zip": "07304",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Legacy to Lifted — Recreational cannabis",
+      "address": "490 West Side Ave",
+      "city": "Jersey City",
+      "zip": "07304",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Greenstop Dispensary — Recreational cannabis",
+      "address": "516 Tonnelle Ave",
+      "city": "Jersey City",
+      "zip": "07307",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Lady L Cannabis — Recreational cannabis",
+      "address": "547 West Side Ave",
+      "city": "Jersey City",
+      "zip": "07304",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Jersey Leaf — Recreational cannabis",
+      "address": "554 West Side Ave",
+      "city": "Jersey City",
+      "zip": "07304",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Jersey Dispensary — Recreational cannabis",
+      "address": "638 Communipaw Ave",
+      "city": "Jersey City",
+      "zip": "07304",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Clone Canabiss — Recreational cannabis",
+      "address": "638 Newark Ave",
+      "city": "Jersey City",
+      "zip": "07306",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "MMD NJ — Recreational cannabis",
+      "address": "655 Newark Ave",
+      "city": "Jersey City",
+      "zip": "07306",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Retreat - Jersey City Dispensary — Recreational cannabis",
+      "address": "656 Grand St",
+      "city": "Jersey City",
+      "zip": "07304",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Medicine Woman — Recreational cannabis",
+      "address": "660 Tonnelle Ave",
+      "city": "Jersey City",
+      "zip": "07307",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Hamm & Chaz Cannabis Dispensary — Recreational cannabis",
+      "address": "747 West Side Ave",
+      "city": "Jersey City",
+      "zip": "07306",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Xena NJ — Recreational cannabis",
+      "address": "759a Bergen Ave",
+      "city": "Jersey City",
+      "zip": "07305",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "NJ Leaf Keansburg — Recreational cannabis",
+      "address": "77 NJ-36",
+      "city": "Keansburg",
+      "zip": "07734",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Blaze Keyport — Recreational cannabis",
+      "address": "105 NJ-35",
+      "city": "Keyport",
+      "zip": "07735",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Premo — Recreational cannabis",
+      "address": "2 E Front St",
+      "city": "Keyport",
+      "zip": "07735",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Citi Roots — Recreational cannabis",
+      "address": "4585 NJ-27",
+      "city": "Kingston",
+      "zip": "08528",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Garden State Natural Green — Recreational cannabis",
+      "address": "4597 NJ-27",
+      "city": "Kingston",
+      "zip": "08528",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Greenlight Apothecary — Recreational cannabis",
+      "address": "15 Bowling Green Pkwy",
+      "city": "Lake Hopatcong",
+      "zip": "07849",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Gas & Grass Cannabis Recreational Dispensary — Recreational cannabis",
+      "address": "778 NJ-15 N",
+      "city": "Lake Hopatcong",
+      "zip": "07849",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "High Profile Lakehurst — Recreational cannabis",
+      "address": "145 NJ-70",
+      "city": "Lakehurst",
+      "zip": "08733",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Earth & Ivy Lakehurst — Recreational cannabis",
+      "address": "29 Union Ave",
+      "city": "Lakehurst",
+      "zip": "08733",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Collective Beleaf Dispensary — Recreational cannabis",
+      "address": "201 S Main St Bldg A",
+      "city": "Lambertville",
+      "zip": "08530",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Union Chill — Recreational cannabis",
+      "address": "204 N Union St",
+      "city": "Lambertville",
+      "zip": "08530",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Baked by the River — Recreational cannabis",
+      "address": "8 Church St",
+      "city": "Lambertville",
+      "zip": "08530",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Zen Leaf — Medicinal cannabis",
+      "address": "3256 Brunswick Pike",
+      "city": "Lawrence Township",
+      "zip": "08648",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Mister Jones — Recreational cannabis",
+      "address": "655 US-46",
+      "city": "Little Falls Township",
+      "zip": "07424",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Beyond Hello Little Ferry Dispensary — Recreational cannabis",
+      "address": "415 US-46",
+      "city": "Little Ferry",
+      "zip": "07643",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Apothecarium Dispensary — Medicinal cannabis",
+      "address": "200 NJ-17",
+      "city": "Lodi",
+      "zip": "07644",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Happy Farmer — Recreational cannabis",
+      "address": "106 Ark Rd",
+      "city": "Lumberton Township",
+      "zip": "08048",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Noire Dispensary — Recreational cannabis",
+      "address": "171 Maplewood Ave",
+      "city": "Maplewood",
+      "zip": "07040",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Apothecarium Dispensary — Medicinal cannabis",
+      "address": "1865 Springfield Ave",
+      "city": "Maplewood",
+      "zip": "07040",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Do-Canna Dispensary Maplewood — Recreational cannabis",
+      "address": "751 Irvington Ave",
+      "city": "Maplewood",
+      "zip": "07040",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Elevated by TheCannaBossLady — Recreational cannabis",
+      "address": "9 Highland Pl",
+      "city": "Maplewood",
+      "zip": "07040",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Enlighten Dispensary — Recreational cannabis",
+      "address": "781 Rte 70 W",
+      "city": "Marlton",
+      "zip": "08053",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Quality Roots — Recreational cannabis",
+      "address": "850 Rte 70 W",
+      "city": "Marlton",
+      "zip": "08053",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Vigor Dispensary — Recreational cannabis",
+      "address": "1082 NJ-34",
+      "city": "Matawan",
+      "zip": "07747",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Canna Bar — Recreational cannabis",
+      "address": "58 Main St",
+      "city": "Matawan",
+      "zip": "07747",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Cannabist — Medicinal cannabis",
+      "address": "4476 Black Horse Pike Suite 2",
+      "city": "Mays Landing",
+      "zip": "08330",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Unity Rd. Cannabis Shop — Recreational cannabis",
+      "address": "105 Essex St",
+      "city": "Maywood",
+      "zip": "07607",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Kine Buds Maywood — Recreational cannabis",
+      "address": "113 E Passaic St",
+      "city": "Maywood",
+      "zip": "07607",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Grass Cab — Recreational cannabis",
+      "address": "949 Spring Valley Rd",
+      "city": "Maywood",
+      "zip": "07607",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Gynsyng — Recreational cannabis",
+      "address": "14 S Center St",
+      "city": "Merchantville",
+      "zip": "08109",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "HoneyStash Dispensary — Recreational cannabis",
+      "address": "700 Middlesex Ave",
+      "city": "Metuchen",
+      "zip": "08840",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Uma Flowers — Recreational cannabis",
+      "address": "100 Ridgedale Ave",
+      "city": "Morristown",
+      "zip": "07960",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Brotherly Bud Dispensary — Recreational cannabis",
+      "address": "500 N Black Horse Pike",
+      "city": "Mt Ephraim",
+      "zip": "08059",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Mass Grown — Recreational cannabis",
+      "address": "34 Mill St",
+      "city": "Mt Holly",
+      "zip": "08060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Voltaire NJ — Recreational cannabis",
+      "address": "47 Mill St",
+      "city": "Mt Holly",
+      "zip": "08060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Fire and Oak — Recreational cannabis",
+      "address": "5 Washington St",
+      "city": "Mt Holly",
+      "zip": "08060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Phula — Recreational cannabis",
+      "address": "60-62 High St",
+      "city": "Mt Holly",
+      "zip": "08060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Zen Leaf Mount Holly — Recreational cannabis",
+      "address": "600 High St",
+      "city": "Mt Holly",
+      "zip": "08060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Nirvana — Recreational cannabis",
+      "address": "1134 NJ-73",
+      "city": "Mt Laurel Township",
+      "zip": "08054",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Daylite Cannabis — Recreational cannabis",
+      "address": "1136 NJ-73",
+      "city": "Mt Laurel Township",
+      "zip": "08054",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Sage Dispensary — Recreational cannabis",
+      "address": "1170 NJ-73",
+      "city": "Mt Laurel Township",
+      "zip": "08054",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "NAR Cannabis — Recreational cannabis",
+      "address": "4004 Church Rd",
+      "city": "Mt Laurel Township",
+      "zip": "08054",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Milligrams — Recreational cannabis",
+      "address": "813 E Gate Dr",
+      "city": "Mt Laurel Township",
+      "zip": "08054",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Shipwreck'd — Recreational cannabis",
+      "address": "300 W Sylvania Ave",
+      "city": "Neptune City",
+      "zip": "07753",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Bud 2 Bloom — Recreational cannabis",
+      "address": "123 Ledgewood Ave #1a",
+      "city": "Netcong",
+      "zip": "07857",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Earth & Ivy — Recreational cannabis",
+      "address": "355 George St",
+      "city": "New Brunswick",
+      "zip": "08901",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Puffin Store — Recreational cannabis",
+      "address": "382 George St",
+      "city": "New Brunswick",
+      "zip": "08901",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Jester's Joint — Recreational cannabis",
+      "address": "70 Easton Ave",
+      "city": "New Brunswick",
+      "zip": "08901",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Station Dispensary — Recreational cannabis",
+      "address": "201 Wright St",
+      "city": "Newark",
+      "zip": "07114",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "URB’N Dispensary — Medicinal cannabis",
+      "address": "378 South St",
+      "city": "Newark",
+      "zip": "07105",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Treeotics — Recreational cannabis",
+      "address": "467 Lyons Ave",
+      "city": "Newark",
+      "zip": "07112",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "CityLeaf Dispensary — Recreational cannabis",
+      "address": "519 Broadway",
+      "city": "Newark",
+      "zip": "07104",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Lilac Dispensary — Recreational cannabis",
+      "address": "79 Halsey St",
+      "city": "Newark",
+      "zip": "07102",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Soulflora — Recreational cannabis",
+      "address": "2713 NJ-23",
+      "city": "Newfoundland",
+      "zip": "07435",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Spot 23 LLC — Recreational cannabis",
+      "address": "2915 NJ-23",
+      "city": "Newfoundland",
+      "zip": "07435",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Bud City NJ — Recreational cannabis",
+      "address": "117 Water St",
+      "city": "Newton",
+      "zip": "07860",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Feels of Green — Recreational cannabis",
+      "address": "474 US-206",
+      "city": "Newton",
+      "zip": "07860",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Releaf Newton — Recreational cannabis",
+      "address": "78 Mill St",
+      "city": "Newton",
+      "zip": "07860",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Authorized Dealer Dispensary — Recreational cannabis",
+      "address": "2600 Tonnelle Ave",
+      "city": "North Bergen",
+      "zip": "07047",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "HudHaus — Recreational cannabis",
+      "address": "9001 River Rd",
+      "city": "North Bergen",
+      "zip": "07047",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "NJ Leaf North Brunswick — Medicinal cannabis",
+      "address": "1345 US-1",
+      "city": "North Brunswick Township",
+      "zip": "08902",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Liberty Cannabis Dispensary North Brunswick — Recreational cannabis",
+      "address": "602 Grand Ave",
+      "city": "North Brunswick Township",
+      "zip": "08902",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Sea & Leaf — Recreational cannabis",
+      "address": "3860 Bayshore Rd",
+      "city": "North Cape May",
+      "zip": "08204",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Cloud Nine Dispensary — Recreational cannabis",
+      "address": "513-27 US-22",
+      "city": "North Plainfield",
+      "zip": "07060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Good Karma Dispensary — Recreational cannabis",
+      "address": "579 US-22",
+      "city": "North Plainfield",
+      "zip": "07060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "J & J Cannabis Dispensary — Recreational cannabis",
+      "address": "3055 NJ-23 Unit A",
+      "city": "Oak Ridge",
+      "zip": "07438",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Mountain View Farmacy — Recreational cannabis",
+      "address": "74 Oak Ridge Rd",
+      "city": "Oak Ridge",
+      "zip": "07438",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Ginger Hale — Recreational cannabis",
+      "address": "814 White Horse Pike",
+      "city": "Oaklyn",
+      "zip": "08107",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Next Chapter Market — Recreational cannabis",
+      "address": "1808 Brielle Ave",
+      "city": "Ocean Township",
+      "zip": "07712",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "RISE — Medicinal cannabis",
+      "address": "145 Rte 4",
+      "city": "Paramus",
+      "zip": "07652",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "RISE — Medicinal cannabis",
+      "address": "196 3rd Ave 3 c",
+      "city": "Paterson",
+      "zip": "07514",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Blaze Green — Recreational cannabis",
+      "address": "27 E 33rd St",
+      "city": "Paterson",
+      "zip": "07514",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Brute's Roots-Paulsboro — Medicinal cannabis",
+      "address": "2001 S Delaware St",
+      "city": "Paulsboro",
+      "zip": "08066",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Aurum Botanics — Recreational cannabis",
+      "address": "6 Fort Dix Rd",
+      "city": "Pemberton",
+      "zip": "08068",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Pure Blossom — Recreational cannabis",
+      "address": "2554 Pennington Rd",
+      "city": "Pennington",
+      "zip": "08534",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Jersey Meds — Recreational cannabis",
+      "address": "7 NJ-31",
+      "city": "Pennington",
+      "zip": "08534",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Uncle Beez Greeneryz — Recreational cannabis",
+      "address": "41 S Virginia Ave",
+      "city": "Penns Grove",
+      "zip": "08069",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "MPX NJ — Medicinal cannabis",
+      "address": "5035 Central Hwy",
+      "city": "Pennsauken Township",
+      "zip": "08109",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Broad Street Buds — Recreational cannabis",
+      "address": "51 Broad St #2",
+      "city": "Phillipsburg",
+      "zip": "08865",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Apothecarium Dispensary — Medicinal cannabis",
+      "address": "55 S Main St",
+      "city": "Phillipsburg",
+      "zip": "08865",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "CannaVerde Dispensary — Recreational cannabis",
+      "address": "102a E Front St",
+      "city": "Plainfield",
+      "zip": "07060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Queen City Remedies — Recreational cannabis",
+      "address": "1353 South Ave",
+      "city": "Plainfield",
+      "zip": "07062",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Plant Base — Recreational cannabis",
+      "address": "148 E 2nd St",
+      "city": "Plainfield",
+      "zip": "07060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Island Vibez — Recreational cannabis",
+      "address": "18 Roosevelt Ave",
+      "city": "Plainfield",
+      "zip": "07060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Kota Canna — Recreational cannabis",
+      "address": "206 Watchung Ave",
+      "city": "Plainfield",
+      "zip": "07060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "MindLift Dispensary — Recreational cannabis",
+      "address": "517 Park Ave",
+      "city": "Plainfield",
+      "zip": "07060",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Green Wellness Haven — Recreational cannabis",
+      "address": "1110 N New Rd",
+      "city": "Pleasantville",
+      "zip": "08232",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Got Your Six Dispensary of New Jersey — Recreational cannabis",
+      "address": "4437 NJ-27",
+      "city": "Princeton",
+      "zip": "08540",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Plantabis — Recreational cannabis",
+      "address": "2077 US-1",
+      "city": "Rahway",
+      "zip": "07065",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Valley Wellness — Medicinal cannabis",
+      "address": "407 US-202",
+      "city": "Raritan",
+      "zip": "08869",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Frosted Nug at Red Bank — Recreational cannabis",
+      "address": "22 Bridge Ave",
+      "city": "Red Bank",
+      "zip": "07701",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Monteverde NJ — Medicinal cannabis",
+      "address": "45 Bridge Ave",
+      "city": "Red Bank",
+      "zip": "07701",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Canopy Crossroad — Recreational cannabis",
+      "address": "9 West St",
+      "city": "Red Bank",
+      "zip": "07701",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Sweetspot River Edge — Recreational cannabis",
+      "address": "75 Rte 4",
+      "city": "River Edge",
+      "zip": "07661",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Township Green — Recreational cannabis",
+      "address": "15-17 E Scott St",
+      "city": "Riverside",
+      "zip": "08075",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Ascend — Medicinal cannabis",
+      "address": "174 NJ-17",
+      "city": "Rochelle Park",
+      "zip": "07662",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Kind Kush — Recreational cannabis",
+      "address": "279 US-46",
+      "city": "Rockaway",
+      "zip": "07866",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Holistic Re-Leaf — Recreational cannabis",
+      "address": "321 Mt Hope Ave",
+      "city": "Rockaway",
+      "zip": "07866",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "G2 Dispensary — Recreational cannabis",
+      "address": "350 US-46",
+      "city": "Rockaway",
+      "zip": "07866",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Cannabis City Dispensary 137 — Recreational cannabis",
+      "address": "471 W 1st Ave",
+      "city": "Roselle",
+      "zip": "07203",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Roll Models — Recreational cannabis",
+      "address": "731 E St Georges Ave",
+      "city": "Roselle",
+      "zip": "07203",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Breakwater — Medicinal cannabis",
+      "address": "154 Westfield Ave W",
+      "city": "Roselle Park",
+      "zip": "07204",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Joy Leaf — Recreational cannabis",
+      "address": "711 E 1st Ave",
+      "city": "Roselle Park",
+      "zip": "07204",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Cottonmouth Dispensary — Recreational cannabis",
+      "address": "10 E Clements Bridge Rd",
+      "city": "Runnemede",
+      "zip": "08078",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Phasal — Recreational cannabis",
+      "address": "1100 N Black Horse Pike",
+      "city": "Runnemede",
+      "zip": "08078",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Nirvana Dispensary Saddle Brook — Recreational cannabis",
+      "address": "225 US-46",
+      "city": "Saddle Brook",
+      "zip": "07663",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Best Budz NJ Dispensary — Recreational cannabis",
+      "address": "249 US-46",
+      "city": "Saddle Brook",
+      "zip": "07663",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "New Frontier Solutions — Recreational cannabis",
+      "address": "473 E Broadway",
+      "city": "Salem",
+      "zip": "08079",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Lemon 22 — Recreational cannabis",
+      "address": "2006 US-22",
+      "city": "Scotch Plains",
+      "zip": "07076",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "A21 Wellness — Recreational cannabis",
+      "address": "2507 US-22",
+      "city": "Scotch Plains",
+      "zip": "07076",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Sanctuary Cannabis — Medicinal cannabis",
+      "address": "2581 US-22",
+      "city": "Scotch Plains",
+      "zip": "07076",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "B Caf Dispensary — Recreational cannabis",
+      "address": "2600 US-22",
+      "city": "Scotch Plains",
+      "zip": "07076",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Illicit Gardens Dispensary Secaucus — Medicinal cannabis",
+      "address": "30 Wood Ave",
+      "city": "Secaucus",
+      "zip": "07094",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "MPX NJ — Medicinal cannabis",
+      "address": "581 Berlin - Cross Keys Rd",
+      "city": "Sicklerville",
+      "zip": "08081",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Happy Leaf — Recreational cannabis",
+      "address": "200 N White Horse Pike",
+      "city": "Somerdale",
+      "zip": "08083",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "High Profile of Somerdale Dispensary — Recreational cannabis",
+      "address": "4 N White Horse Pike",
+      "city": "Somerdale",
+      "zip": "08083",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "BLOC — Medicinal cannabis",
+      "address": "1075 Easton Ave",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "SilverLeaf Wellness — Medicinal cannabis",
+      "address": "1743 NJ-27",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Central Jersey Dispensary — Recreational cannabis",
+      "address": "2 John F Kennedy Blvd",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Unity Rd. Cannabis Shop — Recreational cannabis",
+      "address": "441 Elizabeth Ave",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Bridge City Collective Dispensary — Recreational cannabis",
+      "address": "665 Hamilton St",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Timber 5 — Recreational cannabis",
+      "address": "695 Hamilton St",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Somerset Green — Recreational cannabis",
+      "address": "729 Somerset St",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Herb's Premium Dispensary — Recreational cannabis",
+      "address": "757 Franklin Blvd",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Dazed Cannabis - Somerset — Recreational cannabis",
+      "address": "785 Somerset St",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Green Knight Cannabis — Recreational cannabis",
+      "address": "831 Hamilton St",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Leaf Haus — Recreational cannabis",
+      "address": "900 Easton Ave",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Dispensary of Somerset — Recreational cannabis",
+      "address": "920 Hamilton St",
+      "city": "Somerset",
+      "zip": "08873",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "RushBudz Dispensary — Recreational cannabis",
+      "address": "77 Main St",
+      "city": "South Bound Brook",
+      "zip": "08880",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "New Era Dispensary — Recreational cannabis",
+      "address": "80-88 Main St",
+      "city": "South Bound Brook",
+      "zip": "08880",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "CannaBoy Treehouse — Recreational cannabis",
+      "address": "57 W South Orange Ave",
+      "city": "South Orange Village",
+      "zip": "07079",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "High End Dispensary — Recreational cannabis",
+      "address": "109 Water St",
+      "city": "South River",
+      "zip": "08882",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Story Dispensary of Springfield — Recreational cannabis",
+      "address": "130 US-22",
+      "city": "Springfield",
+      "zip": "07081",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "High End Gardens — Recreational cannabis",
+      "address": "25 Brookside Ave",
+      "city": "Sussex",
+      "zip": "07461",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Sussex Pharms — Recreational cannabis",
+      "address": "54 Main St",
+      "city": "Sussex",
+      "zip": "07461",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Cannabis Clubhouse — Recreational cannabis",
+      "address": "70-72 E Main St",
+      "city": "Sussex",
+      "zip": "07461",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Vigor Dispensary - Tinton Falls — Recreational cannabis",
+      "address": "3176 Shafto Rd Building A, Suite 7",
+      "city": "Tinton Falls",
+      "zip": "07753",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Altitude Cannabis — Recreational cannabis",
+      "address": "225 Atlantic City Blvd",
+      "city": "Toms River",
+      "zip": "08757",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Social Leaf — Recreational cannabis",
+      "address": "334 Atlantic City Blvd",
+      "city": "Toms River",
+      "zip": "08757",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Canna Remedies — Recreational cannabis",
+      "address": "2175 Spruce St",
+      "city": "Trenton",
+      "zip": "08638",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Toke Lane - Trenton — Medicinal cannabis",
+      "address": "226 S Broad St",
+      "city": "Trenton",
+      "zip": "08608",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Moja Life — Recreational cannabis",
+      "address": "28 S Warren St",
+      "city": "Trenton",
+      "zip": "08608",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Theory Wellness — Medicinal cannabis",
+      "address": "461 New York Ave",
+      "city": "Trenton",
+      "zip": "08638",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Dispensary of Union — Recreational cannabis",
+      "address": "1603 US-22",
+      "city": "Union",
+      "zip": "07083",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Botera Union — Recreational cannabis",
+      "address": "2290 US-22",
+      "city": "Union",
+      "zip": "07083",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Ayr Wellness — Medicinal cannabis",
+      "address": "2536 US-22",
+      "city": "Union",
+      "zip": "07083",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Mountain Dispensary — Recreational cannabis",
+      "address": "46 NJ-94",
+      "city": "Vernon Township",
+      "zip": "07462",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Cannabist — Medicinal cannabis",
+      "address": "1062 N Delsea Dr",
+      "city": "Vineland",
+      "zip": "08360",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Tree House Co-Op Dispensary — Recreational cannabis",
+      "address": "326 NJ-73",
+      "city": "Voorhees Township",
+      "zip": "08043",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Eastern Green — Medicinal cannabis",
+      "address": "78 NJ-73",
+      "city": "Voorhees Township",
+      "zip": "08043",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Sweet Spot — Medicinal cannabis",
+      "address": "903 White Horse Rd",
+      "city": "Voorhees Township",
+      "zip": "08043",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "BLOC — Medicinal cannabis",
+      "address": "501 US-9",
+      "city": "Waretown",
+      "zip": "08758",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Suburban Greens — Recreational cannabis",
+      "address": "100 Boulevard Blvd",
+      "city": "Washington",
+      "zip": "07882",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Dank Poet Dispensary — Recreational cannabis",
+      "address": "245 E Washington Ave",
+      "city": "Washington",
+      "zip": "07882",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Green Initiative — Recreational cannabis",
+      "address": "1062 Mantua Pike",
+      "city": "Wenonah",
+      "zip": "08090",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Jersey Roots — Recreational cannabis",
+      "address": "1433 Union Valley Rd",
+      "city": "West Milford",
+      "zip": "07480",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Doobiez — Recreational cannabis",
+      "address": "1612 Union Valley Rd",
+      "city": "West Milford",
+      "zip": "07480",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Elevated Herb — Recreational cannabis",
+      "address": "1846 NJ-23",
+      "city": "West Milford",
+      "zip": "07480",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "24 Dispensary — Recreational cannabis",
+      "address": "24 Marshall Hill Rd",
+      "city": "West Milford",
+      "zip": "07480",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Nile of NJ — Recreational cannabis",
+      "address": "5409 Bergenline Ave",
+      "city": "West New York",
+      "zip": "07093",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Library of New Jersey — Recreational cannabis",
+      "address": "1-3 Washington St",
+      "city": "West Orange",
+      "zip": "07052",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "West Orange Wellness — Recreational cannabis",
+      "address": "26 S Valley Rd",
+      "city": "West Orange",
+      "zip": "07052",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Pure Natural Vibes — Recreational cannabis",
+      "address": "470 Prospect Ave",
+      "city": "West Orange",
+      "zip": "07052",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Dogwood Green — Recreational cannabis",
+      "address": "5 Central Ave",
+      "city": "West Orange",
+      "zip": "07052",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Ascend — Medicinal cannabis",
+      "address": "325 NJ-15",
+      "city": "Wharton",
+      "zip": "07885",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Releaf Cannabis — Recreational cannabis",
+      "address": "1024 S Black Horse Pike",
+      "city": "Williamstown",
+      "zip": "08094",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "The Botanist — Medicinal cannabis",
+      "address": "2090 N Black Horse Pike",
+      "city": "Williamstown",
+      "zip": "08094",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Carry-On Cannabis — Recreational cannabis",
+      "address": "2379 S Black Horse Pike",
+      "city": "Williamstown",
+      "zip": "08094",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Authorized Dealer Dispensary IV — Recreational cannabis",
+      "address": "4306 US-130",
+      "city": "Willingboro",
+      "zip": "08046",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Roots Dispensary — Medicinal cannabis",
+      "address": "4402 US-130",
+      "city": "Willingboro",
+      "zip": "08046",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Ayr Wellness — Medicinal cannabis",
+      "address": "950 US-1",
+      "city": "Woodbridge",
+      "zip": "07095",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "BestBuds — Recreational cannabis",
+      "address": "135 S Broad St",
+      "city": "Woodbury",
+      "zip": "08096",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Nova Farms — Recreational cannabis",
+      "address": "642 Mantua Pike",
+      "city": "Woodbury",
+      "zip": "08096",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Woodbury Wellness — Recreational cannabis",
+      "address": "818 N Broad St",
+      "city": "Woodbury",
+      "zip": "08096",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "BluLight Cannabis — Recreational cannabis",
+      "address": "890 Mantua Pike",
+      "city": "Woodbury Heights",
+      "zip": "08097",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    },
+    {
+      "name": "Star Leaf Dispensary — Recreational cannabis",
+      "address": "401 E Main St",
+      "city": "Wrightstown",
+      "zip": "08562",
+      "source": "https://www.nj.gov/cannabis/dispensaries/find/"
+    }
+  ]
+}

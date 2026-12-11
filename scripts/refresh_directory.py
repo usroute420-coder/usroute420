@@ -1,4 +1,4 @@
-"""Refresh the dated storefront snapshots used by the four-state patient directory."""
+"""Refresh the dated storefront snapshots used by the patient directory."""
 import csv
 import io
 import json
@@ -14,6 +14,8 @@ from bs4 import BeautifulSoup
 
 DATA = Path(__file__).resolve().parents[1] / "src/data/directory"
 SOURCES = {
+    "OH": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json",
+    "NJ": "https://data.nj.gov/resource/p3ry-ipie.csv?$limit=50000",
     "PA": "https://www.pa.gov/agencies/health/programs/medical-marijuana/dispensaries",
     "MI": "https://jarscannabis.com/mi",
     "CO": "https://livwell.com/locations",
@@ -96,12 +98,50 @@ def operator_rows(page, state):
                                zip=addr["postalCode"], source=store["url"])
 
 
+def state_directory(state, raw):
+    if state == "OH":
+        data = json.loads(raw)
+        if data.get("exceededTransferLimit"):
+            raise ValueError("Incomplete Ohio source response")
+        for feature in data["features"]:
+            r = feature["attributes"]
+            if r["user_lic_1"] == "Active":
+                yield dict(name=r["user_dispe"] or r["user_busin"], address=r["user_stree"],
+                           city=r["user_city"], zip=str(r["user_zip"]), source=SOURCES[state].split("/query?")[0])
+        return
+
+    stores = {}
+    for r in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))):
+        address = r["address"].split(" (")[0].strip()
+        match = re.fullmatch(r"(.+),\s*([^,]+),\s*NJ\s+(\d{5})(?:-\d{4})?(?:, USA)?", address)
+        if not match:
+            print(f"Skipping incomplete NJ address: {r['name']} — {address}", file=sys.stderr)
+            continue
+        street, city, zipcode = match.groups()
+        key = (street.strip().casefold(), zipcode)
+        if key not in stores:
+            stores[key] = dict(name=r["name"], address=street.strip(), city=city.strip(), zip=zipcode,
+                               source="https://www.nj.gov/cannabis/dispensaries/find/")
+        store = stores[key]
+        types = store.setdefault("types", [])
+        if r["type"] not in types:
+            types.append(r["type"])
+    for store in stores.values():
+        store["name"] += " — " + " / ".join(store.pop("types"))
+        yield store
+
+
 def refresh(state):
-    page = BeautifulSoup(fetch(SOURCES[state]), "html.parser")
-    if state == "PA":
-        stamp, rows = pennsylvania(page)
+    raw = fetch(SOURCES[state])
+    stamp = date.today().isoformat()
+    if state in {"OH", "NJ"}:
+        rows = list(state_directory(state, raw))
     else:
-        stamp, rows = date.today().isoformat(), list(operator_rows(page, state))
+        page = BeautifulSoup(raw, "html.parser")
+        if state == "PA":
+            stamp, rows = pennsylvania(page)
+        else:
+            rows = list(operator_rows(page, state))
     path = DATA / f"{state}.json"
     previous = json.loads(path.read_text()) if path.exists() else {"rows": [], "asOf": ""}
     for row in rows:
@@ -136,6 +176,8 @@ def export_csv():
                     evidence = "Operator prescription pickup directory snapshot"
                 if state in {"NM", "OK", "OR", "WA"}:
                     evidence = "CTU retailer directory; operation unconfirmed"
+                if state in {"OH", "NJ"}:
+                    evidence = "State dispensary directory"
                 writer.writerows(dict(row, state=state, evidence=evidence, asOf=data["asOf"]) for row in data["rows"])
                 imported = {(row["zip"], row["address"].strip().lower()) for row in data["rows"]}
                 for row in reviewed:

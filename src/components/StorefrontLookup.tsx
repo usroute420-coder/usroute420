@@ -17,9 +17,14 @@ import ok from '../data/directory/OK.json';
 import or from '../data/directory/OR.json';
 import wa from '../data/directory/WA.json';
 
-const licenseDirectories = new Set(['NM', 'OK', 'OR', 'WA']);
+import oh from '../data/directory/OH.json';
+import nj from '../data/directory/NJ.json';
+
+const licenseDirectories = new Set(['NM', 'OK', 'OR', 'WA', 'OH', 'NJ']);
 
 const directories = {
+  OH: { data: oh, coverage: 'Active dispensary addresses in the Ohio state licensing map', registry: 'https://com.ohio.gov/divisions-and-programs/cannabis-control/about-dcc/licenses/dispensaries/dispensary-licenses' },
+  NJ: { data: nj, coverage: 'New Jersey state directory of medicinal and recreational dispensaries', registry: 'https://www.nj.gov/cannabis/dispensaries/find/' },
   NM: { data: nm, coverage: 'New Mexico cannabis retailer addresses from the CTU directory. Operating status and current stock unconfirmed', registry: 'https://cannabistraininguniversity.com/directory/new-mexico/dispensaries/' },
   OK: { data: ok, coverage: 'Oklahoma medical dispensary addresses from the CTU directory. Operating status and current stock unconfirmed', registry: 'https://cannabistraininguniversity.com/directory/oklahoma/dispensaries/' },
   OR: { data: or, coverage: 'Oregon recreational retailer addresses from the CTU directory. Operating status and current stock unconfirmed', registry: 'https://cannabistraininguniversity.com/directory/oregon/dispensaries/' },

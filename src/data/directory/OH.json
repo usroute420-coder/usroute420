@@ -1,0 +1,1636 @@
+{
+  "asOf": "2026-12-11",
+  "rows": [
+    {
+      "name": "Cresco Labs Ohio",
+      "address": "1025 US Rt. 52",
+      "city": "Aberdeen",
+      "zip": "45101",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "PWC D1, LLC",
+      "address": "10 Canton Rd",
+      "city": "Akron",
+      "zip": "44312",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Culture Retail Partners of Ohio, Inc.",
+      "address": "1568 E Archwood Ave",
+      "city": "Akron",
+      "zip": "44306",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenleaf Apothecaries, LLC",
+      "address": "46 S Summit St",
+      "city": "Akron",
+      "zip": "44308",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Bloom Medicinals",
+      "address": "737 E North St",
+      "city": "Akron",
+      "zip": "44305",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Farmaceutical RX",
+      "address": "926 E. Waterloo Road",
+      "city": "Akron",
+      "zip": "44306",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "LMTT, LLC",
+      "address": "2160 West State St.",
+      "city": "Alliance",
+      "zip": "44601",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Shangri-La Monroe West LLC",
+      "address": "1143 Ohio Pike",
+      "city": "Amelia",
+      "zip": "45102",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Mother Grows Best",
+      "address": "503 West River Street",
+      "city": "Antwerp",
+      "zip": "45813",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Terradiol",
+      "address": "2202 Metcalf Dr.",
+      "city": "Ashtabula",
+      "zip": "44004",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Italian Herbs",
+      "address": "2712 W Prospect Rd",
+      "city": "Ashtabula",
+      "zip": "44004",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Herbal Wellness Center Athens",
+      "address": "544 Richland Ave",
+      "city": "Athens",
+      "zip": "45701",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Mavuno of Athens",
+      "address": "711 W Union St",
+      "city": "Athens",
+      "zip": "45701",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Bloom Medicinals",
+      "address": "9 1/2 West Stimson Ave",
+      "city": "Athens",
+      "zip": "45701",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "OPC Cultivation, LLC",
+      "address": "932 E State St.",
+      "city": "Athens",
+      "zip": "45701",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Parkland Ventures, LLC",
+      "address": "5511 Silica Rd.",
+      "city": "Austintown",
+      "zip": "44515",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Harvest of Ohio, LLC",
+      "address": "4370 Tonawanda Trl",
+      "city": "Beavercreek",
+      "zip": "45430",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Amplify",
+      "address": "22803 Rockside Rd",
+      "city": "Bedford",
+      "zip": "44146",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Landing Dispensary",
+      "address": "1085 W. Bagley Rd.",
+      "city": "Berea",
+      "zip": "44017",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Nectar Medical Cannabis",
+      "address": "1011 S Main St",
+      "city": "Bowling Green",
+      "zip": "43402",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Zen Leaf Bowling Green",
+      "address": "1155 N Main St",
+      "city": "Bowling Green",
+      "zip": "43402",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Cresco Labs Ohio",
+      "address": "435 Main St.",
+      "city": "Bridgeport",
+      "zip": "43912",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Backroad Wellness",
+      "address": "5748 Glenn Hwy",
+      "city": "Cambridge",
+      "zip": "43725",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Zen Leaf Canton",
+      "address": "3224 Cleveland Ave NW",
+      "city": "Canton",
+      "zip": "44709",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenleaf Apothecaries, LLC",
+      "address": "3840 Greentree Ave SW",
+      "city": "Canton",
+      "zip": "44706",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Klutch Cannabis",
+      "address": "401 Cherry Ave NE",
+      "city": "Canton",
+      "zip": "44702",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ohio Cannabis Company",
+      "address": "4016 Greentree Ave SW",
+      "city": "Canton",
+      "zip": "44706",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ohio Provisions",
+      "address": "3560 Dolson Ct Ste B",
+      "city": "Carroll",
+      "zip": "43112",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Sunnyside",
+      "address": "1641 N Bridge St",
+      "city": "Chillicothe",
+      "zip": "45601",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Garden by KCG",
+      "address": "10793 Montgomery Rd.",
+      "city": "Cincinnati",
+      "zip": "45242",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Locals Dispensary",
+      "address": "1187 West 8th St.",
+      "city": "Cincinnati",
+      "zip": "45203",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Beyond Hello",
+      "address": "12140 Springfield Pike",
+      "city": "Cincinnati",
+      "zip": "45246",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Story Forest Park",
+      "address": "1233 Omniplex Dr.",
+      "city": "Cincinnati",
+      "zip": "45204",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Zips Dispensaries",
+      "address": "1801 Central Pkwy.",
+      "city": "Cincinnati",
+      "zip": "45214",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Nectar Medical Cannabis Dispensary",
+      "address": "2633 Short Vine",
+      "city": "Cincinnati",
+      "zip": "45202",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Garden by KCG",
+      "address": "2927 Colerain Ave.",
+      "city": "Cincinnati",
+      "zip": "45225",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Nectar Medical Cannabis",
+      "address": "3405 Werk Rd",
+      "city": "Cincinnati",
+      "zip": "45211",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Trulieve Cannabis Dispensary (Cincinnati)",
+      "address": "3528 Columbia Parkway Cincinnati",
+      "city": "Cincinnati",
+      "zip": "45266",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Therapy Cannabis",
+      "address": "3934 Spring Grove Ave.",
+      "city": "Cincinnati",
+      "zip": "45223",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Story of Cincinnati",
+      "address": "3950 Edwards Rd",
+      "city": "Cincinnati",
+      "zip": "45209",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Green Releaf",
+      "address": "4025 Red Bank Rd.",
+      "city": "Cincinnati",
+      "zip": "45227",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Aron OH LLC",
+      "address": "4029 Smith Rd",
+      "city": "Cincinnati",
+      "zip": "45209",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Forest Cincinnati",
+      "address": "4412 Mount Carmel Tobasco Rd",
+      "city": "Cincinnati",
+      "zip": "45244",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Shangri-La Dispensary",
+      "address": "4503 W. 8th St.",
+      "city": "Cincinnati",
+      "zip": "45238",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Sunnyside",
+      "address": "5149 Kennedy Ave",
+      "city": "Cincinnati",
+      "zip": "45213",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Dutchess Cannabis Cincinnati",
+      "address": "5431 Ridge Ave",
+      "city": "Cincinnati",
+      "zip": "45213",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Zips Dispensary",
+      "address": "6415 Glenway Ave.",
+      "city": "Cincinnati",
+      "zip": "45248",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Beyond Hello",
+      "address": "693 Old State Route 74",
+      "city": "Cincinnati",
+      "zip": "45245",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Nectar Medical Cannabis",
+      "address": "7713 Five Mile Road",
+      "city": "Cincinnati",
+      "zip": "45230",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Eypicure",
+      "address": "830 Reedy St",
+      "city": "Cincinnati",
+      "zip": "45202",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Consume Cannabis Co.",
+      "address": "8320 Beechmont Ave.",
+      "city": "Cincinnati",
+      "zip": "45255",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Zen Leaf Cincinnati",
+      "address": "8420 Vine St",
+      "city": "Cincinnati",
+      "zip": "45216",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "King City Gardens",
+      "address": "9880-A Colerain Ave",
+      "city": "Cincinnati",
+      "zip": "45251",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "GTI Ohio, LLC",
+      "address": "1222 Prospect Ave E",
+      "city": "Cleveland",
+      "zip": "44115",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Therapy Medical Cannabis",
+      "address": "13429 Lakewood Heights Blvd",
+      "city": "Cleveland",
+      "zip": "44107",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Landing Dispensary",
+      "address": "1978 W 3rd St",
+      "city": "Cleveland",
+      "zip": "44113",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Klutch Prospect, LLC",
+      "address": "300 Prospect Ave. E.",
+      "city": "Cleveland",
+      "zip": "44115",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "CH2B Ohio, LLC",
+      "address": "3270 Steelyard Dr.",
+      "city": "Cleveland",
+      "zip": "44109",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenleaf Apothecaries, LLC",
+      "address": "3865 Lakeside Ave E",
+      "city": "Cleveland",
+      "zip": "44114",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Shangri-La Dispensary",
+      "address": "4618 Saint Clair Ave",
+      "city": "Cleveland",
+      "zip": "44103",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "GTI Ohio, LLC",
+      "address": "5100 Pearl Rd.",
+      "city": "Cleveland",
+      "zip": "44129",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Mavuno of Athens",
+      "address": "5808 Detroit Ave.",
+      "city": "Cleveland",
+      "zip": "44102",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Story Cleveland",
+      "address": "6400 Brookpark Rd.",
+      "city": "Cleveland",
+      "zip": "44129",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Amplify",
+      "address": "1782 Coventry Rd",
+      "city": "Cleveland Heights",
+      "zip": "44118",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenstock",
+      "address": "2203 Lee Rd.",
+      "city": "Cleveland Heights",
+      "zip": "44118",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Uplift",
+      "address": "6175 Hamilton Cleves Rd.",
+      "city": "Cleves",
+      "zip": "45002",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenleaf Apothecaries, LLC",
+      "address": "115 Vine St",
+      "city": "Columbus",
+      "zip": "43215",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenlight Dispensary",
+      "address": "1243 N Cassady Ave",
+      "city": "Columbus",
+      "zip": "43219",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "OHG10B, LLC",
+      "address": "1264 E. Dublin Granville Rd.",
+      "city": "Columbus",
+      "zip": "43229",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Klutch Holly, LLC",
+      "address": "1305 Holly Ave.",
+      "city": "Columbus",
+      "zip": "43212",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Bloom Medicinals",
+      "address": "1361 Georgesville Rd",
+      "city": "Columbus",
+      "zip": "43228",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Bloom Medicinals",
+      "address": "1546 Lockbourne Rd",
+      "city": "Columbus",
+      "zip": "43207",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Mother Earth's Fine Cannabis",
+      "address": "1652 Neil Ave.",
+      "city": "Columbus",
+      "zip": "43201",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Terrasana",
+      "address": "1971 Livingston Ave.",
+      "city": "Columbus",
+      "zip": "43209",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Certified Columbus LLC",
+      "address": "2375 Silver Drive",
+      "city": "Columbus",
+      "zip": "43211",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Herbal Wellness Center Columbus",
+      "address": "2950 E Main St",
+      "city": "Columbus",
+      "zip": "43209",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Harvest of Ohio, LLC",
+      "address": "2950 N High St",
+      "city": "Columbus",
+      "zip": "43202",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Main Street Medical Cannabis",
+      "address": "3111 E Main St",
+      "city": "Columbus",
+      "zip": "43209",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Nar Cannabis",
+      "address": "350 E Long St",
+      "city": "Columbus",
+      "zip": "43215",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Theory Wellness",
+      "address": "3905 Sullivant Ave.",
+      "city": "Columbus",
+      "zip": "43228",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Zips Dispensaries",
+      "address": "4066 Morse Rd",
+      "city": "Columbus",
+      "zip": "43230",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ohio Cannabis Company",
+      "address": "4310 W. Broad",
+      "city": "Columbus",
+      "zip": "43228",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Amplify",
+      "address": "5304 N Hamilton Rd",
+      "city": "Columbus",
+      "zip": "43230",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Klutch Cannabis",
+      "address": "5433 Bethel Sawmill Center",
+      "city": "Columbus",
+      "zip": "43235",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Woodward Fine Cannabis",
+      "address": "5440 Fisher Rd.",
+      "city": "Columbus",
+      "zip": "43228",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Harvest of Ohio, LLC",
+      "address": "601 S. High St.",
+      "city": "Columbus",
+      "zip": "43215",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Terrasana",
+      "address": "656 Grandview Ave",
+      "city": "Columbus",
+      "zip": "43215",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Landing Dispensary",
+      "address": "724 W Gay St",
+      "city": "Columbus",
+      "zip": "43222",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Elevated Growth",
+      "address": "7520 High Cross Blvd",
+      "city": "Columbus",
+      "zip": "43235",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Trulieve Medical Marijuana Dispensary",
+      "address": "8295 Sancus Blvd",
+      "city": "Columbus",
+      "zip": "43081",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Locals Dispensary",
+      "address": "914 Cleveland Ave",
+      "city": "Columbus",
+      "zip": "43201",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Story of Coshocton",
+      "address": "115 N 2nd St",
+      "city": "Coshocton",
+      "zip": "43812",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ohio Provisions",
+      "address": "23024 County Road 621 Ste 1",
+      "city": "Coshocton",
+      "zip": "43812",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Curaleaf",
+      "address": "1220 Buchholzer Blvd Ste C and Ste D",
+      "city": "Cuyahoga Falls",
+      "zip": "44221",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "FRX Health",
+      "address": "1682 State Rd",
+      "city": "Cuyahoga Falls",
+      "zip": "44223",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "FRX Elyria Craft Cannabis Medical Dispensary",
+      "address": "1401 N. Keowee St.",
+      "city": "Dayton",
+      "zip": "45404",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Pure Ohio Wellness",
+      "address": "1875 Needmore Rd",
+      "city": "Dayton",
+      "zip": "45414",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Guaranteed Dispensary",
+      "address": "1910 Wayne Ave",
+      "city": "Dayton",
+      "zip": "45410",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Off The Charts",
+      "address": "3145 Salem Ave",
+      "city": "Dayton",
+      "zip": "45406",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Cannascend Alternative, LLC",
+      "address": "333 Wayne Ave",
+      "city": "Dayton",
+      "zip": "45410",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Green Releaf",
+      "address": "3620 Germantown St",
+      "city": "Dayton",
+      "zip": "45417",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Farmaceutical RX",
+      "address": "4389 W. Third Street",
+      "city": "Dayton",
+      "zip": "45417",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Certified Dispensary",
+      "address": "951 Patterson Rd.",
+      "city": "Dayton",
+      "zip": "45419",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Woodward",
+      "address": "222 E. William St.",
+      "city": "Delaware",
+      "zip": "43015",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Nar Cannabis",
+      "address": "60 Coughlin Lane Delaware",
+      "city": "Delaware",
+      "zip": "43015",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Healing Through Cannabis LLC",
+      "address": "8020 Orange Center Dr.",
+      "city": "Delaware",
+      "zip": "43035",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Shangri-La Dispensary",
+      "address": "215 W 5th St",
+      "city": "Delphos",
+      "zip": "45833",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ohio Cannabis Company",
+      "address": "2780 Tuller Pkwy.",
+      "city": "Dublin",
+      "zip": "43017",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Story Dublin",
+      "address": "6075 Emerald Parkway",
+      "city": "Dublin",
+      "zip": "43016",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "FRX Health",
+      "address": "1865 Dresden Ave",
+      "city": "East Liverpool",
+      "zip": "43920",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Amplify Eastlake, LLC",
+      "address": "34480 Vine St.",
+      "city": "Eastlake",
+      "zip": "44095",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "FRX Elyria Craft Cannabis Medical Dispensary",
+      "address": "709 Sugar Ln",
+      "city": "Elyria",
+      "zip": "44035",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "CREAM Apothecaries Ohio LLC",
+      "address": "914 Cleveland St.",
+      "city": "Elyria",
+      "zip": "44035",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "OPA Englewood, LLC",
+      "address": "7701 Hoke Rd.",
+      "city": "Englewood",
+      "zip": "45315",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Nectar Medical Cannabis",
+      "address": "21100 Saint Clair Ave",
+      "city": "Euclid",
+      "zip": "44117",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Zips Dispensaries",
+      "address": "27101 Euclid Ave",
+      "city": "Euclid",
+      "zip": "44132",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Herbal Wellness Center Fairfield",
+      "address": "8760 Michael Lane",
+      "city": "Fairfield",
+      "zip": "45014",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Trulieve Cannabis Dispensary (Findlay)",
+      "address": "1501 W. Main Cross St.",
+      "city": "Findlay",
+      "zip": "45840",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Curaleaf",
+      "address": "2205 Tiffin Ave.",
+      "city": "Findlay",
+      "zip": "45840",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Terrasana",
+      "address": "1800 E State St",
+      "city": "Fremont",
+      "zip": "43420",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Terrasana",
+      "address": "10500 Antenucci Blvd Ste 200",
+      "city": "Garfield Heights",
+      "zip": "44125",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Italian Herbs",
+      "address": "5316 Lake Rd. East",
+      "city": "Geneva",
+      "zip": "44041",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Curaleaf OGT, Inc.",
+      "address": "801 North State St",
+      "city": "Girard",
+      "zip": "44420",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "AYR Wellness",
+      "address": "6722 OH-132",
+      "city": "Goshen",
+      "zip": "45122",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ohio Cannabis Company",
+      "address": "17043 County Highway 113",
+      "city": "Harpster",
+      "zip": "43323",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Nectar Medical Cannabis",
+      "address": "10100 Harrison Avenue",
+      "city": "Harrison",
+      "zip": "45030",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Queen City Cannabis Medical Dispensary",
+      "address": "10140 Suspension Bridge Rd",
+      "city": "Harrison",
+      "zip": "45030",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Dutchess Cannabis Hillsboro",
+      "address": "1098 N High St",
+      "city": "Hillsboro",
+      "zip": "45133",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "ACA Dispensary",
+      "address": "437 E Liberty St",
+      "city": "Hubbard",
+      "zip": "44425",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Firelands Scientific Dispensary",
+      "address": "2300 University Dr E",
+      "city": "Huron",
+      "zip": "44839",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "GREENLIGHT DISPENSARY",
+      "address": "611 Campbell Ave.",
+      "city": "Ironton",
+      "zip": "45638",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Herbal Wellness Center",
+      "address": "820 Veterans Dr.",
+      "city": "Jackson",
+      "zip": "45640",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Herbal Wellness Center Jeffersonville",
+      "address": "1100 McArthur Rd Ste 112",
+      "city": "Jeffersonville",
+      "zip": "43128",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Bliss Ohio",
+      "address": "331 E Main St",
+      "city": "Kent",
+      "zip": "44240",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Buckeye Relief",
+      "address": "2150 Mentor Ave.",
+      "city": "Lake",
+      "zip": "44077",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "GTI Ohio, LLC",
+      "address": "11818 Madison Ave",
+      "city": "Lakewood",
+      "zip": "44107",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Forest Lakewood",
+      "address": "18605 Detroit Ave.",
+      "city": "Lakewood",
+      "zip": "44107",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ethos",
+      "address": "1525 Genntown Dr Ste B5",
+      "city": "Lebanon",
+      "zip": "45036",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "OPA East Powell Road, LLC",
+      "address": "3812 E. Powell Rd.",
+      "city": "Lewis Center",
+      "zip": "43035",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ayr Dispensary",
+      "address": "8990 South Old State Road",
+      "city": "Lewis Center",
+      "zip": "43035",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Backroad Wellness",
+      "address": "1503 Harding Hwy",
+      "city": "Lima",
+      "zip": "45804",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Curaleaf OGT, Inc.",
+      "address": "2151 Elida Road",
+      "city": "Lima",
+      "zip": "45805",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Cannascend Alternative Logan, LLC",
+      "address": "245 W Main St",
+      "city": "Logan",
+      "zip": "43138",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Pure Ohio London LLC",
+      "address": "920 US Highway 42 SW",
+      "city": "London",
+      "zip": "43140",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "GTI Ohio, LLC",
+      "address": "1920 Cooper Foster Park Rd W",
+      "city": "Lorain",
+      "zip": "44053",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Riviera Creek",
+      "address": "2507 West Erie Ave.",
+      "city": "Lorain",
+      "zip": "44053",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Klutch Cannabis",
+      "address": "5152 Grove Ave",
+      "city": "Lorain",
+      "zip": "44055",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Trulieve Cannabis Dispensary - Lorain",
+      "address": "7420 Oak Point Road",
+      "city": "Lorain",
+      "zip": "44053",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Herb Cellar",
+      "address": "227 East Loudon Ave",
+      "city": "Loudonville",
+      "zip": "44842",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Beyond Hello",
+      "address": "1515 Lexington Ave.",
+      "city": "Mansfield",
+      "zip": "44907",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenlight Dispensary",
+      "address": "876 State Route 61",
+      "city": "Marengo",
+      "zip": "43334",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Cannascend Alternative, LLC",
+      "address": "414 Greene St",
+      "city": "Marietta",
+      "zip": "45750",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Verdant Creations",
+      "address": "903 Pike St",
+      "city": "Marietta",
+      "zip": "45750",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Sunnyside",
+      "address": "326 James Way",
+      "city": "Marion",
+      "zip": "43302",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "CV10B, LLC",
+      "address": "1930-1932 Lincoln Way E",
+      "city": "Massillon",
+      "zip": "44646",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Bloom Medicinals",
+      "address": "254 Federal Ave. NW",
+      "city": "Massillon",
+      "zip": "44647",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Terrasana",
+      "address": "3616 S Dixie Hwy",
+      "city": "Middleton",
+      "zip": "45005",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "FRX Health",
+      "address": "2021 N. Verity Pkwy.",
+      "city": "Middletown",
+      "zip": "45042",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Uplift",
+      "address": "401 Rivers Edge Dr.",
+      "city": "Milford",
+      "zip": "45150",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Shangri-La Dispensary",
+      "address": "100 Clarence F Warner Dr",
+      "city": "Monroe",
+      "zip": "45050",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Deaver Ohio LLC",
+      "address": "1312 Hamilton Lebanon Rd E",
+      "city": "Monroe",
+      "zip": "45050",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Shangri-La Dispensary",
+      "address": "211 Brooks Dr",
+      "city": "Monroe",
+      "zip": "45050",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Cannascend Alternative, LLC",
+      "address": "300 N Main St",
+      "city": "Monroe",
+      "zip": "45050",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Uplift",
+      "address": "101 Mercy Blvd",
+      "city": "Mount Orab",
+      "zip": "45154",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Backroad Wellness",
+      "address": "3210 Rhodes Ave",
+      "city": "New Boston",
+      "zip": "45662",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ethos",
+      "address": "421 W. Broadway St.",
+      "city": "New Lexington",
+      "zip": "43764",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Hive Dispensary",
+      "address": "618 South Washington St.",
+      "city": "New Paris",
+      "zip": "45347",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ratio",
+      "address": "1145 W High Ave",
+      "city": "New Philadelphia",
+      "zip": "44663",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Curaleaf",
+      "address": "1150 N 21st St",
+      "city": "Newark",
+      "zip": "43055",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Zen Leaf Newark",
+      "address": "1250 N 21st St",
+      "city": "Newark",
+      "zip": "43055",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Sunnyside",
+      "address": "1546 W Church St",
+      "city": "Newark",
+      "zip": "43055",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "AYR Dispensary - Niles",
+      "address": "1212 Youngstown Warren Rd",
+      "city": "Niles",
+      "zip": "44446",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Klutch Northfield, LLC",
+      "address": "10650 Northfield Rd",
+      "city": "Northfield",
+      "zip": "44067",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Columbia Care OH LLC",
+      "address": "383 Milan Ave.",
+      "city": "Norwalk",
+      "zip": "44857",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Canoe Hill Ohio 3, LLC",
+      "address": "3764 Montgomery Rd",
+      "city": "Norwood",
+      "zip": "45212",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Consume Oxford",
+      "address": "3620 Southpoint Pkwy",
+      "city": "Oxford",
+      "zip": "45056",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Beyond Hello",
+      "address": "5280 College Corner Pike",
+      "city": "Oxford",
+      "zip": "45056",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Bloom Medicinals",
+      "address": "382 Blackbrook Rd",
+      "city": "Painesville",
+      "zip": "44077",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Terrasana",
+      "address": "11575 Brookpark Rd",
+      "city": "Parma",
+      "zip": "44130",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Beyond Hello",
+      "address": "6891 Ridge Rd",
+      "city": "Parma",
+      "zip": "44129",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Cielo Clinic",
+      "address": "7385 State Rd.",
+      "city": "Parma",
+      "zip": "44134",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "AYR Dispensary",
+      "address": "6555 Pearl Rd.",
+      "city": "Parma Heights",
+      "zip": "44130",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ascend",
+      "address": "1206 Recker Rd",
+      "city": "Piqua",
+      "zip": "45356",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ohio Cannabis Company",
+      "address": "8866 N County Rd 25A",
+      "city": "Piqua",
+      "zip": "45356",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Southern Ohio Botanicals",
+      "address": "201 Second St.",
+      "city": "Portsmouth",
+      "zip": "45662",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Herbal Wellness Center Portsmouth",
+      "address": "2543 Scioto Trail",
+      "city": "Portsmouth",
+      "zip": "45662",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Cresco Labs Ohio, LLC",
+      "address": "200 State St.",
+      "city": "Proctorville",
+      "zip": "45669",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Supergood",
+      "address": "554 N Chestnut St",
+      "city": "Ravenna",
+      "zip": "44266",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Thrive Wellness Dispensary",
+      "address": "2025 Brice Rd.",
+      "city": "Reynoldsburg",
+      "zip": "43068",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Parkland Ventures, LLC",
+      "address": "2765 Gender Rd",
+      "city": "Reynoldsburg",
+      "zip": "43068",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Certified Reynoldsburg, LLC",
+      "address": "7365 East Livingston Ave.",
+      "city": "Reynoldsburg",
+      "zip": "43068",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "AYR Dispensary - Dayton",
+      "address": "4918 Airway Rd.",
+      "city": "Riverside",
+      "zip": "45431",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Zen Leaf Dayton",
+      "address": "5604 Airway Rd",
+      "city": "Riverside",
+      "zip": "45431",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenlight Dispensary",
+      "address": "5020 Milan Rd",
+      "city": "Sandusky",
+      "zip": "44870",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Ascend",
+      "address": "6019 Milan Rd",
+      "city": "Sandusky",
+      "zip": "44870",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Roam Dispensary",
+      "address": "7781 Broadview Road",
+      "city": "Seven Hills",
+      "zip": "44131",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Bloom Medicinals",
+      "address": "403 S Main St",
+      "city": "Seven Mile",
+      "zip": "45011",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Forest Seville",
+      "address": "5000 Park Ave W",
+      "city": "Seville",
+      "zip": "44273",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Theory Wellness",
+      "address": "9915 US Highway 127",
+      "city": "Sherwood",
+      "zip": "43556",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Dutchess Cannabis Solon",
+      "address": "30050 Aurora Rd, Ste 300",
+      "city": "Solon",
+      "zip": "44139",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenleaf Apothecaries, LLC",
+      "address": "33113 Aurora Rd.",
+      "city": "Solon",
+      "zip": "44139",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Source Holding Ohio, LLC",
+      "address": "14481 Cedar Rd",
+      "city": "South Euclid",
+      "zip": "44121",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "10b VC5 Holdings LLC",
+      "address": "211 Township Rd. 1013 Ste. 1 and 2",
+      "city": "South Point",
+      "zip": "45680",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Garden Club Dispensary",
+      "address": "109 W Kemper Rd",
+      "city": "Springdale",
+      "zip": "45246",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Terrasana",
+      "address": "183 Raydo Cir",
+      "city": "Springfield",
+      "zip": "45506",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Certified Dispensary",
+      "address": "1901 N Bechtle Ave",
+      "city": "Springfield",
+      "zip": "45505",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenlight Dispensary",
+      "address": "2140 E. Main St.",
+      "city": "Springfield",
+      "zip": "45504",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Columbia Care OH LLC",
+      "address": "51710 National Rd",
+      "city": "St. Clairsville",
+      "zip": "43950",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Mothership Cannabis Dispensary",
+      "address": "9156 State Route 14",
+      "city": "Streetsboro",
+      "zip": "44241",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "AYR Dispensary",
+      "address": "9800 State Route 14",
+      "city": "Streetsboro",
+      "zip": "44241",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Green Leaf Therapy, LLC",
+      "address": "93 S Bridge St",
+      "city": "Struthers",
+      "zip": "44471",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Klutch Akron, LLC",
+      "address": "296 West Ave.",
+      "city": "Tallmadge",
+      "zip": "44278",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Pure Ohio Tallmadge, LLC",
+      "address": "594 South Ave",
+      "city": "Tallmadge",
+      "zip": "44278",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Thrive Wellness Dispensary",
+      "address": "318 W Market St",
+      "city": "Tiffin",
+      "zip": "44883",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "GTI Ohio, LLC",
+      "address": "3157 W Sylvania Ave",
+      "city": "Toledo",
+      "zip": "43613",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Beyond Hello",
+      "address": "3534 Dorr St",
+      "city": "Toledo",
+      "zip": "43607",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Feel State",
+      "address": "962 N. Main St.",
+      "city": "Urbana",
+      "zip": "43078",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Dutchess Cannabis Wapakoneta",
+      "address": "502 N Dixie Hwy",
+      "city": "Wapakoneta",
+      "zip": "45895",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Beyond Hello",
+      "address": "2107 Elm Rd. NE.",
+      "city": "Warren",
+      "zip": "44483",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Green Leaf Medical of Ohio II, LLC",
+      "address": "2932 Youngstown Rd SE",
+      "city": "Warren",
+      "zip": "44484",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Highlands Ohio Ventures, LLC",
+      "address": "4301 Mahoning Ave. NW",
+      "city": "Warren",
+      "zip": "44483",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Southern Ohio Botanicals",
+      "address": "15451 Us Highway 23",
+      "city": "Waverly",
+      "zip": "45690",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Herb Cellar",
+      "address": "136 Taylor St.",
+      "city": "Wellington",
+      "zip": "44090",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Curaleaf",
+      "address": "6500 N. Hamilton Rd. Ste. 6510",
+      "city": "Westerville",
+      "zip": "43081",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "GTI Ohio, LLC",
+      "address": "4141 E Broad Street",
+      "city": "Whitehall",
+      "zip": "43213",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenleaf Apothecaries, LLC",
+      "address": "30133 Euclid Ave",
+      "city": "Wickliffe",
+      "zip": "44092",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Zips Dispensaries",
+      "address": "27751 Chardon Rd",
+      "city": "Willoughby Hills",
+      "zip": "44092",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Sunnyside",
+      "address": "180 Main St",
+      "city": "Wintersville",
+      "zip": "43953",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Greenlight Dispensary",
+      "address": "840 Canton Rd",
+      "city": "Wintersville",
+      "zip": "43953",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "AYR Dispensary - Woodmere",
+      "address": "27900 Chagrin Blvd.",
+      "city": "Woodmere",
+      "zip": "44122",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Leaf Relief",
+      "address": "4323 Market St",
+      "city": "Youngstown",
+      "zip": "44512",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "The Vault",
+      "address": "2600 Maysville Pike",
+      "city": "Zanesville",
+      "zip": "43701",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    },
+    {
+      "name": "Trulieve Medical Marijuana Dispensary",
+      "address": "3674 Maple Ave",
+      "city": "Zanesville",
+      "zip": "43701",
+      "source": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0"
+    }
+  ]
+}
