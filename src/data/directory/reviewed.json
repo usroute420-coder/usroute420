@@ -79,5 +79,14 @@
     "zip": "94704",
     "source": "https://apothecarium.com/locations/",
     "asOf": "2026-12-11"
+  },
+  {
+    "state": "SD",
+    "name": "Native Nations Cannabis – Flandreau Santee Sioux Tribe",
+    "address": "1301 S Veterans St, Ste 1",
+    "city": "Flandreau",
+    "zip": "",
+    "source": "https://nativenationssouthdakota.com/areas-served/",
+    "asOf": "2026-12-09"
   }
 ]

@@ -1,0 +1,201 @@
+{
+  "asOf": "2026-12-09",
+  "rows": [
+    {
+      "name": "goodblend – Prescription pickup",
+      "address": "2217 Park Bend Dr #300",
+      "city": "Austin",
+      "zip": "",
+      "source": "https://tx.goodblend.com/shop"
+    },
+    {
+      "name": "goodblend – Prescription pickup",
+      "address": "6225 Colleyville Blvd, Suite 125",
+      "city": "Colleyville",
+      "zip": "",
+      "source": "https://tx.goodblend.com/shop"
+    },
+    {
+      "name": "Texas Original – Partner pickup",
+      "address": "610 N Loop 336 E",
+      "city": "Conroe",
+      "zip": "77301",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "803 Sunland Park Dr, Suite D",
+      "city": "El Paso",
+      "zip": "79912",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "2812 Horne Street, Suite 200",
+      "city": "Fort Worth",
+      "zip": "76107",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "goodblend – Prescription pickup",
+      "address": "1307 8th Ave, Suite 603",
+      "city": "Fort Worth",
+      "zip": "",
+      "source": "https://tx.goodblend.com/shop"
+    },
+    {
+      "name": "Texas Original – Partner pickup",
+      "address": "8380 Warren Parkway, Bldg 1, Ste 100",
+      "city": "Frisco",
+      "zip": "75034",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "FLUENT – Prescription pickup",
+      "address": "2620 W Sam Houston Pkwy S",
+      "city": "Houston",
+      "zip": "77042",
+      "source": "https://getfluent.com/dispensaries/texas/"
+    },
+    {
+      "name": "goodblend – Prescription pickup",
+      "address": "9432 Katy Fwy, #400",
+      "city": "Houston",
+      "zip": "",
+      "source": "https://tx.goodblend.com/shop"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "1714 Houston Ave",
+      "city": "Houston",
+      "zip": "77007",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "760 Airport Freeway, Ste 300",
+      "city": "Hurst",
+      "zip": "76054",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "421 Frankford Ave",
+      "city": "Lubbock",
+      "zip": "79416",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "1308 S Midkiff Rd, Suite 111",
+      "city": "Midland",
+      "zip": "79701",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "goodblend – Prescription pickup",
+      "address": "4220 Cartwright Rd, Suite 303",
+      "city": "Missouri City",
+      "zip": "",
+      "source": "https://tx.goodblend.com/shop"
+    },
+    {
+      "name": "Texas Original and goodblend – Prescription pickup",
+      "address": "1320 N University Dr",
+      "city": "Nacogdoches",
+      "zip": "75961",
+      "source": ""
+    },
+    {
+      "name": "Texas Original – Partner pickup",
+      "address": "1433 Hanz Dr, Suite 110",
+      "city": "New Braunfels",
+      "zip": "78130",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "10222 Pecan Park Blvd, Ste 3",
+      "city": "Austin",
+      "zip": "78729",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "601 West 15th St, Ste 102",
+      "city": "Plano",
+      "zip": "75075",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "goodblend – Prescription pickup",
+      "address": "4720 SH-121 N, Suite 180",
+      "city": "Plano",
+      "zip": "",
+      "source": "https://tx.goodblend.com/shop"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "1464 Austin Hwy, Ste 104",
+      "city": "San Antonio",
+      "zip": "78209",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "goodblend – Prescription pickup",
+      "address": "18720 Stone Oak Pkwy, #107",
+      "city": "San Antonio",
+      "zip": "",
+      "source": "https://tx.goodblend.com/shop"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "12701 Lowden Ln, Bldg 501",
+      "city": "Manchaca",
+      "zip": "78652",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "goodblend – Prescription pickup",
+      "address": "7105 E Riverside Drive",
+      "city": "Austin",
+      "zip": "",
+      "source": "https://tx.goodblend.com/shop"
+    },
+    {
+      "name": "Texas Original – Partner pickup",
+      "address": "118 Eldridge Rd, Suite A",
+      "city": "Sugar Land",
+      "zip": "77478",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "1500 Research Forest Dr, Ste 120",
+      "city": "The Woodlands",
+      "zip": "77381",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "Texas Original – Operator pickup",
+      "address": "11980 State Hwy 64, Suite C",
+      "city": "Tyler",
+      "zip": "75707",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "Texas Original – Partner pickup",
+      "address": "6431 Sanger Ave",
+      "city": "Waco",
+      "zip": "76710",
+      "source": "https://texasoriginal.com/"
+    },
+    {
+      "name": "goodblend – Prescription pickup",
+      "address": "1722 9th St",
+      "city": "Wichita Falls",
+      "zip": "",
+      "source": "https://tx.goodblend.com/shop"
+    }
+  ]
+}

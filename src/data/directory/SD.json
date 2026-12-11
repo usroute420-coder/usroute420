@@ -1,0 +1,33 @@
+{
+  "asOf": "2026-12-11",
+  "rows": [
+    {
+      "name": "Dakota Herb – Brandon",
+      "address": "803 9th Avenue N",
+      "city": "Brandon",
+      "zip": "57005",
+      "source": "https://dakotaherb.com/locations/"
+    },
+    {
+      "name": "Dakota Herb – Huron",
+      "address": "276 Kansas Avenue SE",
+      "city": "Huron",
+      "zip": "57350",
+      "source": "https://dakotaherb.com/locations/"
+    },
+    {
+      "name": "Dakota Herb – Vermillion",
+      "address": "112 E Main St",
+      "city": "Vermillion",
+      "zip": "57069",
+      "source": "https://dakotaherb.com/locations/"
+    },
+    {
+      "name": "Dakota Herb – Aberdeen",
+      "address": "3307 7th Avenue SE, Suite 110",
+      "city": "Aberdeen",
+      "zip": "57401",
+      "source": "https://dakotaherb.com/locations/"
+    }
+  ]
+}
