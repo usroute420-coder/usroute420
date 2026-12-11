@@ -1,0 +1,6 @@
+{
+  "name": "PARoute 420 - PA Medical Cannabis Guide & Dispensary Directory",
+  "description": "The official national landing page for US Route 420 (usroute420.com). Launch each state's personal Route 420 site and compare cannabis laws across all 50 states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
