@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import MedicalCannabisGuide from './MedicalCannabisGuide';
 import { 
   ArrowLeft, 
   ExternalLink, 
@@ -465,7 +466,7 @@ export const StatePersonalSite: React.FC<StatePersonalSiteProps> = ({
 
                 <div className="relative group cursor-pointer overflow-hidden rounded-xl border border-slate-200" onClick={() => setShowQuickGuideModal(true)}>
                   <img 
-                    src="/assets/aistudio/image_60a2f0dc.png" 
+                    src="/assets/usroute420-quick-guide.png" 
                     alt="Dispensary Quick Guide Infographic" 
                     className="w-full h-44 object-cover object-top group-hover:scale-105 transition-transform duration-300"
                   />
@@ -1183,12 +1184,8 @@ export const StatePersonalSite: React.FC<StatePersonalSiteProps> = ({
               </div>
             </div>
 
-            <div className="p-6 space-y-4">
-              <img 
-                src="/assets/aistudio/image_60a2f0dc.png" 
-                alt="Dispensary Quick Guide Infographic" 
-                className="w-full h-auto rounded-lg shadow-md border border-slate-200"
-              />
+            <div className="p-2 sm:p-4">
+              <MedicalCannabisGuide />
             </div>
           </div>
         </div>

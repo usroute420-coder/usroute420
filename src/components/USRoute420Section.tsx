@@ -162,19 +162,15 @@ export const USRoute420Section: React.FC<USRoute420SectionProps> = ({
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif font-black tracking-tight text-white">
               Welcome to <span className="text-red-400">US Route 420</span>
             </h1>
-
-            <p className="text-base sm:text-lg text-slate-200 max-w-2xl mx-auto font-normal leading-relaxed">
-              Your trusted, patient-first guide to medical and regulated cannabis laws across all 50 states and Washington D.C.
-            </p>
           </div>
 
           {/* CLEAR, FRIENDLY STATE SELECTION & STATUTE GUIDE */}
-          <div className="max-w-2xl mx-auto bg-blue-900/50 border border-blue-400/40 rounded-2xl p-4 sm:p-5 text-center shadow-lg backdrop-blur-xs space-y-2.5">
-            <h2 className="font-serif font-bold text-base sm:text-lg text-white">
-              Find Your State’s Specific Laws & Dispensaries
+          <div className="max-w-3xl mx-auto bg-blue-900/60 border-2 border-blue-400/50 rounded-2xl p-6 sm:p-7 text-center shadow-xl backdrop-blur-xs space-y-3">
+            <h2 className="font-serif font-bold text-xl sm:text-2xl text-white">
+              Choose Your State
             </h2>
-            <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
-              Because cannabis laws are set entirely by individual states rather than the federal government, regulations, possession limits, and medical card requirements vary everywhere you go. <strong>Click your state on the interactive map below or choose your state site to explore local rules.</strong>
+            <p className="text-base sm:text-lg text-slate-100 leading-relaxed">
+              Cannabis laws are different in every state—what's legal in one state may not be legal in another. <strong>Click your state on the map below</strong> (or pick it from the list) to see your local rules, medical card steps, and dispensaries.
             </p>
           </div>
 

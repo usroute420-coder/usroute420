@@ -114,9 +114,6 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ setActiveTab }) => {
         <div className="absolute inset-0 pointer-events-none opacity-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-yellow-300 via-transparent to-transparent" />
 
         <div className="max-w-4xl mx-auto text-center relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-xs font-mono text-yellow-300">
-            v1.0.2 · Dec 11, 2026
-          </div>
           
           {/* Official PA Keystone Emblem */}
           <div className="flex justify-center">

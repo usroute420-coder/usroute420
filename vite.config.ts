@@ -1,29 +1,10 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
-import { execSync } from 'child_process';
 import path from 'path';
-import { defineConfig } from 'vite';
-import pkg from './package.json' with { type: 'json' };
-
-function getVersionString(): string {
-  try {
-    const count = execSync('git rev-list --count HEAD', { stdio: ['ignore', 'pipe', 'ignore'] })
-      .toString()
-      .trim();
-    const hash = execSync('git rev-parse --short HEAD', { stdio: ['ignore', 'pipe', 'ignore'] })
-      .toString()
-      .trim();
-    return `v${pkg.version} (#${count} · ${hash})`;
-  } catch {
-    return `v${pkg.version} (dev)`;
-  }
-}
+import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    define: {
-      __APP_VERSION__: JSON.stringify(getVersionString()),
-    },
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {

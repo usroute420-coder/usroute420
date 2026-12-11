@@ -88,6 +88,9 @@ export const Header: React.FC<HeaderProps> = ({
                 <span className="px-1.5 py-0.5 rounded text-[10px] font-extrabold tracking-wider uppercase bg-red-600 text-white border border-red-700 shadow-2xs">
                   50 STATES
                 </span>
+                <span className="px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-slate-100 text-slate-700 border border-slate-300">
+                  v1.0.2
+                </span>
               </div>
               <p className="text-xs text-slate-500 font-semibold tracking-wide uppercase">
                 National Cannabis Landing Page • usroute420.com

@@ -131,10 +131,7 @@ export const Footer: React.FC<FooterProps> = ({
 
         {/* Bottom Legal Notice */}
         <div className="pt-8 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <div>
-            <p>© 2026 US Route 420 (usroute420.com). All rights reserved. Launching State Personal Sites nationwide.</p>
-            <p className="text-[11px] text-slate-500 mt-1 font-mono">{__APP_VERSION__}</p>
-          </div>
+          <p>© 2026 US Route 420 (usroute420.com). All rights reserved. Launching State Personal Sites nationwide. <span className="ml-2 px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[10px]">v1.0.2</span></p>
           <p className="text-[11px] max-w-xl text-slate-400">
             Cannabis is a Schedule I controlled substance under federal law (21 U.S.C. § 812). Information provided on US Route 420 is for educational purposes only and does not constitute legal or medical counsel.
           </p>
