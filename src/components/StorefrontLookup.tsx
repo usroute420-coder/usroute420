@@ -49,7 +49,7 @@ export function StorefrontLookup({ state, name }: { state: keyof typeof director
           <p className="text-sm text-slate-600">{state === 'PA' ? 'State report dated' : 'Operator listing checked'} {row.asOf}</p>
           <div className="mt-2 flex flex-wrap gap-4 text-sm underline">
             <a href={'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address)}>Directions</a>
-            <a href={row.source}>{state === 'PA' ? 'State report (PDF)' : 'Store details'}</a>
+            {state !== 'PA' && <a href={row.source}>Store details</a>}
           </div>
         </li>;
       })}
