@@ -1,7 +1,7 @@
 import { StateCannabisInfo } from './statesData';
 import { Dispensary, QualifyingCondition } from '../types';
 import { PA_QUALIFYING_CONDITIONS } from './conditions';
-import { PA_DISPENSARIES } from './dispensaries';
+import { PA_DISPENSARIES, MT_DISPENSARIES } from './dispensaries';
 
 // State-Specific Conditions
 export const getStateQualifyingConditions = (stateId: string): QualifyingCondition[] => {
@@ -101,6 +101,10 @@ export const getStateDispensaries = (stateId: string, stateName: string): Dispen
   const upper = stateId.toUpperCase();
   if (upper === 'PA') {
     return PA_DISPENSARIES.slice(0, 10);
+  }
+
+  if (upper === 'MT') {
+    return MT_DISPENSARIES;
   }
 
   if (upper === 'CA') {
