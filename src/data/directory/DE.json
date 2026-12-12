@@ -1,0 +1,103 @@
+{
+  "asOf": "2026-12-12",
+  "rows": [
+    {
+      "name": "Best Buds (CannTech)",
+      "address": "516 Jefferic Blvd",
+      "city": "Dover",
+      "zip": "19901",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "The Farm",
+      "address": "105 Irish Hills Rd",
+      "city": "Felton",
+      "zip": "19943",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "The Farm",
+      "address": "34164 Dupont Blvd",
+      "city": "Frankford",
+      "zip": "19945",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "Best Buds (CannTech)",
+      "address": "23 Georgetown Plaza",
+      "city": "Georgetown",
+      "zip": "19947",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "Thrive Dispensary",
+      "address": "12000 Old Vine Blvd Unit 102",
+      "city": "Lewes",
+      "zip": "19958",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "Fresh Delaware",
+      "address": "635 N. Dupont Blvd",
+      "city": "Milford",
+      "zip": "19963",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "The Farm",
+      "address": "240 S. Dupont Hwy",
+      "city": "New Castle",
+      "zip": "19720",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "Fresh Delaware",
+      "address": "800 Ogletown Rd",
+      "city": "Newark",
+      "zip": "19711",
+      "source": "https://freshcannabis.co/locations/"
+    },
+    {
+      "name": "AYR Wellness",
+      "address": "36725 Bayside Outlet Dr",
+      "city": "Rehoboth Beach",
+      "zip": "19971",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "Fresh Delaware",
+      "address": "22982 Sussex Hwy",
+      "city": "Seaford",
+      "zip": "19973",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "AYR Wellness",
+      "address": "200 S. Dupont Hwy",
+      "city": "Smyrna",
+      "zip": "19977",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "Thrive Dispensary",
+      "address": "37 Germay Dr",
+      "city": "Wilmington",
+      "zip": "19804",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "Field Supply Cannabis & Provisions",
+      "address": "4555 Kirkwood Hwy",
+      "city": "Wilmington",
+      "zip": "19808",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    },
+    {
+      "name": "AYR Wellness",
+      "address": "5608 Concord Pike",
+      "city": "Wilmington",
+      "zip": "19803",
+      "source": "https://omc.delaware.gov/dispensaries/"
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "asOf": "2026-12-12",
+  "rows": [
+    {
+      "name": "ZEN LEAF MERIDEN — Hybrid Retailer",
+      "address": "55 Nott Highway",
+      "city": "Ashford",
+      "zip": "06278",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "RISE — Hybrid Retailer",
+      "address": "471 E MAIN ST",
+      "city": "Branford",
+      "zip": "06405",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CRISP CANNABIS — Hybrid Retailer",
+      "address": "1234 Huntington Tpke",
+      "city": "Bridgeport",
+      "zip": "06610",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "AFFINITY DISPENSARY — Hybrid Retailer",
+      "address": "2000 COMMERCE DR",
+      "city": "Bridgeport",
+      "zip": "06605",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "HIGHER COLLECTIVE — Adult-Use Cannabis Only",
+      "address": "3369 FAIRFIELD AVE",
+      "city": "Bridgeport",
+      "zip": "06605",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "FFD PINK EJV, LLC — Hybrid Retailer",
+      "address": "1212 Farmington Ave",
+      "city": "Bristol",
+      "zip": "06010",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "TRULIEVE CANNABIS DISPENSARY — Hybrid Retailer",
+      "address": "820 FARMINGTON AVE",
+      "city": "Bristol",
+      "zip": "06010",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "HIGH PROFILE CANNABIS SHOP — Adult-Use Cannabis Only",
+      "address": "195 Albany Turnpike",
+      "city": "Canton",
+      "zip": "06019",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "THE HARVEST CORNER CANNABIS COMPANY — Adult-Use Cannabis Only",
+      "address": "493 Westchester Rd.",
+      "city": "Colchester",
+      "zip": "06415",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CRISP CANNABIS — Adult-Use Cannabis Only",
+      "address": "33 Berlin Road",
+      "city": "Cromwell",
+      "zip": "06416",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "BUDR CANNABIS — Hybrid Retailer",
+      "address": "105 MILL PLAIN RD",
+      "city": "Danbury",
+      "zip": "06811",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "BUDR HARTFORD HOLDING LLC — Hybrid Retailer",
+      "address": "108 Federal Road",
+      "city": "Danbury",
+      "zip": "06810",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "HI PEOPLE CANNABIS MARKET — Hybrid Retailer",
+      "address": "90 Pershing Drive",
+      "city": "Derby",
+      "zip": "06418",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CRISP CANNABIS — Adult-Use Cannabis Only",
+      "address": "500 Main St",
+      "city": "East Hartford",
+      "zip": "06118",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CT NIGHTJAR 1 — Hybrid Retailer",
+      "address": "15 Colton Road",
+      "city": "East Lyme",
+      "zip": "06333",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "Hydra East, LLC — Adult-Use Cannabis Only",
+      "address": "9 Hazard Ave",
+      "city": "Enfield",
+      "zip": "06082",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "ZEN LEAF MERIDEN — Hybrid Retailer",
+      "address": "98 ELM ST",
+      "city": "Enfield",
+      "zip": "06082",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CURALEAF GROTON LLC — Hybrid Retailer",
+      "address": "79 GOLD STAR HWY",
+      "city": "Groton",
+      "zip": "06340",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CT Nightjar 2, LLC — Hybrid Retailer",
+      "address": "1409 Dixwell Ave",
+      "city": "Hamden",
+      "zip": "06514",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "HIGH PROFILE CANNABIS SHOP — Adult-Use Cannabis Only",
+      "address": "2607 Whitney Ave",
+      "city": "Hamden",
+      "zip": "06518",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "JANANII LLC — Adult-Use Cannabis Only",
+      "address": "3490 WHITNEY AVE",
+      "city": "Hamden",
+      "zip": "06518",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "Nutmeg Hamden JV LLC — Adult-Use Cannabis Only",
+      "address": "3825 WHITNEY AVE",
+      "city": "Hamden",
+      "zip": "06518",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "COOKIES X THE GOODS — Adult-Use Cannabis Only",
+      "address": "1396 Park Street",
+      "city": "Hartford",
+      "zip": "06106",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "Insa CT Retail I, LLC — Adult-Use Cannabis Only",
+      "address": "167 Brainard Rd",
+      "city": "Hartford",
+      "zip": "06114",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "HI PEOPLE CANNABIS MARKET — Hybrid Retailer",
+      "address": "306 Market Street",
+      "city": "Hartford",
+      "zip": "06120",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "HIGHER COLLECTIVE — Adult-Use Cannabis Only",
+      "address": "1078 N MAIN ST",
+      "city": "Killingly",
+      "zip": "06241",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "HIGH PROFILE CANNABIS SHOP — Adult-Use Cannabis Only",
+      "address": "185 Spencer St.",
+      "city": "Manchester",
+      "zip": "06040",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CURALEAF MILFORD INC — Hybrid Retailer",
+      "address": "240 BUCKLAND ST",
+      "city": "Manchester",
+      "zip": "06042",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "FFDW EJV LLC — Hybrid Retailer",
+      "address": "91 HALE RD",
+      "city": "Manchester",
+      "zip": "06042",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "ZEN LEAF MERIDEN — Hybrid Retailer",
+      "address": "1387 E MAIN ST",
+      "city": "Meriden",
+      "zip": "06450",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CURALEAF HARTFORD INC — Hybrid Retailer",
+      "address": "443 S BROAD ST",
+      "city": "Meriden",
+      "zip": "06450",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CLONE CANABISS — Hybrid Retailer",
+      "address": "834 Broad Street",
+      "city": "Meriden",
+      "zip": "06450",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "VENU FLOWER COLLECTIVE — Hybrid Retailer",
+      "address": "895 Washington Street",
+      "city": "Middletown",
+      "zip": "06457",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "ZEN LEAF — Hybrid Retailer",
+      "address": "585 South Main Street",
+      "city": "Naugatuck",
+      "zip": "06770",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "420 WAREHOUSE CANNABIS STORE, LLC — Adult-Use Cannabis Only",
+      "address": "1 Hartford Square",
+      "city": "New Britain",
+      "zip": "06052",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "NOVA FARMS CANNABIS DISPENSARY — Hybrid Retailer",
+      "address": "623 HARTFORD RD",
+      "city": "New Britain",
+      "zip": "06053",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "AFFINITY DISPENSARY — Hybrid Retailer",
+      "address": "1351 WHALLEY AVE",
+      "city": "New Haven",
+      "zip": "06515",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "LIT NEW HAVEN — Adult-Use Cannabis Only",
+      "address": "169 East St",
+      "city": "New Haven",
+      "zip": "06511",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "Insa CT Retail II, LLC — Adult-Use Cannabis Only",
+      "address": "222 Sargent Dr",
+      "city": "New Haven",
+      "zip": "06511",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "Nautilus Botanicals EJV1 LLC — Hybrid Retailer",
+      "address": "63 Amity Rd",
+      "city": "New Haven",
+      "zip": "06515",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "HIGHER COLLECTIVE — Adult-Use Cannabis Only",
+      "address": "595 Bank Street",
+      "city": "New London",
+      "zip": "06320",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "FINE FETTLE DISPENSARY - NEWINGTON — Hybrid Retailer",
+      "address": "2280 BERLIN TPKE",
+      "city": "Newington",
+      "zip": "06111",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "ZEN LEAF — Hybrid Retailer",
+      "address": "2903 BERLIN TPKE",
+      "city": "Newington",
+      "zip": "06111",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "FFD GOLD EJV LLC — Adult-Use Cannabis Only",
+      "address": "104 Washington Avenue",
+      "city": "North Haven",
+      "zip": "06473",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "UMN EQUITY JOINT VENTURE LLC — Adult-Use Cannabis Only",
+      "address": "157 Boston Post Rd",
+      "city": "North Windham",
+      "zip": "06256",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "FFDC EJV, LLC — Hybrid Retailer",
+      "address": "191 Main Street",
+      "city": "Norwalk",
+      "zip": "06851",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "SHANGRI-LA — Hybrid Retailer",
+      "address": "430 Main Avenue",
+      "city": "Norwalk",
+      "zip": "06851",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "SHANGRI-LA CT INC — Hybrid Retailer",
+      "address": "75 CONNECTICUT AVE",
+      "city": "Norwalk",
+      "zip": "06850",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CLONE CANABISS — Hybrid Retailer",
+      "address": "425 W Main Street",
+      "city": "Norwich",
+      "zip": "06360",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "ZEN LEAF — Hybrid Retailer",
+      "address": "606 West Main Street",
+      "city": "Norwich",
+      "zip": "06360",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "FFDN EJV, LLC — Hybrid Retailer",
+      "address": "233 Boston Post Road",
+      "city": "Old Saybrook",
+      "zip": "06475",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "SOUTHERN CT WELLNESS AND HEALING LLC — Hybrid Retailer",
+      "address": "175 BOSTON POST RD",
+      "city": "Orange",
+      "zip": "06477",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "SHANGRI-LA — Hybrid Retailer",
+      "address": "359 NEW BRITAIN AVE",
+      "city": "Plainville",
+      "zip": "06062",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "THE LIV — Adult-Use Cannabis Only",
+      "address": "97 Providence Pike",
+      "city": "Putnam",
+      "zip": "06260",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "Rodeo Rocky Hill LLC — Adult-Use Cannabis Only",
+      "address": "1625 Silas Deane Hwy",
+      "city": "Rocky Hill",
+      "zip": "06760",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CLONE CANABISS — Adult-Use Cannabis Only",
+      "address": "39 NEW HAVEN RD",
+      "city": "Seymour",
+      "zip": "06483",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "SWEETSPOT DISPENSARY — Hybrid Retailer",
+      "address": "111 High Ridge Road",
+      "city": "Stamford",
+      "zip": "06905",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "FINE FETTLE DISPENSARY - STAMFORD — Hybrid Retailer",
+      "address": "12 RESEARCH DR",
+      "city": "Stamford",
+      "zip": "06906",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "CURALEAF STAMFORD INC — Hybrid Retailer",
+      "address": "814 E MAIN ST",
+      "city": "Stamford",
+      "zip": "06902",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "THE LIV — Hybrid Retailer",
+      "address": "1768 STORRS RD",
+      "city": "Storrs Mansfield",
+      "zip": "06268",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "C3 EJV II LLC — Adult-Use Cannabis Only",
+      "address": "130 Honeyspot Road",
+      "city": "Stratford",
+      "zip": "06615",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "Budr Holding 6 LLC — Hybrid Retailer",
+      "address": "7365 MAIN STREET",
+      "city": "Stratford",
+      "zip": "06614",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "Budr Holding 3 LLC — Hybrid Retailer",
+      "address": "9 Fieldstone Commons",
+      "city": "Tolland",
+      "zip": "06084",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "STILL RIVER WELLNESS — Hybrid Retailer",
+      "address": "3568 WINSTED RD",
+      "city": "Torrington",
+      "zip": "06790",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "HIGHER COLLECTIVE — Adult-Use Cannabis Only",
+      "address": "53 McDermott Avenue",
+      "city": "Torrington",
+      "zip": "06790",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "BUDR CANNABIS — Hybrid Retailer",
+      "address": "887 NORWICH NEW LONDON TPKE",
+      "city": "Uncasville",
+      "zip": "06382",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "BUDR CANNABIS — Hybrid Retailer",
+      "address": "234 TALCOTTVILLE RD",
+      "city": "Vernon Rockville",
+      "zip": "06066",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "ZEN LEAF — Hybrid Retailer",
+      "address": "237 E AURORA ST",
+      "city": "Waterbury",
+      "zip": "06708",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "SHANGRI-LA — Hybrid Retailer",
+      "address": "53 INTERSTATE LN",
+      "city": "Waterbury",
+      "zip": "06705",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "FFD BLUE EJV, LLC — Hybrid Retailer",
+      "address": "85 TURNPIKE DRIVE",
+      "city": "Waterbury",
+      "zip": "06708",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "BUDR CANNABIS — Hybrid Retailer",
+      "address": "1037 BOULEVARD",
+      "city": "West Hartford",
+      "zip": "06119",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "FINE FETTLE - WEST HARTFORD — Hybrid Retailer",
+      "address": "1232 Farmington Ave",
+      "city": "West Hartford",
+      "zip": "06107",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "SWEETSPOT WEST HARTFORD LLC — Hybrid Retailer",
+      "address": "2 Park Road",
+      "city": "West Hartford",
+      "zip": "06119",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "BLUEPOINT WELLNESS OF WESTPORT LLC — Medical Marijuana Only",
+      "address": "345 POST RD W",
+      "city": "Westport",
+      "zip": "06880",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "FINE FETTLE DISPENSARY — Hybrid Retailer",
+      "address": "1548 W MAIN ST",
+      "city": "Willimantic",
+      "zip": "06226",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    },
+    {
+      "name": "HIGHER COLLECTIVE — Adult-Use Cannabis Only",
+      "address": "11 Phelps Way",
+      "city": "Willington",
+      "zip": "06279",
+      "source": "https://data.ct.gov/d/42yd-3x3d"
+    }
+  ]
+}

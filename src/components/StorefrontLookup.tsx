@@ -20,9 +20,16 @@ import wa from '../data/directory/WA.json';
 import oh from '../data/directory/OH.json';
 import nj from '../data/directory/NJ.json';
 
-const licenseDirectories = new Set(['NM', 'OK', 'OR', 'WA', 'OH', 'NJ']);
+import ct from '../data/directory/CT.json';
+import ri from '../data/directory/RI.json';
+import de from '../data/directory/DE.json';
+
+const licenseDirectories = new Set(['NM', 'OK', 'OR', 'WA', 'OH', 'NJ', 'CT', 'RI', 'DE']);
 
 const directories = {
+  CT: { data: ct, coverage: 'Connecticut licensed retail locations with medical, adult-use, or hybrid designations', registry: 'https://data.ct.gov/d/42yd-3x3d' },
+  RI: { data: ri, coverage: 'Compassion centers listed by the Rhode Island Cannabis Control Commission', registry: 'https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers' },
+  DE: { data: de, coverage: 'Dispensaries listed by the Delaware Office of the Marijuana Commissioner', registry: 'https://omc.delaware.gov/dispensaries/' },
   OH: { data: oh, coverage: 'Active dispensary addresses in the Ohio state licensing map', registry: 'https://com.ohio.gov/divisions-and-programs/cannabis-control/about-dcc/licenses/dispensaries/dispensary-licenses' },
   NJ: { data: nj, coverage: 'New Jersey state directory of medicinal and recreational dispensaries', registry: 'https://www.nj.gov/cannabis/dispensaries/find/' },
   NM: { data: nm, coverage: 'New Mexico cannabis retailer addresses from the CTU directory. Operating status and current stock unconfirmed', registry: 'https://cannabistraininguniversity.com/directory/new-mexico/dispensaries/' },

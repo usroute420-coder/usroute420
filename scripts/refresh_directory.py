@@ -14,6 +14,9 @@ from bs4 import BeautifulSoup
 
 DATA = Path(__file__).resolve().parents[1] / "src/data/directory"
 SOURCES = {
+    "CT": "https://data.ct.gov/resource/42yd-3x3d.csv?$limit=50000",
+    "RI": "https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers",
+    "DE": "https://omc.delaware.gov/dispensaries/",
     "OH": "https://maps.ohio.gov/arcgis/rest/services/Hosted/Geocoded_Dispensaries_/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json",
     "NJ": "https://data.nj.gov/resource/p3ry-ipie.csv?$limit=50000",
     "PA": "https://www.pa.gov/agencies/health/programs/medical-marijuana/dispensaries",
@@ -99,6 +102,42 @@ def operator_rows(page, state):
 
 
 def state_directory(state, raw):
+    if state == "CT":
+        for record in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))):
+            name = record["dba"] or record["business"]
+            yield dict(name=f"{name} — {record['type']}", address=record["street"],
+                       city=record["city"].title(), zip=record["zipcode"].split("-")[0],
+                       source="https://data.ct.gov/d/42yd-3x3d")
+        return
+
+    if state == "DE":
+        page = BeautifulSoup(raw, "html.parser")
+        for pin in page.select("p i.fa-map-pin"):
+            address, city, region = str(pin.next_sibling).strip().rsplit(",", 2)
+            zipcode = re.fullmatch(r"DE (\d{5})", region.strip())[1]
+            source = SOURCES[state]
+            if (address.strip(), city.strip(), zipcode) == ("800 Ogletown Rd", "Newark", "19911"):
+                zipcode, source = "19711", "https://freshcannabis.co/locations/"
+            yield dict(name=pin.parent.a.get_text(" ", strip=True), address=address.strip(),
+                       city=city.strip(), zip=zipcode, source=source)
+        return
+
+    if state == "RI":
+        page = BeautifulSoup(raw, "html.parser")
+        for row in page.select("table tr"):
+            cells = [c.get_text(" ", strip=True) for c in row.select("td")]
+            if not cells or not cells[0].startswith("MMP CC"):
+                continue
+            address = re.fullmatch(r"(.+?)[, ]+(Providence|Portsmouth|Warwick|Exeter|Central Falls|Pawtucket|Foster|Woonsocket),? RI (\d{5})", cells[2])
+            if not address:
+                raise ValueError(f"Review Rhode Island address: {cells[2]}")
+            street, city, zipcode = address.groups()
+            source = SOURCES[state]
+            if (street, city, zipcode) == ("1136 Lonsdale Avenue", "Central Falls", "02806"):
+                zipcode, source = "02863", "https://auracannaco.com/contact/"
+            yield dict(name=cells[1], address=street, city=city, zip=zipcode, source=source)
+        return
+
     if state == "OH":
         data = json.loads(raw)
         if data.get("exceededTransferLimit"):
@@ -134,7 +173,7 @@ def state_directory(state, raw):
 def refresh(state):
     raw = fetch(SOURCES[state])
     stamp = date.today().isoformat()
-    if state in {"OH", "NJ"}:
+    if state in {"CT", "RI", "DE", "OH", "NJ"}:
         rows = list(state_directory(state, raw))
     else:
         page = BeautifulSoup(raw, "html.parser")
@@ -176,7 +215,7 @@ def export_csv():
                     evidence = "Operator prescription pickup directory snapshot"
                 if state in {"NM", "OK", "OR", "WA"}:
                     evidence = "CTU retailer directory; operation unconfirmed"
-                if state in {"OH", "NJ"}:
+                if state in {"CT", "RI", "DE", "OH", "NJ"}:
                     evidence = "State dispensary directory"
                 writer.writerows(dict(row, state=state, evidence=evidence, asOf=data["asOf"]) for row in data["rows"])
                 imported = {(row["zip"], row["address"].strip().lower()) for row in data["rows"]}

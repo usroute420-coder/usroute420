@@ -1,0 +1,68 @@
+{
+  "asOf": "2026-12-12",
+  "rows": [
+    {
+      "name": "Aura of Rhode Island, Inc. F/K/A Pinnacle Compassion Center, Inc.",
+      "address": "1136 Lonsdale Avenue",
+      "city": "Central Falls",
+      "zip": "02863",
+      "source": "https://auracannaco.com/contact/"
+    },
+    {
+      "name": "Plant Based Compassionate Care D/B/A Sweetspot Dispensary",
+      "address": "560 South County Trail, Bldg. B",
+      "city": "Exeter",
+      "zip": "02822",
+      "source": "https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    },
+    {
+      "name": "Green Wave CC, LLC",
+      "address": "187 Danielson Pike",
+      "city": "Foster",
+      "zip": "02825",
+      "source": "https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    },
+    {
+      "name": "Mother Earth Wellness Inc.",
+      "address": "125 Esten Avenue",
+      "city": "Pawtucket",
+      "zip": "02860",
+      "source": "https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    },
+    {
+      "name": "Ocean State Controlled Botanicals DBA Newport Cannabis Co.",
+      "address": "1637 West Main Road",
+      "city": "Portsmouth",
+      "zip": "02871",
+      "source": "https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    },
+    {
+      "name": "Thomas C. Slater Compassion Center",
+      "address": "1 Corliss Street",
+      "city": "Providence",
+      "zip": "02904",
+      "source": "https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    },
+    {
+      "name": "Summit Medical Compassion Center D/B/A RISE Warwick",
+      "address": "444 Quaker Lane",
+      "city": "Warwick",
+      "zip": "02886",
+      "source": "https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    },
+    {
+      "name": "Solar Therapeutics Rhode Island D/B/A Solar Cannabis Co.",
+      "address": "65 Meadow Street, Unit A",
+      "city": "Warwick",
+      "zip": "02886",
+      "source": "https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    },
+    {
+      "name": "New Leaf Compassion Center, Inc.D/B/A Reef Wellness",
+      "address": "2000 Diamond Hill Road",
+      "city": "Woonsocket",
+      "zip": "02895",
+      "source": "https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    }
+  ]
+}
