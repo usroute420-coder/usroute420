@@ -372,6 +372,13 @@ export const StatePersonalSite: React.FC<StatePersonalSiteProps> = ({
               <FileText className="w-4 h-4 text-amber-300" />
               <span>View Dispensary Quick Guide</span>
             </button>
+            <a
+              href={`/product-forms.html#${state.id.toLowerCase()}`}
+              className="px-4 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 text-white font-medium text-xs border border-white/20 flex items-center gap-1.5"
+            >
+              <Clock className="w-4 h-4 text-amber-300" />
+              Product Forms &amp; Timing
+            </a>
           </div>
 
         </div>
